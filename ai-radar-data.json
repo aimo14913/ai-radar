@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T05:55:19.702Z",
+  "generatedAt": "2026-12-13T04:34:30.071Z",
   "windowDays": 21,
   "totalItems": 180,
   "sourceCount": 28,
@@ -208,6 +208,661 @@
   ],
   "items": [
     {
+      "id": "ai-1wdnyi4",
+      "title": "FPAT理事長林知延專訪》林知延：AI賦能 台灣金融業能當全球「中後台護國神山」 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBPMHNVM0xzQmNuQ0FVbUVQeE5xOURXQi1uY1hOQ2l4VUlNMUdwNDB0enoxSlAtTE5UaUEzZGxnTVJoaUpjczFibW1LLWxqSUtxcUU0RzFlZ1pfRUpQQk1r0gFkQVVfeXFMTURGQWpHdHJHdjJzS085Z01NS3VHY25aaXBRWE5wclBZRkwwODk5U1psQThaN0pWa1U3a3NPS0lzTmItRElUQWhzcnh6eDlrUmxvLW1mT0hSSGhRUk85RjBjM0VtUQ?oc=5",
+      "summary": "FPAT理事長林知延專訪》林知延：AI賦能 台灣金融業能當全球「中後台護國神山」 自由財經",
+      "publishedAt": "2026-12-13T02:50:00.000Z",
+      "timestamp": 1797130200000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 65
+    },
+    {
+      "id": "ai-a26y2r",
+      "title": "‘No leverage’: Mistral warns Europe against relying on imported AI - EU Perspectives",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQWjA3XzBfdFBBOTFtc3hXZFNMeG13V3QwZVR1dC00Nmppa1o4aG5STFZPUldQX0E2R09wTmZEUEhITUcwR2tOR19ZeDZUQkNEN3pRamhienNGSHJsX09fS1JZTVM1SkR1ZzlqaUtPU3pxZERYc1E0engwSDV0SW5Qd05jSTNCeS04VkNYN0RvdS1HV2c2Z3FHOE9lTGRiMUk?oc=5",
+      "summary": "‘No leverage’: Mistral warns Europe against relying on imported AI EU Perspectives",
+      "publishedAt": "2026-12-13T02:04:19.000Z",
+      "timestamp": 1797127459000,
+      "source": {
+        "id": "eu-ai-policy-news",
+        "name": "Google News: EU AI Policy",
+        "region": "EU",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "foundation-models",
+        "ai-infra",
+        "policy-safety"
+      ],
+      "score": 88
+    },
+    {
+      "id": "ai-2ib5xv",
+      "title": "【专题报道 | 前方视野】人工智能介入核武器决策：人类能否守住核战争的最后防线？ - UN News",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE93V24tcGdWOWhpWTNXV0JMZGJmZExVaXdPTmk3UlllQU5sMVZyRDVDN3ROWERldnkzYlVLa09oc01fenlSU0pwRWFXZFNhNnN6d2Q3UHp1Zw?oc=5",
+      "summary": "【专题报道 | 前方视野】人工智能介入核武器决策：人类能否守住核战争的最后防线？ UN News",
+      "publishedAt": "2026-12-13T01:46:52.000Z",
+      "timestamp": 1797126412000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 64
+    },
+    {
+      "id": "ai-1rzpcn2",
+      "title": "Midjourney V9 成為預設模型，提示詞可長到 4 倍，還新增思考模式與 4K 放大 - 硬是要學",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOQnpYcjhOaE5KTzBIbjVIbllubW9UdDNGaGNWaHhUNUR5WXVhNVlBeDNGY0dvX3lyMW5iMHJOWGtENkZ4ZWdBeTBEX1pTWTltWENwWERwRWZTNXljSHkwZXptTnQzak1hOU1mbVNGUEpjY0JiUEJ0OHBsRGREV2NiQU9tSkhiLWlqSVNsUW9qRQ?oc=5",
+      "summary": "Midjourney V9 成為預設模型，提示詞可長到 4 倍，還新增思考模式與 4K 放大 硬是要學",
+      "publishedAt": "2026-12-13T01:30:07.000Z",
+      "timestamp": 1797125407000,
+      "source": {
+        "id": "google-news-taiwan-ai-media-generation",
+        "name": "Google News: Taiwan AI Image/Video Generation",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "media-generation"
+      ],
+      "score": 72
+    },
+    {
+      "id": "ai-6cedhj",
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor's business in China.",
+      "publishedAt": "2026-12-12T20:50:56.000Z",
+      "timestamp": 1797108656000,
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "region": "US",
+        "trust": "media"
+      },
+      "categories": [
+        "capital-market"
+      ],
+      "score": 71
+    },
+    {
+      "id": "ai-t1wjwi",
+      "title": "波蘭學者結合AI辨識宇宙粒子 赴台灣發表研究獲研討會獎項 - 商傳媒",
+      "url": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPRC1jbzlZcWp6Wmd4bVFHRS1wWWdpZF8zNkM1SHpidnZYSjhJUUdzTUxHb3ZRcWdBVG9lN016M0t3ak9uOWJ6MjlsWWlLWkpXdzBBUHhVTS1SNUdVY1NGeDNGSndzQ2swZlBieTFVdDliVmp0eXlXb0puWE5lU3FzeGNCRjFXOUg1RGtfU0M0Y2xlTjZuM1BjNXI4TnVUUmIzUG5pYzhObFVackRZU1pMWVpibTZ3T01wWnIwRWcwWTNpV2phWE9zZy1UX3RqUmNoTFRjbFZ5YTlNWjgwclZ6SVhXMzRkcUVBMEFuRHhUNDhSTkpMZDlKSklWRnlwTDl6X0poS2VabHdLc3J0ay1qdGV2ZjJTQ3hCdnduNEtpR1lTYTJ1eVVGRjJZV0M1R2tIMVBvLUw3ZUo3OUxUMXFyQ21XNFZZTjhtb2JuZVlPWGFOcFNHa3BtQ25ra0kyM3AtM1ZmNmFUbFVnaUFsR2ZKOHZIc1pOMUVQRENmdlR3LWpjVUZnSVZDR3ZLelZKSEk4OEtmWlVn?oc=5",
+      "summary": "波蘭學者結合AI辨識宇宙粒子 赴台灣發表研究獲研討會獎項 商傳媒",
+      "publishedAt": "2026-12-12T19:56:18.000Z",
+      "timestamp": 1797105378000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-2ynbat",
+      "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "summary": "OpenAI explains how Codex's Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the \"Resting\" state. The trade-off: users may hit their usage limits sooner on some tasks. The article OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repe",
+      "publishedAt": "2026-12-12T18:41:18.000Z",
+      "timestamp": 1797100878000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "foundation-models"
+      ],
+      "score": 71
+    },
+    {
+      "id": "ai-1r1md5t",
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "publishedAt": "2026-12-12T18:00:00.000Z",
+      "timestamp": 1797098400000,
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "region": "US",
+        "trust": "media"
+      },
+      "categories": [
+        "policy-safety"
+      ],
+      "score": 80
+    },
+    {
+      "id": "ai-1upvddk",
+      "title": "Florida Supreme Court cites artificial intelligence in need for new judges - Tampa Bay Times",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNcE5WMG9PdlZGUXl0b0RaeGkyaEZNUllIbEk0Qy1BWG1zNjNiSFZrYVRfc2I4clROSml5YVRoX1RvTU9Xcy12VWk4cUoyWkE0bllxSDliMWgxOVdNSUI5aFk1OFpxNVQ1MlhsTVFKZS1VcS1fYkl5UmRVeVBVZmszSUthN09reWg4UEhhOFB2SW0zZzBELTdKZUZZNjg4SDhNT2lJ?oc=5",
+      "summary": "Florida Supreme Court cites artificial intelligence in need for new judges Tampa Bay Times",
+      "publishedAt": "2026-12-12T17:58:41.000Z",
+      "timestamp": 1797098321000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 62
+    },
+    {
+      "id": "ai-rmsqdy",
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "publishedAt": "2026-12-12T17:27:55.000Z",
+      "timestamp": 1797096475000,
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "region": "US",
+        "trust": "media"
+      },
+      "categories": [
+        "capital-market"
+      ],
+      "score": 70
+    },
+    {
+      "id": "ai-1qwgcaz",
+      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+      "summary": "The UK's AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following the guidelines alone isn't enough to consider a developer safe. The article Britain's AI safety watchdog laid out its fi",
+      "publishedAt": "2026-12-12T17:18:55.000Z",
+      "timestamp": 1797095935000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "policy-safety",
+        "applications"
+      ],
+      "score": 88
+    },
+    {
+      "id": "ai-te49vz",
+      "title": "Britain's AI safety watchdog laid out its first playbook for frontier models - The Decoder",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPaVZkenRsNG82ZnFLcF91WFFSbk1nQmg4cVZ1eTNKMjM3bU1TaW9HSkJ5S1Q3UnFFOHk0SUhMN2hEdGtZR3JtLXZLVFQyOGFlckhFemZKT2QySjcxYmVOQi1pelhXdmk2MXk4Mks2aE1rUTBRQ1Y5dFZodFpQdnRiWHZYdXdyWHhQZnpOYXFHTmppem9vNmU3ZERnUEhTRGpwUUE?oc=5",
+      "summary": "Britain's AI safety watchdog laid out its first playbook for frontier models The Decoder",
+      "publishedAt": "2026-12-12T17:18:55.000Z",
+      "timestamp": 1797095935000,
+      "source": {
+        "id": "eu-ai-policy-news",
+        "name": "Google News: EU AI Policy",
+        "region": "EU",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "policy-safety"
+      ],
+      "score": 80
+    },
+    {
+      "id": "ai-gt2wli",
+      "title": "Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027 - Nasdaq",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNQlFPdHFsUWtrVExOaUtjdjdYcF93TldzWldGR1FlbWFfc3NnZGxqMlZQU09MbnJjbVRrMVppazBrckMxY3ZHTDFMa1JkczJPamdoWlJudjhkVFFxSDJJYXdRTDJnYkNKeW1MS043MVZTMlVubFJrMV9SNHFMazlHbjBYMkJTM1VRSFNjNG1WeEI5RV8zZG9YT1pUWUdiSVVkaG1fdGxPNmw?oc=5",
+      "summary": "Prediction: This Artificial Intelligence (AI) Stock Will Beat Nvidia and AMD in 2027 Nasdaq",
+      "publishedAt": "2026-12-12T14:26:00.000Z",
+      "timestamp": 1797085560000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "ai-infra"
+      ],
+      "score": 69
+    },
+    {
+      "id": "ai-11sop6r",
+      "title": "Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington - Fortune",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcWZFcU9iTFlMUDBodjI2Ul9odDNxT3ZueUozREh1X1N3ckRBNzFOZlpqN2k2R3NnZnU2cjZlUDYxYlJFaUpyNDFMbWhGc3Bual96bm1neHhpZjZhWlVqUUY3alQxN0Fobk1NVjdkR3FyajNrR051b1liYWFRQURGdll0NHhoTkUzYTI2NVlkZkUzdw?oc=5",
+      "summary": "Crypto’s next reckoning: artificial intelligence, quantum computing, and Washington Fortune",
+      "publishedAt": "2026-12-12T13:00:00.000Z",
+      "timestamp": 1797080400000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 61
+    },
+    {
+      "id": "ai-17miutc",
+      "title": "湾区XAIR大会：AI进入下半场 专家称必须坚持长期主义 - 中国新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ZUktqemFEOEdrcW1BWHczd2diR1RRTmtWVzFjd285X3dCcjdXaGx5UklkS25ZelV6eTJmQkpxaU5YdWpMT29KUXFiSk1ZZTgxN2dUcTl0TTBLWTBuS1lYalhMYmlqNGtiQ3c?oc=5",
+      "summary": "湾区XAIR大会：AI进入下半场 专家称必须坚持长期主义 中国新闻网",
+      "publishedAt": "2026-12-12T12:50:44.000Z",
+      "timestamp": 1797079844000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 61
+    },
+    {
+      "id": "ai-146zrjh",
+      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+      "summary": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It also shows clear advantages as the basis for a robot controller. The article Molmo 3 brings open-source 3D spatial understanding t",
+      "publishedAt": "2026-12-12T12:41:15.000Z",
+      "timestamp": 1797079275000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "foundation-models",
+        "robotics"
+      ],
+      "score": 77
+    },
+    {
+      "id": "ai-qcjv29",
+      "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+      "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+      "summary": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers analyzed 1,950 supplier relationships and found that an outage or data tampering at a company like Scale AI could affect several competing developers at once. The supply network also splits along national lines into US and Chinese clusters. The article OpenAI, Go",
+      "publishedAt": "2026-12-12T12:20:45.000Z",
+      "timestamp": 1797078045000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 69
+    },
+    {
+      "id": "ai-vciq1s",
+      "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+      "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+      "summary": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn't land a customer, Claude made the most sales, and Gemini misrepresented an account holder's identity. The article Real-world business test shows leading AI agents still cannot turn a profit appeared first on The De",
+      "publishedAt": "2026-12-12T11:58:53.000Z",
+      "timestamp": 1797076733000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "foundation-models",
+        "capital-market",
+        "agents"
+      ],
+      "score": 85
+    },
+    {
+      "id": "ai-1dgnc10",
+      "title": "My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia) - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNTi1Qc0c2MVJaVlJtM2hBTll0REdqbGZ5ZEF6RjBIbUVRdlhPaXpwQkctd0tGd3FDT2pFa01SZ1Jyb3NIb2tfbTl0X0hBaHVtRzJXS09OcDFEeThQWXRTck51VXluT2RPMjJxa0RWLTRoY2xQTERfdTVmTGtMWFpwVWlzYzZCdkctOWJKbmc0azJ3Q0lpajAyM0pLMGsyaU8wTnc?oc=5",
+      "summary": "My Top Artificial Intelligence (AI) Stock to Buy in December Is This Incredibly Cheap Infrastructure Provider (Hint: It Isn’t Micron or Nvidia) Yahoo Finance",
+      "publishedAt": "2026-12-12T11:56:02.000Z",
+      "timestamp": 1797076562000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "ai-infra"
+      ],
+      "score": 69
+    },
+    {
+      "id": "ai-1f78tf",
+      "title": "最新封面报道之三｜AI安全焦虑 - 财新周刊",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1RUjlYMTE1Qm55bTluR2FlRDh5YU84TElrVnU4eEFtT3pZbF9WS0JGYktYVFlHNk9LQ3JIczI1NWQteVlHT2tkcUljR0d3QjdrSG8wc3NJelBPMTVnS3cyRQ?oc=5",
+      "summary": "最新封面报道之三｜AI安全焦虑 财新周刊",
+      "publishedAt": "2026-12-12T11:39:04.000Z",
+      "timestamp": 1797075544000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 61
+    },
+    {
+      "id": "ai-1lsnd9h",
+      "title": "北京怀柔综合性国家科学中心人工智能元数空间发布 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE44UVdPZEp6QmtmZ2pjd0l2WXlDTXRSUGhzWThDeXJVWnhxSFRVdDFEYktIR3EwZE1UU254ckZRYzZQOEZvdVpzbVEwalBZUWcxSkhlZHM1M3cxb0t1akNqdHg5TVBpc2JERDQ4Nnp3bEQ?oc=5",
+      "summary": "北京怀柔综合性国家科学中心人工智能元数空间发布 中国科技网",
+      "publishedAt": "2026-12-12T11:17:33.000Z",
+      "timestamp": 1797074253000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 61
+    },
+    {
+      "id": "ai-184pnr3",
+      "title": "AI晶片出口管制愈來愈嚴！台灣供應鏈誰首當其衝？通路商陷兩難 - 經濟日報",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE43UDdYczBkTE8tRGxxZWkybHBWeFRIZXlHWFdQVTNvYklBTEZTbUVibzk2NE5EZFBXNjFKbnBCN19tMTZjanNZUzhsVU1JWXVTWnNMRTlvdDVvdmfSAWBBVV95cUxOZzNIOEl4RGVQQjlqcU1BUG40WEFpUDBXS2JLRUJrMXN2VGU0T3hBc1pMdHE5RENYbEZTeFB0WXNBcGxFcHZycGtDUGFmY0pWeDB5TlBwNnc0NXpwT2hxaFY?oc=5",
+      "summary": "AI晶片出口管制愈來愈嚴！台灣供應鏈誰首當其衝？通路商陷兩難 經濟日報",
+      "publishedAt": "2026-12-12T11:07:28.000Z",
+      "timestamp": 1797073648000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 61
+    },
+    {
+      "id": "ai-13khly2",
+      "title": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027 - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcUMtcWtOLXV0Rm16OWdBN0s4d1lWRTAwYVRCcWVYem50UDFOWkpUaHdvRGROSHZrd3ZqUjF4eHZZYzlMZ210ZmhvTUs0MjZOQXBRV295dUNIbzR3aVJUU0lYNHh6ZUhMTDVXZm5TZXpBQVZ2U1Iwd0FWcEI1ZGl3anhqMkpXNEZ0VFVVb0NXZW4?oc=5",
+      "summary": "2 No-Brainer AI Stocks to Buy Hand Over Fist for 2027 Yahoo Finance",
+      "publishedAt": "2026-12-12T11:05:02.000Z",
+      "timestamp": 1797073502000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 61
+    },
+    {
+      "id": "ai-5qcdj9",
+      "title": "我省出台“人工智能+信息通信”行动方案 - fjrb.fjdaily.com",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE04YjMxWnZRcVlTU1NJSGh0QnRWM05uMkFYTV9UVHk0VV9kZ0pNNVViZ3hjd2VRcnphTjdVM0l6Ulp0TThrdmtzanlQcThZV1h6WTA2c20tZWhjZHYyRV9sa243V1BheG51ZzZFbVBB?oc=5",
+      "summary": "我省出台“人工智能+信息通信”行动方案 fjrb.fjdaily.com",
+      "publishedAt": "2026-12-12T11:04:02.000Z",
+      "timestamp": 1797073442000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 61
+    },
+    {
+      "id": "ai-15gb61t",
+      "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+      "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+      "summary": "OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra. Still, the company is sticking to plans for an IPO in the first half of 2027. It has to if it doesn't want Anthropic to leave it behind. The article OpenAI reportedly misses nearly all November targets while still ey",
+      "publishedAt": "2026-12-12T11:01:38.000Z",
+      "timestamp": 1797073298000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "capital-market",
+        "foundation-models"
+      ],
+      "score": 87
+    },
+    {
+      "id": "ai-2g0mdw",
+      "title": "井贤栋谈蚂蚁AI布局：将持续投入AI应用，让AI惠及每一个人 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zSHFMWGdIaXhrV3dZWWtSUnloTmdxMmNqeWtzTDZ3dFFMM3lEUDg3azZ6RzRjVURyRmY4NUxGcTBJS3g1OHVEVk9fMWtmRlFZb3FkaE1laFZib2kxOUlSbEZkTGxqNXpjSUhIdXNad09WU01xb0wtVVVJeUo?oc=5",
+      "summary": "井贤栋谈蚂蚁AI布局：将持续投入AI应用，让AI惠及每一个人 新华网",
+      "publishedAt": "2026-12-12T10:31:14.000Z",
+      "timestamp": 1797071474000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 60
+    },
+    {
+      "id": "ai-nt12vz",
+      "title": "As holiday shopping picks up, more businesses are turning to artificial intelligence to help prevent shoplifting. - Facebook",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNZjNMbzlweFo3c2V3SHVBbjR4ZmFuZXc1NGdzQVBtZEcxc1B0M242ZHpnOHFfM0NyMWtheTlIWUNXamd3M0hxcFpHWVkzSktJLVc1dVlwdGdJT3M1aHVMTGpJNlg2QlhFaTVfdkxMT09ReXJsbVBLN250dW9MUjBsb1FLeFZ3QnJ6cDNXZ1cydE8zeEpKLThvQ3Fad1pWZTlQazRmaFByYUg1dXJvWlZCZ2p4aEhGMFdhaWhvb05EZHVhNWdFM3RLSHZsczgteEhHS2pXXzBFT0lkQQ?oc=5",
+      "summary": "As holiday shopping picks up, more businesses are turning to artificial intelligence to help prevent shoplifting. Facebook",
+      "publishedAt": "2026-12-12T10:01:20.000Z",
+      "timestamp": 1797069680000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "capital-market"
+      ],
+      "score": 68
+    },
+    {
+      "id": "ai-iv1jkb",
+      "title": "日本 KFC 宣傳圖疑用 AI 生成炒車！蜜瓜梳打連冰塊都變綠色 網民：睇落似有毒！ - ezone.hk",
+      "url": "https://news.google.com/rss/articles/CBMitgNBVV95cUxOZTdJUXhjcExsYVItaXB1Q1pjVGhUaVBwS09FMTJndFZDbFAwdXhULVNnamdpUGQ4dndRbndOWTBqS0Q4anBqbGR1TFd0SEdxY3djTDFHbWhxS3ZMVVFja2w3amRkb0lYc01SRUd6em41TlQ1VkozTi1kOHFiYmh4S2VabkJncTBSSm01UHJEZloxMXhkR0kyME81Ym9mdHdQOEtBUDZHeGVOTzVVcVh5NVhqODkzRmpJdllRR3NScVZ0Y3lYZVYxX0FOQVZVbmpERVdsZVlIWTZ3OEdTalM3NUpPN0tmckFIZU5FbFZsbDlDX2M4RTBQcnN2c0NGcEpPRjNhTkpwbWJFSEF6aXdlMjlmTi1vLXMwTG1nbHZ2YlZ0NkMtdnc3S1RHN0ppbXpsVVZCZnhjZ2JJRHZ1bWhrRlZtdGVjdkFOblZ2RDVmVlU3RGI3VWVYUDl4RVRsS0lrRWQtajZxOTJmcUIyek9nVTlLQU9fMmR0OXNQRlVDZ1VpeVR1VGRtY0h5enFROU9qWTlKRVRDdjVyMGRrVkJTZ2ZOb0FWLUtMXzNLNnptQWF2UklTOFE?oc=5",
+      "summary": "日本 KFC 宣傳圖疑用 AI 生成炒車！蜜瓜梳打連冰塊都變綠色 網民：睇落似有毒！ ezone.hk",
+      "publishedAt": "2026-12-12T09:39:25.000Z",
+      "timestamp": 1797068365000,
+      "source": {
+        "id": "google-news-taiwan-ai-media-generation",
+        "name": "Google News: Taiwan AI Image/Video Generation",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "media-generation"
+      ],
+      "score": 68
+    },
+    {
+      "id": "ai-1lh3vgj",
+      "title": "北京大学中层干部人工智能素养提升专题研修班举行 - 北京大学新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PSi1pVzltOVhlRU84TEdGYy15TnFFM0FmM2xUUllTUFVuZGZkT083UzUtd1F4dUlFcDRIczJxSjU5TFRsVGk0aFBSWjJLbE9QLUtWUnJ3Tk0?oc=5",
+      "summary": "北京大学中层干部人工智能素养提升专题研修班举行 北京大学新闻网",
+      "publishedAt": "2026-12-12T09:06:42.000Z",
+      "timestamp": 1797066402000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 60
+    },
+    {
+      "id": "ai-jdawat",
+      "title": "专栏｜AI投资者忽视了显而易见的风险 - 财新周刊",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5EVHVScllIbk9pTW5ZOUkxSFdSM0FPM2J0aTQtQmpQR3ppSjdXbF9TdFlLSGk5dWFNS0FCczJOWGlSV0ZyNzdfSG5PbnFjQTh1QkNzUGJMSnNBUnViN2Z1UQ?oc=5",
+      "summary": "专栏｜AI投资者忽视了显而易见的风险 财新周刊",
+      "publishedAt": "2026-12-12T08:08:52.000Z",
+      "timestamp": 1797062932000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 60
+    },
+    {
+      "id": "ai-1lyqtrr",
+      "title": "美國擴大出口管制項目 納入量子運算相關科技",
+      "url": "https://www.cna.com.tw/news/aopl/202612120115.aspx",
+      "summary": "（中央社華盛頓11日綜合外電報導）根據美國政府「聯邦公報」今天公告，美國將針對特定關鍵量子與半導體商品實施全球出口許可管制，顯示華府日益擔憂這類技術可能威脅通用加密系統的安全。",
+      "publishedAt": "2026-12-12T08:08:05.000Z",
+      "timestamp": 1797062885000,
+      "source": {
+        "id": "cna-tech",
+        "name": "中央社科技",
+        "region": "Taiwan",
+        "trust": "media"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 60
+    },
+    {
+      "id": "ai-1pus9zn",
+      "title": "Anthropic早期投资人指责AI实验室重利润轻安全 呼吁暂停训练新模型 - 东方财富网",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9rVE5hZ0xiVERnOEUxaFkxWkw0U2J1d2dfbWJHY3h4NEdFODhMUEpyU1lWcUladWM2NTFiaWZqcGt1a0xJN3U4ZUJZUUtxRmNWcHNiNk9sb3lCQ3BFSWcxRzJPdHQydw?oc=5",
+      "summary": "Anthropic早期投资人指责AI实验室重利润轻安全 呼吁暂停训练新模型 东方财富网",
+      "publishedAt": "2026-12-12T07:50:36.000Z",
+      "timestamp": 1797061836000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 60
+    },
+    {
+      "id": "ai-1tgsc7e",
+      "title": "算力、模型环节分化显现 AI产业进入“达尔文时刻” - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5sRG1LaTd0aFFHM1E5M2hHdVZjSkNPRDFqb2VKaDlfaFRGeDA1V2J0eWdmdUdhMkFGS19aNWExbllDQ0duVDFoRQ?oc=5",
+      "summary": "算力、模型环节分化显现 AI产业进入“达尔文时刻” 财联社",
+      "publishedAt": "2026-12-12T07:38:55.000Z",
+      "timestamp": 1797061135000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 60
+    },
+    {
+      "id": "ai-1m5k1wf",
+      "title": "中国—印尼人工智能应用合作中心在雅加达启动 - 人民日报",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1iWWtTWnVSYk5fai11ak4yTUdLbm16V1A2QlgzQm1pQnplYlBXMlVJd3RrQ1dzTDhvRHFUbDFiUVVsQkVBVjBWSEkxRU1FNXphdUlrLTh5LU83Y3k3ZGJZTEpTR1paWkFNT3NQLVdfYWxYV0tHX0xycnctQnhXTFk?oc=5",
+      "summary": "中国—印尼人工智能应用合作中心在雅加达启动 人民日报",
+      "publishedAt": "2026-12-12T06:16:06.000Z",
+      "timestamp": 1797056166000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 59
+    },
+    {
+      "id": "ai-1osnmwg",
+      "title": "英國再發5張離岸碳封存新執照 封存量上看3億噸",
+      "url": "https://www.cna.com.tw/news/ait/202612120086.aspx",
+      "summary": "（中央社倫敦11日綜合外電報導）英國北海轉型管理局（NSTA）宣布，已完成第二輪離岸碳封存執照招標，共核發5張新開發執照給挪威國家石油公司（Equinor）等能源企業，進一步推進減碳基礎設施布局。",
+      "publishedAt": "2026-12-12T05:32:00.000Z",
+      "timestamp": 1797053520000,
+      "source": {
+        "id": "cna-tech",
+        "name": "中央社科技",
+        "region": "Taiwan",
+        "trust": "media"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 59
+    },
+    {
+      "id": "ai-161h2cy",
+      "title": "🔥 The bad news years of artificial intelligence - Exponential View | Azeem Azhar",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5FeEU1TzVVU1pYZzREcTZNSXJ2d1hLYVI2RVctcHBJLWpkQjZCU0VjUEpHSzNNV00tWmw4VXhQWDZZeWdkMWtjMGlRdEZLRzNVRVpDV21BYUoxQm9rNENkZWhzQXBCemVVcHdzbGRNelA0OEN0aXJV?oc=5",
+      "summary": "🔥 The bad news years of artificial intelligence Exponential View | Azeem Azhar",
+      "publishedAt": "2026-12-12T05:14:27.000Z",
+      "timestamp": 1797052467000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 59
+    },
+    {
       "id": "ai-k1qnwp",
       "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
       "url": "https://arxiv.org/abs/2612.15599",
@@ -225,7 +880,7 @@
         "policy-safety",
         "capital-market"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-1inaf2n",
@@ -243,7 +898,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-1mlycw9",
@@ -262,7 +917,7 @@
         "media-generation",
         "foundation-models"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-56tlr",
@@ -280,7 +935,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-1xg7pd9",
@@ -300,7 +955,7 @@
         "foundation-models",
         "media-generation"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-q1xgry",
@@ -318,7 +973,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-16q2xg0",
@@ -338,7 +993,7 @@
         "ai-infra",
         "policy-safety"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-m8t7iq",
@@ -357,7 +1012,7 @@
         "agents",
         "capital-market"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-1b0xjji",
@@ -376,7 +1031,7 @@
         "agents",
         "foundation-models"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-m46fx8",
@@ -396,7 +1051,7 @@
         "agents",
         "policy-safety"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-zqshoj",
@@ -415,7 +1070,7 @@
         "foundation-models",
         "agents"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-1cxrilg",
@@ -434,7 +1089,7 @@
         "ai-infra",
         "policy-safety"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-ldyjoj",
@@ -453,7 +1108,7 @@
         "foundation-models",
         "policy-safety"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-iowkx",
@@ -471,7 +1126,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-ui0k42",
@@ -489,7 +1144,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-113vp9e",
@@ -507,7 +1162,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-1a2z2u4",
@@ -525,7 +1180,7 @@
       "categories": [
         "agents"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-8fvxxt",
@@ -543,7 +1198,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-1fo9k3h",
@@ -562,7 +1217,7 @@
         "foundation-models",
         "agents"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-9ksjzq",
@@ -582,7 +1237,7 @@
         "policy-safety",
         "capital-market"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-xwx23c",
@@ -601,7 +1256,7 @@
         "media-generation",
         "capital-market"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-1v1smsd",
@@ -620,7 +1275,7 @@
         "agents",
         "applications"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-14w6638",
@@ -638,7 +1293,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-zfce30",
@@ -658,7 +1313,7 @@
         "agents",
         "media-generation"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-1gd6xxs",
@@ -676,7 +1331,7 @@
       "categories": [
         "agents"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-1t3gi4i",
@@ -694,7 +1349,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-15nhxtt",
@@ -714,7 +1369,7 @@
         "open-source",
         "capital-market"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-188tb9q",
@@ -734,7 +1389,7 @@
         "ai-infra",
         "foundation-models"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-1ntjm6l",
@@ -754,7 +1409,7 @@
         "agents",
         "ai-infra"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-1wxz9o8",
@@ -774,7 +1429,7 @@
         "ai-infra",
         "policy-safety"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-348v09",
@@ -792,7 +1447,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-1teiu06",
@@ -850,7 +1505,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-c13om",
@@ -868,7 +1523,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-hhcanp",
@@ -888,7 +1543,7 @@
         "foundation-models",
         "applications"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-1c8ty55",
@@ -907,7 +1562,7 @@
         "agents",
         "foundation-models"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-12qcrc8",
@@ -926,7 +1581,7 @@
         "ai-infra",
         "foundation-models"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-1typu8",
@@ -946,7 +1601,7 @@
         "foundation-models",
         "policy-safety"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-amd0jc",
@@ -966,7 +1621,7 @@
         "ai-infra",
         "policy-safety"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-94kxi7",
@@ -984,7 +1639,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-1ukj2u1",
@@ -1002,7 +1657,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-kl8iqa",
@@ -1021,7 +1676,7 @@
         "policy-safety",
         "capital-market"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-irk8sg",
@@ -1040,7 +1695,7 @@
         "foundation-models",
         "ai-infra"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-19byehw",
@@ -1059,7 +1714,7 @@
         "ai-infra",
         "capital-market"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-1hi0ar9",
@@ -1077,7 +1732,7 @@
       "categories": [
         "ai-infra"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-1cil885",
@@ -1095,7 +1750,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-1txk16l",
@@ -1113,7 +1768,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-ppey5c",
@@ -1131,7 +1786,7 @@
       "categories": [
         "robotics"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-ozxkgr",
@@ -1149,7 +1804,7 @@
       "categories": [
         "ai-infra"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-1izuiks",
@@ -1167,7 +1822,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-1r70r4b",
@@ -1187,7 +1842,7 @@
         "ai-infra",
         "ai-science"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-t65nsk",
@@ -1206,7 +1861,7 @@
         "foundation-models",
         "ai-infra"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-xua6oq",
@@ -1265,7 +1920,7 @@
         "applications",
         "capital-market"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-180vmz",
@@ -1284,7 +1939,7 @@
         "foundation-models",
         "ai-infra"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-2skhmf",
@@ -1302,7 +1957,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-s1lpjo",
@@ -1340,7 +1995,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-1eikawd",
@@ -1360,7 +2015,7 @@
         "policy-safety",
         "open-source"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-1x0kw58",
@@ -1380,7 +2035,7 @@
         "open-source",
         "ai-infra"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-qg7lm9",
@@ -1400,7 +2055,7 @@
         "policy-safety",
         "open-source"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-5uotgv",
@@ -1419,7 +2074,7 @@
         "agents",
         "foundation-models"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-10sxq4w",
@@ -1437,7 +2092,7 @@
       "categories": [
         "agents"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-1pqxe7x",
@@ -1457,7 +2112,7 @@
         "agents",
         "ai-infra"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-j8yhd8",
@@ -1475,7 +2130,7 @@
       "categories": [
         "agents"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-hd1rgy",
@@ -1493,7 +2148,7 @@
       "categories": [
         "agents"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-4dsa9l",
@@ -1533,7 +2188,7 @@
         "ai-infra",
         "policy-safety"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-vq6xlf",
@@ -1552,7 +2207,7 @@
         "agents",
         "foundation-models"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-3qy48t",
@@ -1570,7 +2225,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 95
+      "score": 89
     },
     {
       "id": "ai-1eal77e",
@@ -1589,7 +2244,7 @@
         "agents",
         "foundation-models"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-10kh8v",
@@ -1607,7 +2262,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-evt8tl",
@@ -1626,7 +2281,7 @@
         "agents",
         "applications"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-1n4yav7",
@@ -1645,7 +2300,7 @@
         "foundation-models",
         "ai-science"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-1ktgnle",
@@ -1663,7 +2318,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-hbug87",
@@ -1681,7 +2336,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-tutxw",
@@ -1700,7 +2355,7 @@
         "policy-safety",
         "foundation-models"
       ],
-      "score": 100
+      "score": 97
     },
     {
       "id": "ai-igrn96",
@@ -1718,7 +2373,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-1rintr2",
@@ -1737,7 +2392,7 @@
         "agents",
         "applications"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-cw1o5e",
@@ -1756,7 +2411,7 @@
         "robotics",
         "policy-safety"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-13g4w3p",
@@ -1775,7 +2430,7 @@
         "agents",
         "applications"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-xfi4kf",
@@ -1793,7 +2448,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-1jczyw1",
@@ -1812,7 +2467,7 @@
         "foundation-models",
         "applications"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-pro8aw",
@@ -1830,7 +2485,7 @@
       "categories": [
         "open-source"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-1t9fpic",
@@ -1848,7 +2503,7 @@
       "categories": [
         "agents"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-ypiqbp",
@@ -1867,7 +2522,7 @@
         "policy-safety",
         "capital-market"
       ],
-      "score": 100
+      "score": 97
     },
     {
       "id": "ai-780jlc",
@@ -1906,7 +2561,7 @@
         "policy-safety",
         "open-source"
       ],
-      "score": 100
+      "score": 97
     },
     {
       "id": "ai-1sw9jr7",
@@ -1924,7 +2579,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-11vbfzw",
@@ -1942,7 +2597,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-13gfwda",
@@ -1960,7 +2615,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-1k2t2zz",
@@ -1978,7 +2633,7 @@
       "categories": [
         "agents"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-2etqrq",
@@ -1996,7 +2651,7 @@
       "categories": [
         "agents"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-1j9ubjr",
@@ -2014,7 +2669,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-10muq3",
@@ -2054,7 +2709,7 @@
         "ai-infra",
         "applications"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-15h0xcd",
@@ -2073,7 +2728,7 @@
         "agents",
         "foundation-models"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-q7a3gm",
@@ -2091,7 +2746,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-18xlu6d",
@@ -2109,7 +2764,7 @@
       "categories": [
         "open-source"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-1gqrtb3",
@@ -2128,7 +2783,7 @@
         "agents",
         "applications"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-xz41fr",
@@ -2167,7 +2822,7 @@
         "agents",
         "policy-safety"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-1p8rkch",
@@ -2185,7 +2840,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-a2vxl6",
@@ -2203,7 +2858,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-6h8gbh",
@@ -2221,7 +2876,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-19eesu0",
@@ -2239,7 +2894,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-q72i88",
@@ -2258,7 +2913,7 @@
         "ai-infra",
         "policy-safety"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-18e0tx4",
@@ -2276,7 +2931,7 @@
       "categories": [
         "open-source"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-5uja5a",
@@ -2294,7 +2949,7 @@
       "categories": [
         "agents"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-1wlyt3m",
@@ -2313,7 +2968,7 @@
         "ai-infra",
         "policy-safety"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-14bwp90",
@@ -2331,7 +2986,7 @@
       "categories": [
         "ai-science"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-1w3t8eh",
@@ -2350,7 +3005,7 @@
         "agents",
         "capital-market"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-1hl9rxi",
@@ -2370,7 +3025,7 @@
         "foundation-models",
         "agents"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-1r9e2rk",
@@ -2408,7 +3063,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-9q1ecp",
@@ -2426,7 +3081,7 @@
       "categories": [
         "robotics"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-1nz3ds9",
@@ -2446,7 +3101,7 @@
         "agents",
         "applications"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-14zzt41",
@@ -2464,7 +3119,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-scw14v",
@@ -2482,7 +3137,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-57dkhp",
@@ -2500,7 +3155,7 @@
       "categories": [
         "capital-market"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-1wrm8zb",
@@ -2520,7 +3175,7 @@
         "open-source",
         "capital-market"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-1b4hasx",
@@ -2538,7 +3193,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-vixj6t",
@@ -2556,7 +3211,7 @@
       "categories": [
         "robotics"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-106s2gb",
@@ -2575,7 +3230,7 @@
         "agents",
         "robotics"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-1wr4cck",
@@ -2595,7 +3250,7 @@
         "policy-safety",
         "open-source"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-hx451o",
@@ -2613,7 +3268,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-1cak9e7",
@@ -2631,7 +3286,7 @@
       "categories": [
         "applications"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-1xt2jor",
@@ -2649,7 +3304,7 @@
       "categories": [
         "media-generation"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-c62cdr",
@@ -2668,7 +3323,7 @@
         "ai-infra",
         "policy-safety"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-164kdrq",
@@ -2686,7 +3341,7 @@
       "categories": [
         "robotics"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-x4fhmv",
@@ -2704,7 +3359,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-om3dfu",
@@ -2723,7 +3378,7 @@
         "agents",
         "robotics"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-1t5nr26",
@@ -2743,7 +3398,7 @@
         "ai-infra",
         "media-generation"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-1rpy4km",
@@ -2761,7 +3416,7 @@
       "categories": [
         "media-generation"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-1rm4h34",
@@ -2781,7 +3436,7 @@
         "open-source",
         "capital-market"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-17n4jp2",
@@ -2799,7 +3454,7 @@
       "categories": [
         "ai-infra"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-1j2012f",
@@ -2817,7 +3472,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-l7hhpv",
@@ -2835,7 +3490,7 @@
       "categories": [
         "ai-infra"
       ],
-      "score": 85
+      "score": 79
     },
     {
       "id": "ai-1qmlr9e",
@@ -2854,7 +3509,7 @@
         "foundation-models",
         "ai-infra"
       ],
-      "score": 93
+      "score": 87
     },
     {
       "id": "ai-sewar3",
@@ -2874,7 +3529,7 @@
         "policy-safety",
         "foundation-models"
       ],
-      "score": 100
+      "score": 95
     },
     {
       "id": "ai-1rxyzwc",
@@ -2892,7 +3547,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 71
     },
     {
       "id": "ai-1fj3ms8",
@@ -2912,679 +3567,7 @@
         "policy-safety",
         "capital-market"
       ],
-      "score": 100
-    },
-    {
-      "id": "ai-1uuoi4q",
-      "title": "Coordinated KV Cache Residency and Adaptive Prefix Eviction for Agentic LLM Serving",
-      "url": "https://arxiv.org/abs/2612.16206",
-      "summary": "arXiv:2612.16206v1 Announce Type: cross Abstract: Agentic LLM workloads send long multi-turn prompts with short outputs, so reusing the key-value (KV) cache of repeated prefixes is the main lever for reducing time-to-first-token (TTFT). Serving systems spread this cache over the accelerator memory of multiple data-parallel instances and a shared host-memory pool, yet use the aggregate capacity poorly: tiers keep dupl",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "ai-infra",
-        "foundation-models",
-        "agents"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-x1nrcc",
-      "title": "FlyRouter: Measured Fly Motion Circuits as Routing Priors for Video Object Detection",
-      "url": "https://arxiv.org/abs/2612.16211",
-      "summary": "arXiv:2612.16211v1 Announce Type: cross Abstract: High-resolution video detectors spend most of their computation where nothing new happens, so deciding where to compute is itself a perception problem. The fly visual system faces an analogous pressure: it extracts behaviourally relevant motion with a small recurrent circuit whose wiring is known synapse by synapse. We ask whether this wiring is a useful prior beyond ",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-1cewa4t",
-      "title": "Uncertainty as an Underconstrained Axis in Lossy Compression",
-      "url": "https://arxiv.org/abs/2612.16217",
-      "summary": "arXiv:2612.16217v1 Announce Type: cross Abstract: Classical rate-distortion theory minimises expected distortion at a given coding rate but does not constrain the uncertainty of the reconstructed signal at the decoder. Predictive uncertainty U is here formalised as the conditional variance of the reconstruction given the source, and shown to be an underconstrained degree of freedom of RD-optimal compression with a me",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-19qmlmu",
-      "title": "LTD3: Long-Tailed Dataset Distillation with Diverse Experts",
-      "url": "https://arxiv.org/abs/2612.16219",
-      "summary": "arXiv:2612.16219v1 Announce Type: cross Abstract: The task of dataset distillation (DD) compresses a large training set into a small synthetic set while retaining the essential information needed to train models. Most DD methods, however, are developed for balanced class distributions and struggle on long-tailed datasets. Recent long-tailed DD methods attempt to address this issue within a decoupled DD framework by u",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "open-source"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-iilvqu",
-      "title": "LabFixer: A Policy-Agnostic Execution Framework for Reliable Embodied Manipulation in Biomedical Laboratories",
-      "url": "https://arxiv.org/abs/2612.16223",
-      "summary": "arXiv:2612.16223v1 Announce Type: cross Abstract: Embodied AI aims to translate perception and task understanding into physical actions, yet biomedical laboratories pose particular challenges: transparent containers, reflective surfaces, and complex instruments complicate visual grounding and precise interaction. Consequently, even capable manipulation policies may fail to achieve intended physical outcomes when smal",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "robotics",
-        "policy-safety"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-o30e88",
-      "title": "Residual Proposal Pursuit for Pre-Semantic Auditory Object Individuation of Music Mixtures",
-      "url": "https://arxiv.org/abs/2612.16224",
-      "summary": "arXiv:2612.16224v1 Announce Type: cross Abstract: Music source separation is commonly formulated as conditioned extraction, where descriptions or aligned references specify what to be recovered. This paradigm is powerful, but leaves a fundamental problem: how should a scene be organized before any of its components is named or described? We study this as pre-semantic auditory object individuation, the formation of co",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-1v6rwej",
-      "title": "Zero-Shot Multi-Agent Graph Reinforcement Learning for Distributed Active Voltage Control",
-      "url": "https://arxiv.org/abs/2612.16236",
-      "summary": "arXiv:2612.16236v1 Announce Type: cross Abstract: Multi-agent reinforcement learning (MARL) has emerged as a promising approach to active voltage control in distribution networks, with controllable devices (e.g. photovoltaic inverters) treated as agents that keep voltages within limits. However, existing distributed policies are trained and evaluated on one network, so each new network needs its own simulator and tra",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents",
-        "policy-safety"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-1wq3v9c",
-      "title": "Learning Latent Skills for Hierarchical World Models",
-      "url": "https://arxiv.org/abs/2612.16244",
-      "summary": "arXiv:2612.16244v1 Announce Type: cross Abstract: Skills provide reusable behavioral templates that humans draw on to guide their behavior while adapting their movements to different contexts. Learning such skills from videos without action labels remains challenging because latent actions capture local visual transitions, while task instructions describe goals over longer time horizons. Existing approaches often req",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "robotics"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-djhmxw",
-      "title": "Equations, Not Networks: LLM-Written Robot Models for Data-Efficient Control from One Video",
-      "url": "https://arxiv.org/abs/2612.16265",
-      "summary": "arXiv:2612.16265v1 Announce Type: cross Abstract: Robot controllers are typically trained either in a high-fidelity physics simulator or through extensive online interaction with the physical system. We investigate a third approach in which a large language model (LLM) observes a short demonstration video and writes a compact, differentiable physical model of the robot as equations in code. The model's physical const",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models",
-        "robotics"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-udxjxe",
-      "title": "Interactive Navigation for Open-Vocabulary Object Goals in Cluttered Environments",
-      "url": "https://arxiv.org/abs/2612.16268",
-      "summary": "arXiv:2612.16268v1 Announce Type: cross Abstract: Object-goal navigation (ObjectNav) is a fundamental problem in embodied intelligence, requiring an agent to localize and reach a target object in an unknown environment. While existing ObjectNav methods show great promise in well-defined simulators, real-world environments with open-set objects and cluttered layouts, pose significant challenges in exploration for open",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents",
-        "robotics"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-m5f57",
-      "title": "Linguistic and Orientation Anchoring: Diagnosing VLM Failures in Fine-Grained Visual Matching",
-      "url": "https://arxiv.org/abs/2612.16273",
-      "summary": "arXiv:2612.16273v1 Announce Type: cross Abstract: Vision-language models (VLMs) excel across many multimodal tasks but still struggle with fine-grained visual comparison. Prior work attributes this weakness to linguistic anchoring: models map visual tokens to interpretable linguistic representations and reason in the linguistic space, potentially overlooking details that are difficult to verbalize. We first analyze f",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-jxgjj4",
-      "title": "SAVER: Leveraging Successful Demonstrations for Anomaly Diagnosis and Factor-Guided VLA Execution Recovery",
-      "url": "https://arxiv.org/abs/2612.16278",
-      "summary": "arXiv:2612.16278v1 Announce Type: cross Abstract: Recent advances in vision-language-action (VLA) models have demonstrated strong generalization in robotic manipulation, yet long-horizon execution remains vulnerable to perception and control disturbances. Existing monitors detect anomalies but lack physical attribution, while rollback recovery can discard valid progress. Moreover, failure annotations remain costly de",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "robotics",
-        "ai-infra"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-as6tu",
-      "title": "Informing the Base Policy with Manipulator State for Coordinated Quadrupedal Loco-Manipulation",
-      "url": "https://arxiv.org/abs/2612.16279",
-      "summary": "arXiv:2612.16279v1 Announce Type: cross Abstract: Loco-manipulation policy learning for quadrupedal manipulators is an important yet challenging problem that requires whole-body coordination. A common learning-based paradigm is hierarchical: a base policy is trained for locomotion and paired with an arm controller, on top of which a higher-level policy generates base and manipulator commands. Such a base policy track",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "robotics",
-        "policy-safety"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-fkjrlr",
-      "title": "Validation of Moremi Asabia Agent on the Ethio-CXR Dataset: A Radiologist-Reviewed Diagnostic Accuracy Study",
-      "url": "https://arxiv.org/abs/2612.16282",
-      "summary": "arXiv:2612.16282v1 Announce Type: cross Abstract: Chest radiographs guide everyday clinical decisions for heart and lung disease, but timely expert interpretation is difficult to access across most health systems worldwide. Multimodal vision-language models can now generate complete narrative reports, but systems developed predominantly on Western hospital data often misinterpret radiographs from regions with differe",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models",
-        "agents",
-        "open-source"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-1ljvk6h",
-      "title": "Reference Contamination in Time-Series Anomaly Detection: Lessons from a 28,700-Meter Water Utility Deployment",
-      "url": "https://arxiv.org/abs/2612.16283",
-      "summary": "arXiv:2612.16283v1 Announce Type: cross Abstract: Many anomaly detectors judge a reading against the same entity's recent history. When a fault persists, that history fills with the fault and the contrast disappears. We measured this reference contamination in a service that ranks household water meters for inspection in Anyang, South Korea. Of the 4,722 meters flagged by our night-flow rules, 82.3% already showed a ",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-qmubug",
-      "title": "Omega Ratio Optimization in Markov Decision Processes",
-      "url": "https://arxiv.org/abs/2612.16322",
-      "summary": "arXiv:2612.16322v1 Announce Type: cross Abstract: This paper studies Omega ratio optimization in discrete-time Markov decision processes (MDPs) with finite state and action spaces. As a risk measure contrasting expected gains and losses against a target, the fractional and positive-part structure of the Omega ratio precludes direct use of standard Bellman equations and the dynamic programming principle. We develop a ",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models",
-        "policy-safety"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-532oni",
-      "title": "Changing Only the Final Selection Rule in Prompt Search: A Descriptive Study and a Preregistered Replication",
-      "url": "https://arxiv.org/abs/2612.16329",
-      "summary": "arXiv:2612.16329v1 Announce Type: cross Abstract: Automatic prompt optimisers end by returning one candidate from a pool of scored candidates. On an imbalanced classification task this last step decides how the minority class is treated. We compared two rules for selecting the final prompt from each completed search, validation accuracy and balanced validation accuracy, applied to the same pool, and compared the two ",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-e20rnx",
-      "title": "Perturbing the Path: Hard-Clock Flow Matching as a Limited-Data Regularizer",
-      "url": "https://arxiv.org/abs/2612.16330",
-      "summary": "arXiv:2612.16330v1 Announce Type: cross Abstract: In flow matching (FM) with a shared linear interpolation schedule across spatial locations, the source latent, current state, and time uniquely determine the target velocity. When training data are scarce, this relationship may encourage the model to memorize individual training examples. Common limited-data remedies modify the data pipeline, model architecture, or op",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "ai-infra"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-8286hi",
-      "title": "STARFlow Policy: Learning Robot Actions with Normalizing Flows",
-      "url": "https://arxiv.org/abs/2612.16334",
-      "summary": "arXiv:2612.16334v1 Announce Type: cross Abstract: We introduce STARFlow Policy, a generative model that uses autoregressive normalizing flows to learn the joint distribution of a robot's next several continuous actions given its observations and task. Building on recent advances in TARFlow-based image generation, we model each action chunk with invertible Transformer blocks that alternate between forward and reverse ",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models",
-        "media-generation",
-        "robotics"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-1urml8i",
-      "title": "From Change Captions to Semantic Tags: Multi-Task Change Understanding in Remote Sensing",
-      "url": "https://arxiv.org/abs/2612.16338",
-      "summary": "arXiv:2612.16338v1 Announce Type: cross Abstract: Remote sensing change captions describe temporal differences in natural language, but variations in terminology make their semantic content difficult to compare across datasets. We develop a language-model-assisted caption-to-tag procedure that extracts evidence from reference captions and applies two taxonomy mappings to produce multi-label targets for objects, attri",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "open-source"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-vk3moz",
-      "title": "DeepAM: Tropical Cyclone Intensity Forecasting via Storm-Centered Angular-Momentum Field Learning",
-      "url": "https://arxiv.org/abs/2612.16346",
-      "summary": "arXiv:2612.16346v1 Announce Type: cross Abstract: Data-driven weather models typically predict atmospheric variables on fixed grids, and data-driven tropical cyclone (TC) models regress storm attributes directly. Each formulation carries a representation limitation. The fixed grid discards the cylindrical geometry that organizes a translating vortex, so the storm's structural inductive bias cannot be exploited, and t",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-1rg46h",
-      "title": "Auditing Biological Plausibility Claims in Neural Architectures with Structural--Functional Connectomic Assays",
-      "url": "https://arxiv.org/abs/2612.16348",
-      "summary": "arXiv:2612.16348v1 Announce Type: cross Abstract: Biological analogies can guide neural architecture design. Evaluating claims of biological plausibility requires distinguishing hypotheses about fixed wiring, stimulus-conditioned activity, and the link between structure and dynamics. We propose a claim-specific audit that pairs each hypothesis with a measured object, metric, control, and failure mode. The assays meas",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "policy-safety"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-1bspggi",
-      "title": "HeCo: Fast-Slow Hebbian Co-Processors for Frozen Language Models: Compositional State Tracking with Single-Token Answers and Optimizer-Free Updates",
-      "url": "https://arxiv.org/abs/2612.16354",
-      "summary": "arXiv:2612.16354v1 Announce Type: cross Abstract: Following a sequence of state-changing instructions requires remembering each entity's episode-specific starting state while reusing or revising the underlying transition rules across episodes. To isolate these two memory functions without modifying pretrained weights, we introduce HeCo, an external fast-slow Hebbian co-processor placed between the final normalization",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-v7x6sq",
-      "title": "Cost-Aware Active Diagnosis and Trustworthy Causal Experience Reuse for Failure Recovery in CFD Agents",
-      "url": "https://arxiv.org/abs/2612.16358",
-      "summary": "arXiv:2612.16358v1 Announce Type: cross Abstract: CFD agents can detect solver failures and incorrect simulation results, yet selecting an effective repair remains difficult when similar symptoms arise from different causes. Repeated trial and error wastes computation, while reusing successful repairs without checking their causal basis can propagate unnecessary changes and incorrect diagnoses. We present a plug-in t",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-12soaon",
-      "title": "CareCall-Bench: Do AI Front-Desk Agents Stay Safe and Private When Patients Call in Hinglish?",
-      "url": "https://arxiv.org/abs/2612.16375",
-      "summary": "arXiv:2612.16375v1 Announce Type: cross Abstract: Hospitals are beginning to let AI agents answer their front-desk phone lines, yet there is no public way to check whether such agents book the right appointment, recognise an emergency hidden in a routine request, or refuse to change one patient's appointment at another caller's request. We introduce CareCall-Bench, an open benchmark of simulated hospital front-desk c",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents",
-        "policy-safety",
-        "open-source"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-11fhm0m",
-      "title": "Beyond Reconstruction: A Multi-Level Benchmark with SVG-Specific Quality Metrics for Image-to-SVG Generation",
-      "url": "https://arxiv.org/abs/2612.16386",
-      "summary": "arXiv:2612.16386v1 Announce Type: cross Abstract: Existing image-to-SVG benchmarks typically focus on individual task settings, limiting systematic evaluation across diverse input conditions. For evaluation, generic visual similarity metrics do not fully align with human preferences for photo-to-SVG abstraction, and generic aesthetic scorers face domain shift and category-dependent biases on SVGs. To address these li",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "policy-safety",
-        "open-source",
-        "capital-market"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-1spc0hj",
-      "title": "Thinking is Talking: Looped Transformers Natively Support Latent Communication",
-      "url": "https://arxiv.org/abs/2612.16395",
-      "summary": "arXiv:2612.16395v1 Announce Type: cross Abstract: Latent communication enables language models to exchange internal representations without natural language as an intermediary. In looped Transformers, the output of a computational module can serve as its own input in the next iteration. Since this output can be processed by the module itself, it should likewise be consumable by another instance of the same module. Th",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models",
-        "ai-infra"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-1173vav",
-      "title": "Activity Recognition Using Multimodal Data and Artificial Intelligence: Application to the Detection of the Impact Moment in Human Falls",
-      "url": "https://arxiv.org/abs/2612.16417",
-      "summary": "arXiv:2612.16417v1 Announce Type: cross Abstract: Global demographic aging is accompanied by a significant increase in falls among elderly people, the second leading cause of accidental death in this population. This thesis proposes innovative approaches for precise detection of the impact moment during falls, focusing on identifying the exact instant of ground contact to reduce false alarms and optimize emergency re",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-y2hf4x",
-      "title": "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter",
-      "url": "https://arxiv.org/abs/2612.16433",
-      "summary": "arXiv:2612.16433v1 Announce Type: cross Abstract: Public graphical user interface (GUI) agent benchmarks almost never test pixel memory, remembering how a visual item looked once off screen, so scores cannot tell when costly screenshots beat text. A task tests pixel memory only when a visual item cannot be reopened and no text recorded at the time suffices. Auditing 5,152 tasks across 14 benchmarks, we find that ever",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents",
-        "policy-safety",
-        "open-source"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-47smz8",
-      "title": "Cross-Path Sub-Hierarchy Decoding with Negative Supervision for Hierarchical Text Classification",
-      "url": "https://arxiv.org/abs/2612.16435",
-      "summary": "arXiv:2612.16435v1 Announce Type: cross Abstract: Hierarchical Text Classification (HTC) assigns documents to labels organized in a tree- or DAG-structured hierarchy. Recent sub-hierarchy generation approaches improve scalability by operating on document-specific sub-hierarchies, but ancestor-only designs restrict cross-path interaction, confine training to positive-only supervision, and prevent contrastive learning ",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-1nmixw6",
-      "title": "ReasonGrasp: Grounded Vision-Language Reasoning for Constraint-Aware and Multi-Stage Task-Oriented Grasping",
-      "url": "https://arxiv.org/abs/2612.16436",
-      "summary": "arXiv:2612.16436v1 Announce Type: cross Abstract: Vision-Language Models (VLMs) offer advanced semantic reasoning for task-oriented robotic grasping but frequently fail in physical execution due to spatial and mechanical hallucinations. This paper introduces a hybrid reasoning framework that bridges high-level semantic logic with low-level geometric precision. The architecture operates across four sequential stages. ",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "robotics"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-xvv095",
-      "title": "GeoRefiner: Geometry-Conditioned Plug-and-Play Action Refinement for Vision-Language-Action Models",
-      "url": "https://arxiv.org/abs/2612.16438",
-      "summary": "arXiv:2612.16438v1 Announce Type: cross Abstract: Vision-Language-Action (VLA) models have achieved notable progress in general-purpose robotic manipulation. However, their visual representations often lack explicit modeling and supervision of 3D spatial structure and geometric relations, which results in degraded performance under environmental perturbations and insufficient precision for contact-rich, fine-grained ",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "robotics"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-cfx5z0",
-      "title": "Brain-VPA: A Unified Eight-Part Cortico-Cerebellar Architecture for Multi-Rate Embodied Control",
-      "url": "https://arxiv.org/abs/2612.16461",
-      "summary": "arXiv:2612.16461v1 Announce Type: cross Abstract: Monolithic vision-language-action (VLA) models keep a multi-billion-parameter decoder inside the control loop, where batch-one DRAM bandwidth bounds the decision rate: a 3B-parameter FP16 autoregressive decoder on a 68 GB/s edge module needs at least 353 ms for one four-token command. Vision-Predictor-Action (VPA) and Aero-VPA remove language decoding from the loop an",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "robotics"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-vuhyrq",
-      "title": "Near-Miss Detection Verification with Retrieval-Augmented Vision Language Models",
-      "url": "https://arxiv.org/abs/2612.16462",
-      "summary": "arXiv:2612.16462v1 Announce Type: cross Abstract: Infrastructure-mounted video analytics systems flag traffic conflicts using surrogate safety measures (SSMs), which lack the scene context needed to separate genuine near-misses from false alarms. Verification requires trained reviewers and does not scale to continuous monitoring. This paper proposes a retrieval-augmented, human-in-the-loop near-miss verification fram",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "policy-safety",
-        "ai-infra"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-1hkz1aw",
-      "title": "Accurate Rounding Needn't Be Slow: FastRound for Post-Training Quantization of Vision Transformers",
-      "url": "https://arxiv.org/abs/2612.16476",
-      "summary": "arXiv:2612.16476v1 Announce Type: cross Abstract: Rounding-based reconstruction methods achieve state-of-the-art accuracy in low-bit Post-Training Quantization (PTQ) of Vision Transformers (ViTs). However, these methods typically rely on AdaRound-style optimization with 20k iterations, resulting in reconstruction times of 52.0--282.0 mins per ViT on average. This cost further recurs across bit-widths, hardware platfo",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models",
-        "ai-infra"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-1kbca23",
-      "title": "Unlocking Compositional Visual Generation via Reinforcement Learning",
-      "url": "https://arxiv.org/abs/2612.16496",
-      "summary": "arXiv:2612.16496v1 Announce Type: cross Abstract: We introduce Imago, an online reinforcement learning (RL) post-training recipe for compositional text-to-image (T2I) generation. While online RL can unlock latent compositional capability in pretrained T2I models, prior work centers on policy objectives and leaves evaluation, rewards, prompt corpora, and rollout sampling insufficiently explored. We first audit existin",
-      "publishedAt": "2026-12-12T05:00:00.000Z",
-      "timestamp": 1797051600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "policy-safety",
-        "foundation-models",
-        "capital-market"
-      ],
-      "score": 100
+      "score": 95
     }
   ],
   "errors": [
