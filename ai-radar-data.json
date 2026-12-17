@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-17T06:00:19.649Z",
+  "generatedAt": "2026-12-17T17:57:02.783Z",
   "windowDays": 21,
   "totalItems": 180,
   "sourceCount": 28,
@@ -208,6 +208,1524 @@
   ],
   "items": [
     {
+      "id": "ai-ekma9u",
+      "title": "Granite Switch 4.1.2: Augmenting Frontier Models with Granite Switch",
+      "url": "https://huggingface.co/blog/ibm-granite/granite-switch-4-1-2",
+      "summary": "",
+      "publishedAt": "2026-12-17T17:52:43.000Z",
+      "timestamp": 1797529963000,
+      "source": {
+        "id": "huggingface",
+        "name": "Hugging Face Blog",
+        "region": "Global",
+        "trust": "official"
+      },
+      "categories": [
+        "open-source"
+      ],
+      "score": 91
+    },
+    {
+      "id": "ai-vj3y1o",
+      "title": "Finding a Cure for HIV with the Help of AI - amfAR | The Foundation for AIDS Research",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FSDVpR2xwM19EdWF6Qzl3NHpXcHZsVjdVOEQ2bTl2TTdXc1A1V2NIaHkwMkc4bHpjM29HLTQ3Y3daNUJpOHdHdDV3NmFCMHRMLVpKeXd0d0gtNnVBS2gyVDNDSEFXbkdTbG8xRXZna282bWpERWtnS09n?oc=5",
+      "summary": "Finding a Cure for HIV with the Help of AI amfAR | The Foundation for AIDS Research",
+      "publishedAt": "2026-12-17T17:43:42.000Z",
+      "timestamp": 1797529422000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 73
+    },
+    {
+      "id": "ai-1gsuy1v",
+      "title": "Nvidia’s board told to testify publicly about chip smuggling next year",
+      "url": "https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/",
+      "summary": "Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.",
+      "publishedAt": "2026-12-17T17:42:57.000Z",
+      "timestamp": 1797529377000,
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "region": "US",
+        "trust": "media"
+      },
+      "categories": [
+        "ai-infra"
+      ],
+      "score": 73
+    },
+    {
+      "id": "ai-n2lcb3",
+      "title": "Arm and Anthropic want one standard for AI agents in robotics and industry",
+      "url": "https://the-decoder.com/arm-and-anthropic-want-one-standard-for-ai-agents-in-robotics-and-industry/",
+      "summary": "Arm, Anthropic, and the Janelia Research Campus are expanding the Model Hardware Standard (MHS) to robotics and industrial automation. The model-agnostic standard lets AI agents discover and control devices from different manufacturers on a network. AWS, Infineon, and Universal Robots are already testing MHS, with an open-source release planned for the first half of 2027. The article Arm and Anthropic want one standa",
+      "publishedAt": "2026-12-17T17:41:20.000Z",
+      "timestamp": 1797529280000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "agents",
+        "applications",
+        "robotics"
+      ],
+      "score": 99
+    },
+    {
+      "id": "ai-1ck46dz",
+      "title": "Google Finance lands on iPhone with AI answers about your portfolio",
+      "url": "https://the-decoder.com/google-finance-lands-on-iphone-with-ai-answers-about-your-portfolio/",
+      "summary": "iPhone users can now track the markets and their own portfolios in a dedicated Google Finance app. The article Google Finance lands on iPhone with AI answers about your portfolio appeared first on The Decoder .",
+      "publishedAt": "2026-12-17T17:00:48.000Z",
+      "timestamp": 1797526848000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "capital-market"
+      ],
+      "score": 73
+    },
+    {
+      "id": "ai-dfu2y9",
+      "title": "Global post-election report",
+      "url": "https://openai.com/index/global-post-election-report",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "timestamp": 1797526800000,
+      "source": {
+        "id": "openai-news",
+        "name": "OpenAI News",
+        "region": "US",
+        "trust": "official"
+      },
+      "categories": [
+        "foundation-models"
+      ],
+      "score": 91
+    },
+    {
+      "id": "ai-1rzig3o",
+      "title": "Introducing EmbeddingGemma for Biomedicine",
+      "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/",
+      "summary": "Build private, multimodal search and classification across text, images, and single-cell data with EmbeddingGemma for biomedicine.",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "timestamp": 1797526800000,
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI Blog",
+        "region": "US",
+        "trust": "official"
+      },
+      "categories": [
+        "foundation-models",
+        "applications"
+      ],
+      "score": 99
+    },
+    {
+      "id": "ai-q45z85",
+      "title": "Try the new Google Finance app on iOS for real-time market data and instant insights.",
+      "url": "https://blog.google/products-and-platforms/products/search/google-finance-ios-app/",
+      "summary": "The new Google Finance app is now on iOS. Track portfolios with real-time data and get instant AI insights. Download the app today.",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "timestamp": 1797526800000,
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI Blog",
+        "region": "US",
+        "trust": "official"
+      },
+      "categories": [
+        "capital-market"
+      ],
+      "score": 91
+    },
+    {
+      "id": "ai-pn2my2",
+      "title": "Pocket says it has sold 600k devices as it preps to launch an agent for work automation",
+      "url": "https://techcrunch.com/2026/12/17/pocket-says-it-has-sold-600k-devices-as-it-preps-to-launch-an-agent-for-work-automation/",
+      "summary": "Pocket currently has annualized, run-rate revenue of $200 million, up from $100 million earlier this year, and software counts for 30% to 40% of its revenue.",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "timestamp": 1797526800000,
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "region": "US",
+        "trust": "media"
+      },
+      "categories": [
+        "agents",
+        "applications",
+        "capital-market"
+      ],
+      "score": 99
+    },
+    {
+      "id": "ai-s88l27",
+      "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
+      "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
+      "summary": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues. The device, expected to cost more than $300, is also being repositioned for business customers. OpenAI's dream of a mass-market smartphone successor is giving way to the less glamorous realities of enterprise sales. The article OpenAI's donut-shaped AI speaker",
+      "publishedAt": "2026-12-17T16:53:32.000Z",
+      "timestamp": 1797526412000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "capital-market",
+        "applications"
+      ],
+      "score": 91
+    },
+    {
+      "id": "ai-smdxhd",
+      "title": "Visa報告：台灣AI創業密度高居全球第8 亞太8市場闖進前30強 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi5wJBVV95cUxQbjRuand3RXRpQUlWTkpSb2cxcnhFQVdnN3N6dTl6VXF4S2Q0aDR5bk5pR2VnWDRJdm9IYl9sU2VDOXd5WmtCWXh6a29kZGxMQTRfTDVXcGszaTNwRnFnWEdkZ3ZQQk1TdHdtZ29ZRi1wcm9pNHRZQi1rcjB2ZGNuSDlwYzE3SDFJU3BRMlNHTUNhYllyR3Z5MmFXWkl4U0F1RFZuMm55ZS1pWld6eXQ3S1lTRUE3bkRfNlI3eFd2VkJkMG80TUhFLUFGYnMxeFZVeXJFWUtCR0ZKTFdJZGkxUVR1akZxai1kd1RLdUtmN1QzTHFLNVZLYmtaVkRmQjYzUTE5OWM5WW5NTUFsSGVVZTY2MjFTcUhoZU5KZGlQZmt2cjdwTWtydkRBTnkxSHRrSjVTMjA5OUttVTd3MjVKS2VHRUhoSjlFNi1FZWV4UTl0TzlEOW10ZWxvQjMwdlZZLWhQMURndw?oc=5",
+      "summary": "Visa報告：台灣AI創業密度高居全球第8 亞太8市場闖進前30強 Yahoo股市",
+      "publishedAt": "2026-12-17T16:16:57.000Z",
+      "timestamp": 1797524217000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 65
+    },
+    {
+      "id": "ai-1gcp499",
+      "title": "Where to split large models across GPU nodes, Part 1: Training",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-1-training/",
+      "summary": "When a multi-node training job splits a model across GPUs the wrong way, it can lose nearly half its throughput to the network. In this first of two posts, you build a placement-aware workflow for multi-node training on Amazon EKS and SageMaker HyperPod: verify your EFA transport, read the network topology, choose the layout, order ranks, and schedule for placement.",
+      "publishedAt": "2026-12-17T16:07:20.000Z",
+      "timestamp": 1797523640000,
+      "source": {
+        "id": "aws-ml",
+        "name": "AWS Machine Learning Blog",
+        "region": "US",
+        "trust": "official"
+      },
+      "categories": [
+        "agents",
+        "ai-infra"
+      ],
+      "score": 99
+    },
+    {
+      "id": "ai-1x9fwdz",
+      "title": "Where to split large models across GPU nodes, Part 2: Inference",
+      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
+      "summary": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it doesn't, go wide on experts with DeepEP on EFA, disaggregate prefill and decode, and keep each replica close.",
+      "publishedAt": "2026-12-17T16:07:06.000Z",
+      "timestamp": 1797523626000,
+      "source": {
+        "id": "aws-ml",
+        "name": "AWS Machine Learning Blog",
+        "region": "US",
+        "trust": "official"
+      },
+      "categories": [
+        "ai-infra",
+        "agents"
+      ],
+      "score": 99
+    },
+    {
+      "id": "ai-op22k1",
+      "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
+      "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
+      "summary": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its fine-tuning, leaderboard, and model hosting features on an intent classification use case.",
+      "publishedAt": "2026-12-17T16:02:12.000Z",
+      "timestamp": 1797523332000,
+      "source": {
+        "id": "aws-ml",
+        "name": "AWS Machine Learning Blog",
+        "region": "US",
+        "trust": "official"
+      },
+      "categories": [
+        "agents",
+        "ai-infra",
+        "open-source"
+      ],
+      "score": 100
+    },
+    {
+      "id": "ai-1px5uez",
+      "title": "Can AI trust humans? How we treat it may matter for our safety - Tech Xplore",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBlX25Ccmp0WWFEbFpVNzJrLXp0TFhoNlVSdExaM0pmZVpXMDNCTTNoTlA3N3NkUWhKUlo3dzhNYkNTOXdzckJFdmV1WnB5SnBRR2FZSDM0aVNTS0JSZDQ1elYzUGlLamE5?oc=5",
+      "summary": "Can AI trust humans? How we treat it may matter for our safety Tech Xplore",
+      "publishedAt": "2026-12-17T16:00:10.000Z",
+      "timestamp": 1797523210000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "policy-safety"
+      ],
+      "score": 83
+    },
+    {
+      "id": "ai-1uv18cn",
+      "title": "Europe and the AI race: why moral red lines matter - Science|Business",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2FRa3Z2TnFRajN0cTNUYVVoOENoX3ZDTGJvOEliRkVIM20wUEItVF80X21IbjNhdGh5cmlCblIyOTNuOFgyaWxnY2RZb2xlVHlESzVsUEIxMDFXZU5vbFhrcE44b2RXUFRXQldYYmZBMWM2cDVUOXh0dGxISG5MZU9sX1BOUHlC?oc=5",
+      "summary": "Europe and the AI race: why moral red lines matter Science|Business",
+      "publishedAt": "2026-12-17T15:56:13.000Z",
+      "timestamp": 1797522973000,
+      "source": {
+        "id": "eu-ai-policy-news",
+        "name": "Google News: EU AI Policy",
+        "region": "EU",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "policy-safety",
+        "capital-market"
+      ],
+      "score": 80
+    },
+    {
+      "id": "ai-jffn8w",
+      "title": "18 Top Artificial Intelligence Companies in Washington, D.C. - Built In",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82Nm1wSW1zakN5S1l6VDZ0M0x3el9rbmI3ODBLcHRyTlg0ZXYweE1GTENQUm1kTnprcHhEUG00RzJTVTRzcWcxUHF3TWQ3SkpnLUx3Um1kOThkSUVNdW9OUHk3bUtYUQ?oc=5",
+      "summary": "18 Top Artificial Intelligence Companies in Washington, D.C. Built In",
+      "publishedAt": "2026-12-17T15:46:53.000Z",
+      "timestamp": 1797522413000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 64
+    },
+    {
+      "id": "ai-3sub35",
+      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
+      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
+      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
+      "publishedAt": "2026-12-17T15:21:16.000Z",
+      "timestamp": 1797520876000,
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "region": "US",
+        "trust": "media"
+      },
+      "categories": [
+        "applications",
+        "policy-safety"
+      ],
+      "score": 90
+    },
+    {
+      "id": "ai-euqosq",
+      "title": "AI models uncover earliest known Shakespeare court document from 1593 in digitized legal records",
+      "url": "https://the-decoder.com/ai-models-uncover-earliest-known-shakespeare-court-document-from-1593-in-digitized-legal-records/",
+      "summary": "Using Claude and GPT, a researcher discovered a previously unknown 1593 court document about William Shakespeare in the AI database Glyph Machina. The find pushes back the earliest known connection between Shakespeare and actor Richard Burbage by a year and a half. The AI searched more than 54,000 lines of garbled historical handwriting in a single hour, a task that would be nearly impossible to do by hand. The artic",
+      "publishedAt": "2026-12-17T15:19:58.000Z",
+      "timestamp": 1797520798000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "foundation-models",
+        "applications"
+      ],
+      "score": 80
+    },
+    {
+      "id": "ai-18iweqq",
+      "title": "Physical Intelligence reveals new robotic model π1, hitting a nearly seven-minute task horizon",
+      "url": "https://the-decoder.com/physical-intelligence-reveals-new-robotic-model-%cf%801-hitting-a-nearly-seven-minute-task-horizon/",
+      "summary": "For the first time, Physical Intelligence has trained a robotics model, π1, on movement alongside language, images, and video. In internal tests, π1 handled tasks lasting nearly seven minutes, up from 39 seconds for its predecessor. The open question for the industry is whether a specialized model like π1 can compete with fast general-purpose agents like OpenAI's Skydive. The article Physical Intelligence reveals new",
+      "publishedAt": "2026-12-17T15:06:45.000Z",
+      "timestamp": 1797520005000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "agents",
+        "robotics"
+      ],
+      "score": 80
+    },
+    {
+      "id": "ai-1n0977w",
+      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
+      "publishedAt": "2026-12-17T14:30:22.000Z",
+      "timestamp": 1797517822000,
+      "source": {
+        "id": "techcrunch-ai",
+        "name": "TechCrunch AI",
+        "region": "US",
+        "trust": "media"
+      },
+      "categories": [
+        "ai-infra"
+      ],
+      "score": 72
+    },
+    {
+      "id": "ai-15efyvz",
+      "title": "用AI写材料、写论文，边界在哪？四川省委党校学术圆桌派展开研讨 - 四川新闻",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5faDF4ZXpPZ3NKSzlYcWFEQzM5U1g3STVvX055Q1lpUC1kdUw5d3VLR1Y2VngxZUl4RGVsUHNUTkZsbFVjOUtLQ2FrdmhJMGR4NEF2RTBjNV9ZZUgwNDF2bks0OA?oc=5",
+      "summary": "用AI写材料、写论文，边界在哪？四川省委党校学术圆桌派展开研讨 四川新闻",
+      "publishedAt": "2026-12-17T14:11:19.000Z",
+      "timestamp": 1797516679000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 64
+    },
+    {
+      "id": "ai-908xfa",
+      "title": "What artists taught us about creative tools in 2026",
+      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
+      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
+      "publishedAt": "2026-12-17T14:00:00.000Z",
+      "timestamp": 1797516000000,
+      "source": {
+        "id": "google-ai",
+        "name": "Google AI Blog",
+        "region": "US",
+        "trust": "official"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 82
+    },
+    {
+      "id": "ai-1dot3x2",
+      "title": "Meta推出Muse Video 2與Muse Image 2！30秒影片連聲音一起生成、角色跨場景不走樣 - Zeek玩家誌",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82WE5ha3ZjbnF3YW4yeTNjcGcyZURoaF9lOE5uUXJmbGxrajdCekY1UXBWaEMyTG1WYlhZZE5QcElFcHlSYWJDbnlhdy1aMEtqcFE?oc=5",
+      "summary": "Meta推出Muse Video 2與Muse Image 2！30秒影片連聲音一起生成、角色跨場景不走樣 Zeek玩家誌",
+      "publishedAt": "2026-12-17T13:34:57.000Z",
+      "timestamp": 1797514497000,
+      "source": {
+        "id": "google-news-taiwan-ai-media-generation",
+        "name": "Google News: Taiwan AI Image/Video Generation",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "media-generation"
+      ],
+      "score": 72
+    },
+    {
+      "id": "ai-12ve3nc",
+      "title": "GPT-6.3 Astra helps a Tsinghua researcher build a theoretical attack on widely used web and Bitcoin encryption",
+      "url": "https://the-decoder.com/gpt-6-3-astra-helps-a-tsinghua-researcher-build-a-theoretical-attack-on-widely-used-web-and-bitcoin-encryption/",
+      "summary": "A Tsinghua University mathematician used OpenAI's GPT-6.3 Astra to develop a theoretical attack on elliptic curve cryptography, which helps secure Bitcoin, web traffic, and messaging apps. The approach is still too slow for real-world attacks, but experts warn that AI could help optimize it. Both OpenAI and the researcher recommend moving quickly to post-quantum cryptography. The article GPT-6.3 Astra helps a Tsinghu",
+      "publishedAt": "2026-12-17T12:47:00.000Z",
+      "timestamp": 1797511620000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "foundation-models",
+        "applications"
+      ],
+      "score": 80
+    },
+    {
+      "id": "ai-txwe8r",
+      "title": "GPT6.3 Astra，将掀起多大的AI浪花？|新京报快评 - 新京报",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Ibm1IQ2ZCdzhwV3dsU0ZoeWtlSkR4V2tJUkhmN0xoQlZJbmk5SXdsY1EyV1hNaUtLNUlvejNZNkpHWS1STzBMSVVFT0JWclNBcFZVd2pPN1Fmd1JacWRMNE1jZGU?oc=5",
+      "summary": "GPT6.3 Astra，将掀起多大的AI浪花？|新京报快评 新京报",
+      "publishedAt": "2026-12-17T12:31:00.000Z",
+      "timestamp": 1797510660000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "foundation-models"
+      ],
+      "score": 72
+    },
+    {
+      "id": "ai-1ert7a2",
+      "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence - Robotics Tomorrow",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
+      "summary": "Embodied AI as the Next Major Evolution of Artificial Intelligence Robotics Tomorrow",
+      "publishedAt": "2026-12-17T12:25:21.000Z",
+      "timestamp": 1797510321000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "robotics"
+      ],
+      "score": 72
+    },
+    {
+      "id": "ai-1z7v8a",
+      "title": "Democratizing Point-of-Care Ultrasound with Artificial Intelligence: Barriers, Applications, and New Users - Cureus",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRFcxQnBKVGxqVzNVb1d1aVFwcGVsSll5dDd6Ynh4VmJtemZhWi1ITTNUTDR5V3BDLTVPc095OUVHWXVLSDRYNkl3ZUJNRFJQT09xVUxIbk5abkFzTFZnR094NXVnMF9zSnd1aFJjLUVyMng5QnZ0SDMxUWtiSVNXdW1RZHcwNXp4V25WS0l3Ui1jUjNlcVF0UkNRb1ZxNnZ4dkRzOTdYOHFNbHhnSjhjTlBsRDVQYnBsd2diQjVwU3Y3aWpSa25TRUUzWnBsMTY1YkxWa09sMUljZw?oc=5",
+      "summary": "Democratizing Point-of-Care Ultrasound with Artificial Intelligence: Barriers, Applications, and New Users Cureus",
+      "publishedAt": "2026-12-17T12:15:04.000Z",
+      "timestamp": 1797509704000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 64
+    },
+    {
+      "id": "ai-10fpkvz",
+      "title": "OpenAI's \"Dynamic Weird Machine Programming\" lets AI adapt cyberattacks in real time",
+      "url": "https://the-decoder.com/openais-dynamic-weird-machine-programming-lets-ai-adapt-cyberattacks-in-real-time/",
+      "summary": "OpenAI described a technique called \"Dynamic Weird Machine Programming\" that lets GPT-6 Cyber adapt exploit code in real time to a target system's memory state during an active attack. On an NGINX vulnerability, the AI succeeded in every test run where a conventional script failed. That means vulnerabilities previously considered hard to exploit could become more reliable targets. The article OpenAI's \"Dynamic Weird ",
+      "publishedAt": "2026-12-17T12:03:01.000Z",
+      "timestamp": 1797508981000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "foundation-models"
+      ],
+      "score": 72
+    },
+    {
+      "id": "ai-upbdf3",
+      "title": "Google releases Gemini Live 1 and Gemini Live Duplex 1 for voice and video conversations",
+      "url": "https://the-decoder.com/google-releases-gemini-live-1-and-gemini-live-duplex-1-for-voice-and-video-conversations/",
+      "summary": "Google released Gemini Live 1 and Gemini Live Duplex 1, two specialized voice models built on Gemini 4 Live. Duplex 1 does away with strict turn-taking and processes audio, video, and its own speech in parallel. According to Artificial Analysis, that puts the model in first place on the Speech-to-Speech Index. Live 1 targets production voice agents with support for more than 70 languages. The article Google releases ",
+      "publishedAt": "2026-12-17T11:56:38.000Z",
+      "timestamp": 1797508598000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "agents",
+        "media-generation",
+        "foundation-models"
+      ],
+      "score": 87
+    },
+    {
+      "id": "ai-11g8bi1",
+      "title": "人工智能对就业的影响（2032 年） | World Economic Forum - World Economic Forum",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUzJsMXFVWEVCS2lhd0xjYU1fRVZPaTZwU0hjTmlITXk4Mzg3VC02SkJqZGQxd1ZDTFBEX19mcG5JQmhfM292aU1zQmJ2SDhHd295STJOR0dnc3NrU0EyTkdYUl8td1I0a3kzaWQta01KemVtU0ZlZWdOcTdkV1VIa0xwMVlzZGtuZXlNbUtVeUNyRFc2bTZielhndGc5cEN5N2swYVJEa2x2UQ?oc=5",
+      "summary": "人工智能对就业的影响（2032 年） | World Economic Forum World Economic Forum",
+      "publishedAt": "2026-12-17T11:56:28.000Z",
+      "timestamp": 1797508588000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-cwjl9z",
+      "title": "我校举办“人工智能时代的法治战略”研讨会 - 华东政法大学",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OcEZDX1NIbXl2aGhfaUxUaG0xYmdUQWZpMzdLdDZ5WWNKNjBVeVVPQlFsNUE3bFQyZ21hbDRuRDJNOHVrMlB3ZnpSQVRmT2tJSmRUU3gxTnVQS0R4Yk4yYW1YZm9tUkk?oc=5",
+      "summary": "我校举办“人工智能时代的法治战略”研讨会 华东政法大学",
+      "publishedAt": "2026-12-17T11:47:39.000Z",
+      "timestamp": 1797508059000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-m49fqu",
+      "title": "The G20 Summit - a chance to focus on international AI safety thrown away by Trump 2.0's dogma - diginomica",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQQnY3MHZndFk4cVhRSlJ5dGRaRmJneWlfemJKZWNSQ21oUUxiUEJyUWcxU0Vpa3pZX0FnZ2FfWFN6MXg0UkVtaDNmbFN5aEp3bEM0cVBBWktvWkdFOEFkYllZb2dWN2UtR3hBQUhLWnZ2VTRCd09zaVBaNFpRQVo4MnhKYVMydWx3TDRNSF94ZkNGcnplcFB6aWRqNUNoNzg?oc=5",
+      "summary": "The G20 Summit - a chance to focus on international AI safety thrown away by Trump 2.0's dogma diginomica",
+      "publishedAt": "2026-12-17T11:35:47.000Z",
+      "timestamp": 1797507347000,
+      "source": {
+        "id": "eu-ai-policy-news",
+        "name": "Google News: EU AI Policy",
+        "region": "EU",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "policy-safety"
+      ],
+      "score": 81
+    },
+    {
+      "id": "ai-1pivofw",
+      "title": "上海再出台消费政策，聚焦“人工智能+消费” - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNZFpZRlVZLUkzS283MU5CaVMyY01wTVZHbGpKb2RwZE4tOWlhQ0RubFVsQVRwcHJZZ1cyYlQtdGlwSGI1UTdHek5CNTBkUlREc0lIU24za2NrX01Rd1JpWXg3VEtWa3BhUmc4VmkxZVh6LTRVTVlFdTJoRm5tcW5HaWRBUlV5VF95UFpoTg?oc=5",
+      "summary": "上海再出台消费政策，聚焦“人工智能+消费” 21财经",
+      "publishedAt": "2026-12-17T11:25:00.000Z",
+      "timestamp": 1797506700000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-eh6xtd",
+      "title": "This is how smaller nations can check the AI superpowers - Rest of World",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1nQUhOTXVDd290elJmVzV2T2pJd0Fab1d2VGJtZlN0OUltNkR4MFFDd3BHYzlOM1lOWG9HQ3VKWFMwaFFrNmtnNUIxLXhGaVFIRHN5TmlNMkwwdVlYaFlaNWtYOURjSVU5WjA2enFfU3VzckxObTNF?oc=5",
+      "summary": "This is how smaller nations can check the AI superpowers Rest of World",
+      "publishedAt": "2026-12-17T11:06:17.000Z",
+      "timestamp": 1797505577000,
+      "source": {
+        "id": "eu-ai-policy-news",
+        "name": "Google News: EU AI Policy",
+        "region": "EU",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "policy-safety"
+      ],
+      "score": 71
+    },
+    {
+      "id": "ai-1nzea3h",
+      "title": "全球AI伺服器預估連2年成長逾15％ 專家揭：電力與融資成關鍵變數 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1LczgxTHVDMGtHVTg4b3U3VE9ZMWlmYW1fX2xEV0lQMHBMWGlTb2NHcVUzOXZsdTRfcDNPWkJhQUxHZXBPNVNPbzdDa1piR1RacTI5VEt6cUdVd1lrdmdz0gFkQVVfeXFMTS1BcGVRMk1ZNjY1d05QVjdzOGNSbGEzbWljY1BfSHZyX1hYN1kyV2FZVEszTnVsMFpVLW92dVg4Wk0yRE1ScTZSRjcxQUxVUDVVUUpFZUVEdkNUcG1nWEFFMV93Vw?oc=5",
+      "summary": "全球AI伺服器預估連2年成長逾15％ 專家揭：電力與融資成關鍵變數 自由財經",
+      "publishedAt": "2026-12-17T10:50:23.000Z",
+      "timestamp": 1797504623000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-spfoy7",
+      "title": "Google pays $1 billion and finally lets schools opt out of AI search after FTC privacy settlement",
+      "url": "https://the-decoder.com/google-pays-1-billion-and-finally-lets-schools-opt-out-of-ai-search-after-ftc-privacy-settlement/",
+      "summary": "Google is paying $1 billion in an FTC settlement, the largest penalty ever for violating children's online privacy rules in the US. The company will now let schools and parents choose an AI-free version of Google Search. The FTC also alleges that Google activated the Gemini chatbot for accounts belonging to children under 13 without parental consent. The article Google pays $1 billion and finally lets schools opt out",
+      "publishedAt": "2026-12-17T10:49:51.000Z",
+      "timestamp": 1797504591000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "foundation-models",
+        "applications",
+        "policy-safety"
+      ],
+      "score": 87
+    },
+    {
+      "id": "ai-1y7ls60",
+      "title": "美指輝達高階AI晶片自台灣走私中國 經濟部：數起案件司法調查中 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBwdW5zWENkMGZsMnUwcjNZUDBXVFNybW1uWGN4QlpJNGxWN3Zqekl0QVRDTEl5WmZvUC1LZExVeUtzLUxEOVNjOWNOQ2g1NEs0R2VfVFdCd1dGaGlkQ2VZ0gFkQVVfeXFMT0ZmZkh2UlFQWDFRZDNESHdzZGdIRTlIMi1nOEQwWF91b1BMUUttcUE0TU1IdXRQRlFDMXcyT1lQY3J4OEZTakpycVFkS0R3c0M2d3dmV3ItWlJfVHpDaVhKQmZzdg?oc=5",
+      "summary": "美指輝達高階AI晶片自台灣走私中國 經濟部：數起案件司法調查中 自由財經",
+      "publishedAt": "2026-12-17T10:42:43.000Z",
+      "timestamp": 1797504163000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-1fwzb64",
+      "title": "Nearly half of the people in the EU use generative AI - ec.europa.eu",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RM2ttY0xsam1HQlFhVld0VTBtNXUydlZEdkRSbU5qVXJVdGZReWpwbWFPaE5HMHgtT29TQ3M4RGhjN2VfclZEdHRtWUVvT2JjLW4xQ3d4eVdmd09vaHRKaG9lbjlRaGN1SkJ3M216N2FBRklkZFRhVGlLajU0UQ?oc=5",
+      "summary": "Nearly half of the people in the EU use generative AI ec.europa.eu",
+      "publishedAt": "2026-12-17T10:31:16.000Z",
+      "timestamp": 1797503476000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-1osneyp",
+      "title": "AMD投資台灣百億美元 蘇姿丰暢談AI - 三立新聞",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFBUZ2FFWlIzT2xYUVhiTElmWm9XdVMxRzhicl8xV0tCemd5a2dEa1ItQ2R5UEs3NEFxMUZkTjFoaXhXQ0wxaHlGWVM1WjFxZw?oc=5",
+      "summary": "AMD投資台灣百億美元 蘇姿丰暢談AI 三立新聞",
+      "publishedAt": "2026-12-17T10:30:30.000Z",
+      "timestamp": 1797503430000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-ri2li2",
+      "title": "AI 晶片外流風波未歇，鴻海旗下鴻佰爆內鬼案 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5pLU1NRzN1UmRtUGlJRDhpVHJGRWdxLVZtMW5rVnoxMVpkNHU5UnNiS0tUSi1BOWZBSjBDX1lLMExZWG4tRmFETFlOVjUwano3amZXeWtvSUFQZ1dXWk9r?oc=5",
+      "summary": "AI 晶片外流風波未歇，鴻海旗下鴻佰爆內鬼案 TechNews 科技新報",
+      "publishedAt": "2026-12-17T10:27:53.000Z",
+      "timestamp": 1797503273000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-sr9puq",
+      "title": "Reports detail a $1.2 billion Taiwan pipeline funneling banned Nvidia Blackwell Ultra chips to China",
+      "url": "https://the-decoder.com/reports-detail-a-1-2-billion-taiwan-pipeline-funneling-banned-nvidia-blackwell-ultra-chips-to-china/",
+      "summary": "Internal US documents show that a smuggling network diverted at least $1.2 billion worth of AI chips to China through Taiwan, including Nvidia's Blackwell Ultra processors, which were subject to a strict export ban. According to the reports, the US Commerce Department under Howard Lutnick went more than 13 months without adding a single company to its sanctions list. Lutnick has called the allegations \"Fake News\" and",
+      "publishedAt": "2026-12-17T10:27:01.000Z",
+      "timestamp": 1797503221000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "ai-infra"
+      ],
+      "score": 71
+    },
+    {
+      "id": "ai-1477cd1",
+      "title": "愛比科技創新力延伸至軟體，Vurbo.ai獲台灣精品獎 - 台視全球資訊網",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPVEFKbUZSd2hlSzJ4dnlfd05qc3BUd04zOXhnN01SbjVKaEF4R09XS2NQbV9HVENxVWpEcGRLaV9zanNLamItSXpQQ1VtT1k5QXhseFA1QkprMFIya05KSWxQdzBOaFJ2cVR6YXNZdklILWNCWU5MaWpJU0U5ai04c1pHUFhzOGRCRWVIbHF2Tm1CNzRqSXFVX2sxa1A?oc=5",
+      "summary": "愛比科技創新力延伸至軟體，Vurbo.ai獲台灣精品獎 台視全球資訊網",
+      "publishedAt": "2026-12-17T10:21:19.000Z",
+      "timestamp": 1797502879000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-kfh8g4",
+      "title": "Y Combinator 支持的影片新創公司如何設法減輕 AI 電影製作的痛苦 - Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oR2I5WHh4TjJGam9YSFVKSUdKRkJrMFh3U3JSaWJHWkxWQmdDXzllQTNFZVlOWjM0OHhLSGMtRFdOVmUtMXdjMHk4bHpleUV3a3NrbFJxUQ?oc=5",
+      "summary": "Y Combinator 支持的影片新創公司如何設法減輕 AI 電影製作的痛苦 Business Insider Taiwan",
+      "publishedAt": "2026-12-17T10:00:01.000Z",
+      "timestamp": 1797501601000,
+      "source": {
+        "id": "google-news-taiwan-ai-media-generation",
+        "name": "Google News: Taiwan AI Image/Video Generation",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "media-generation",
+        "capital-market"
+      ],
+      "score": 79
+    },
+    {
+      "id": "ai-10jq1z1",
+      "title": "AI 短劇吃掉大量算力？字節跳動稱 Token 用量極少：五年前舊晶片就能跑 - TechNews 科技新報",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8yTWNRcV9sZDZxbDN3R01uQnhGV0hONnJxVWlkTEhGZS1yTUdzRDZXeDUxREhtbW1SMzBqZ05CTUVuYVhpaVRpTWtkYjIweVgybmRsd3Q0TTB4b0ZtZXp3U3h2bWhzQXl5NW12dlhn?oc=5",
+      "summary": "AI 短劇吃掉大量算力？字節跳動稱 Token 用量極少：五年前舊晶片就能跑 TechNews 科技新報",
+      "publishedAt": "2026-12-17T09:47:33.000Z",
+      "timestamp": 1797500853000,
+      "source": {
+        "id": "google-news-taiwan-ai-media-generation",
+        "name": "Google News: Taiwan AI Image/Video Generation",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "media-generation"
+      ],
+      "score": 71
+    },
+    {
+      "id": "ai-1tczvlp",
+      "title": "中国服装业首个AI产业应用标准在杭州发布 - 江南大学新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBSVzU5cVQ3M3VMQlFXZ3hWUWxKcl9iRE9kNDktSFRuUEYtR3d5NHBpTzRBU0NmSzdIMGdfVi1tRWhKQjhYNFJvSDRqancwOU13cTRYQmQ2cUJBbkVFdXc?oc=5",
+      "summary": "中国服装业首个AI产业应用标准在杭州发布 江南大学新闻网",
+      "publishedAt": "2026-12-17T09:45:49.000Z",
+      "timestamp": 1797500749000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-yaqze7",
+      "title": "人工智能与计算机学院举行2026年下半年新发展团员入团仪式 - 江南大学新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE14S1V1WUh1bkNRRHlIblliYVpSSkNwLTBlY1FMSnphQk9xTFpJdGJoaktPTWc2WnFyQ2JRdXJwOTZ0Nkdkc3RLUW9EbTJtWHlSTERKWWJlTlFGZ2VNYlE?oc=5",
+      "summary": "人工智能与计算机学院举行2026年下半年新发展团员入团仪式 江南大学新闻网",
+      "publishedAt": "2026-12-17T09:45:49.000Z",
+      "timestamp": 1797500749000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-1gjuvms",
+      "title": "US states sue OpenAI, Meta and Anthropic over AI safety risks - Computing UK",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNanVzUVRfZXJ2OVl4RUlEUTIyb0R5NFFZb2tmdEVIa19CcE9zdnpIWmhjWE9SVng0Rk9aUTlBOWVDOEE3VWVTbm5fYWRTTmNjcVZTMTh2a2ZXM3FSeHIxWnpMcjBGemY4MTNKcHpfbWpMOU9ZS0ZVMVdtdWZBUnpxOGJnVVZ2bDlBaFBr?oc=5",
+      "summary": "US states sue OpenAI, Meta and Anthropic over AI safety risks Computing UK",
+      "publishedAt": "2026-12-17T09:45:18.000Z",
+      "timestamp": 1797500718000,
+      "source": {
+        "id": "eu-ai-policy-news",
+        "name": "Google News: EU AI Policy",
+        "region": "EU",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "policy-safety"
+      ],
+      "score": 81
+    },
+    {
+      "id": "ai-cn8bt0",
+      "title": "These 10 charts show what changed in AI in 2026",
+      "url": "https://www.technologyreview.com/2026/12/17/1153367/charts-ai-2026/",
+      "summary": "It’s been a crazy year for AI. The technology is being used to launch massive cyberattacks around the world, solve some of the hardest problems in mathematics, and even improve itself. At the same time, the AI boom continues to concentrate power among a handful of countries and companies, with China quickly catching up to…",
+      "publishedAt": "2026-12-17T09:40:09.000Z",
+      "timestamp": 1797500409000,
+      "source": {
+        "id": "mit-ai",
+        "name": "MIT Technology Review AI",
+        "region": "US",
+        "trust": "media"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 73
+    },
+    {
+      "id": "ai-19fwich",
+      "title": "助力智能消费升级，花呗联合头部厂商推出AI算力集市 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9HQm1nUUVMZFJKbHRiWU85VFU3R3lBamR6WFZfSmFTamh2c1JsUUUzZHE4akhRWTlpMjBrNjN0NjdPZzMyaHB5Vm9jNTZvTng5OFRTdHpYM1Vvd2plZGVyajk1eE96RnM3UEhSYXlubV9ELTdmeG5PZ3JITjU?oc=5",
+      "summary": "助力智能消费升级，花呗联合头部厂商推出AI算力集市 新华网",
+      "publishedAt": "2026-12-17T09:30:23.000Z",
+      "timestamp": 1797499823000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-142gp35",
+      "title": "Four states are suing AI giants. New Mexico's attorney general explains why - NPR",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQTROaHVfZ0R5R1FZbzFrUzlMX3owb1EwM2pKNWwxQWZTUVNGQTZGaWdtTi11WWkydDBoeGFCNElURzRURDhuTWdiMVFUM3lZSlFJUkVBQkFVVlZ5YUtnR3BLMWVJMUNxdGJQRUhIdng5aGc1eDdjWmVMR1R6azZBUTJaU2dvaHBZVno2azBRQ1NqUzZSWmVLbno1Sm5Cd0NfN09na3RtVzNxRUk5YWFsTFNKMVo?oc=5",
+      "summary": "Four states are suing AI giants. New Mexico's attorney general explains why NPR",
+      "publishedAt": "2026-12-17T09:26:44.000Z",
+      "timestamp": 1797499604000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-1g4zhur",
+      "title": "Are Lightroom and Photoshop Tagging Your Photos as AI? - Fstoppers",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNNTdQWERnX3I1RzhTcTQ4UjJuOWIwWlhzbUtJRkdDM3FpVWFydXByc0Z5ZF9DU0NxVGtWY0ZrZ0d0dElReUROc0dnN21YY0FOVGVNTWhlcnkzMEkxNlBZc3pXVkplQ2xmMVFWcGxMMVBmWWpXcjd2X2VkUHBOVFVCbWpLYzRFM1k0Q0Jla1BXbWxSRzB1ckFjOUJhTkRuOUJXSVpFRlRR?oc=5",
+      "summary": "Are Lightroom and Photoshop Tagging Your Photos as AI? Fstoppers",
+      "publishedAt": "2026-12-17T09:11:03.000Z",
+      "timestamp": 1797498663000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-i4rgah",
+      "title": "TikTok的中國籍所有者正試圖將電影明星的人工智慧化打造為正規商業模式 - Business Insider Taiwan",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1MZFhuOEdvbU4xQzJEdFhyc2M2QVJQV2txWWpaS2pyRS1ZaENhcXlTb3B6M0daU2dwOUlyNFlVS0JWelVORnlwdDI2OU5IeEUwOWR1eFM3WQ?oc=5",
+      "summary": "TikTok的中國籍所有者正試圖將電影明星的人工智慧化打造為正規商業模式 Business Insider Taiwan",
+      "publishedAt": "2026-12-17T08:58:19.000Z",
+      "timestamp": 1797497899000,
+      "source": {
+        "id": "google-news-taiwan-ai-media-generation",
+        "name": "Google News: Taiwan AI Image/Video Generation",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "media-generation",
+        "capital-market"
+      ],
+      "score": 79
+    },
+    {
+      "id": "ai-1tellqz",
+      "title": "AI推理引爆KVCache容量！三星预警存储新瓶颈 机构：SSD或成明年技术主线 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9ReHhtRzdwR2xFMEQ5WnFaTVhoZXFFMm5ITXNydFdxSE4zWmQzeGs4YnQ3eTZBZC1mODZxWjAtYkFDYnJ6X0gwVA?oc=5",
+      "summary": "AI推理引爆KVCache容量！三星预警存储新瓶颈 机构：SSD或成明年技术主线 财联社",
+      "publishedAt": "2026-12-17T08:53:00.000Z",
+      "timestamp": 1797497580000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-jjzkom",
+      "title": "2027 AI TAIWAN 創新應用獎- 比賽 - 獎金獵人",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5lYnRnSU9FRWQ3Y2h3UFRqckU2OXgwZWlQSGVmMGFFbkxxVVVySDZMeW80YW05YVV2Sk9BMVV2dnotT1Vtd0lnaDVRZzg1Qk1nTTR0aDZfcmtfOE1uM2Nj?oc=5",
+      "summary": "2027 AI TAIWAN 創新應用獎- 比賽 獎金獵人",
+      "publishedAt": "2026-12-17T08:48:14.000Z",
+      "timestamp": 1797497294000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-1tw159u",
+      "title": "Gemini只排第2名！台灣人最愛AI工具TOP10冠軍是它：準確度高、功能全面又實用， 寫作生圖很強大 - 風傳媒",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE93LWFaUldHUWotbnpPTVJXLUlCTXdwbGZ0WTJBY1o4bUlPZDlFLWhzOVpFTzFKc2JJM0VsZ2oxM25MY01FNEN5RFpCWmxRTERw?oc=5",
+      "summary": "Gemini只排第2名！台灣人最愛AI工具TOP10冠軍是它：準確度高、功能全面又實用， 寫作生圖很強大 風傳媒",
+      "publishedAt": "2026-12-17T08:38:00.000Z",
+      "timestamp": 1797496680000,
+      "source": {
+        "id": "google-news-taiwan-ai-media-generation",
+        "name": "Google News: Taiwan AI Image/Video Generation",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "media-generation",
+        "foundation-models"
+      ],
+      "score": 79
+    },
+    {
+      "id": "ai-w3zs6a",
+      "title": "愛比科技創新力延伸至軟體，Vurbo.ai獲台灣精品獎- 新聞 - MoneyDJ",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOMmNDQW1uX0lmOFQ3ZF9vSEJRSjFUenNrRHcxVzYwZ2JoZnAtNm1iOGt3QW1oSnlOYmdtV2xHZjZnbmpyZzB6dXktWi1kRklPcmJ1T2p6Njk0Mlg0NXpidzNhTWhqX3ZUSzB1M29KVDY1dFRjYm9oaThVbkE3NjlUX0JHdDdjd1ZYbDVobnJKV1l3UQ?oc=5",
+      "summary": "愛比科技創新力延伸至軟體，Vurbo.ai獲台灣精品獎- 新聞 MoneyDJ",
+      "publishedAt": "2026-12-17T08:29:00.000Z",
+      "timestamp": 1797496140000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-1n1ulqw",
+      "title": "臺灣生成式AI使用率首度突破五成，數位落差延伸至付費與人機協作 - iThome",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9KdXk2MENoanljX2lycnFJeTNOaHFJcm9jV2lNcWp3ME1xRko3ZDlWOTZEVTJHZ0tFNUZOdm5wQlRQa3EwMmJON3Yta201QQ?oc=5",
+      "summary": "臺灣生成式AI使用率首度突破五成，數位落差延伸至付費與人機協作 iThome",
+      "publishedAt": "2026-12-17T08:28:48.000Z",
+      "timestamp": 1797496128000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-jowlhy",
+      "title": "New Jersey Bills Would Bar Defendants From Claiming AI Acted Autonomously To Cause Harm - Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNX2lxMzJINGN6cmNibmRBNFBaWlV4Y29QQng5Y1A2RmdVOVVGSWsxWUU5eDVVcXZqeG9zSDNTUE1mcVp3Y0dyTmgwaHNEQ1gtaEFnem05TWZVY2pIeENJTDA3QW8yTHNTMEh3YnpSQV9aTG01cUJtX1dBcjQ3aHVQaUs2MUZ2Mkk0cmZndEF2ekFfOXIwR2g2dTkyWjQybHRtTG1BX1pSS0JnWnNsZTJJazlKZ1NpOENKaHU5aWFIM2NFbm9fVmNLS0c3QTZrYkxlUnRrcjRnZGl4dDBTOFBzSnozQ3U?oc=5",
+      "summary": "New Jersey Bills Would Bar Defendants From Claiming AI Acted Autonomously To Cause Harm Legal 500",
+      "publishedAt": "2026-12-17T08:25:17.000Z",
+      "timestamp": 1797495917000,
+      "source": {
+        "id": "eu-ai-policy-news",
+        "name": "Google News: EU AI Policy",
+        "region": "EU",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "policy-safety",
+        "agents"
+      ],
+      "score": 79
+    },
+    {
+      "id": "ai-hexj0d",
+      "title": "海外访问学者讲座系列119期：人工智能全球治理：共赢协商的可行路径 - 复旦发展研究院",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9rUnQyNEFaQnd0aGthZXpoNjNKdWVfOGF6Y0lZUWoyMVdJUjJqNkRpa2VWRzJHdzNvVm9uNTZrUS1VbkVoSEhsLTM2WHF5bHVtTXRyeGo1RkRmVmJzN2ZjVXQ2YU9mWlJwcGFad0pn?oc=5",
+      "summary": "海外访问学者讲座系列119期：人工智能全球治理：共赢协商的可行路径 复旦发展研究院",
+      "publishedAt": "2026-12-17T08:05:20.000Z",
+      "timestamp": 1797494720000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-1e6pyvl",
+      "title": "日本见闻：AI的下一笔订单，谁来下 - 财新",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5RVkNOWWM5QVJXVnpvREZYQ21yM2tCWHFlMFBnQURGdGR4UEJET0h2dDdudFJsSW1CQ2hGN2dHMkFIc2V0YXhwTXZVeGd0eXEwd0pKS0tFa1RxYS1CcVBLMlNn?oc=5",
+      "summary": "日本见闻：AI的下一笔订单，谁来下 财新",
+      "publishedAt": "2026-12-17T08:05:00.000Z",
+      "timestamp": 1797494700000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-lc3vyl",
+      "title": "How artificial intelligence is changing the nature of the workforce in Monterey County. - Monterey County Weekly",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxObWFiY1N1RHpMWjlhdi1NZlI4S0xQTHhJT1ptMksxWTJZSmowN2FrVTNwR2diclhhNUF3dTdWMEdwSFVIQ0RQUXJ2cVlnMHktaXRYWHhHLWtQX0NpMlFkazZBcDlMbXhJTDBWdlVhRVZ3Rklwc2F2cmZ2NjJrclhuSDdRdDBCY0p2dkE1NUE0UHIzVkVvU3M4WTByM3RKcjVKNkFzNkswcmgyMVdlSUhWLUM0ZTVDanlwVzhrbDBjeWNGLVpNdWx5dzZFTUVkR0JBX1BSOGM1UEpNbksxYUZhSi1WUWwzbk14VDBVWGxLMmtRY3NIYjhqa1VFTmVGdGlSbjNLcUxCS0Jnci1reFHSAZMCQVVfeXFMUDh2cTBRQm9icE5BYjZ6SjlBQ18wMjZHUFRWdDVWVUsyb3JJbFBRVGxzMHZqX0lkVFkzcEVrdFdDeVNtbGpUMzFVZm9yc3RmVE10M3dWMzBwVHM5bjZLUWswWDV0MC12b3I0NEdHQUtXdVl1MVplXzV2d1RtZHJyZmx5QTNGcXVBMXZlLUtaOXNqQ29teEFYbXpOYXhuXzd1Y0V6Ykt4RXhyQ0c0U2oyY0ZMeVh6N05wckdvMzFsS0IxbnpZWGhGSzBCcE9VNXZzM1FlbkM2Z3pzUmNMM1BKTWxoWm1CYlJmb1JHRWFaX3M5bUVvWnl0RVhLQUY2bVdKM2h1MGNUU21ZSm4yQTV0RHFsOE0?oc=5",
+      "summary": "How artificial intelligence is changing the nature of the workforce in Monterey County. Monterey County Weekly",
+      "publishedAt": "2026-12-17T08:00:00.000Z",
+      "timestamp": 1797494400000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-1sd8jhn",
+      "title": "Meta明年起向員工設AI token配額限制 另推新版圖片及影片生成模型 - singtao.ca",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNC1HN2V4Q2J5UFVBdk9tNnduazBtVjdIWDFwcTdLa3UwaEdwbEJnc0JJY1p0azVtckNjdFpjWkE0d0UzTTkzbHlZRjRDTTNFbWNnX1dSR09rc1o0Sm9ab1ZtX25HZDFhR3FQSTdBdUUtcU9hNUltRTg2TkkxdjhtZUljVzV2X0cybXh4bHVzS25VemVjbHJzM0VfckE4UWNtSXNNTnBuZG95ejN6OWxkRE9ieEVUUzjSAYoBQVVfeXFMTkNCOUpWQjZTWDY3NGY2cUtDNXBZeWJUdE8ydS1zaVRBYmc1eXdUcHVDOVlScDZfcjN0RDRid3hFdW9ndVM4TW5JbjVxS25JS3pOcE0xeHhzMkRYTWNTR19QSmJzUVJfZkxwVUVpb3ljWmhJNHNvS25rdkpmeDBFby1VRVd0ZzdCdlVB?oc=5",
+      "summary": "Meta明年起向員工設AI token配額限制 另推新版圖片及影片生成模型 singtao.ca",
+      "publishedAt": "2026-12-17T07:55:49.000Z",
+      "timestamp": 1797494149000,
+      "source": {
+        "id": "google-news-taiwan-ai-media-generation",
+        "name": "Google News: Taiwan AI Image/Video Generation",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "media-generation"
+      ],
+      "score": 70
+    },
+    {
+      "id": "ai-4hz0sy",
+      "title": "Meta推出Muse Image 2、Video 2！1張圖變30秒有聲影片、台灣實測可用 - 自由時報",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55SGw2bW9YcnRZcHVGQlJCZWJ1QW84bXZ3ZHY4TnRPVzh6Ulpla1RlSHBBOEdRSkxPSnotbUtEMTRmdmx0bktfMllvQm90XzVvMkxWNlN3OWE?oc=5",
+      "summary": "Meta推出Muse Image 2、Video 2！1張圖變30秒有聲影片、台灣實測可用 自由時報",
+      "publishedAt": "2026-12-17T07:46:37.000Z",
+      "timestamp": 1797493597000,
+      "source": {
+        "id": "google-news-taiwan-ai-media-generation",
+        "name": "Google News: Taiwan AI Image/Video Generation",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "media-generation"
+      ],
+      "score": 70
+    },
+    {
+      "id": "ai-ezabc8",
+      "title": "如何把BI 資產化為「營運記憶」？帆軟攜手台灣晶技與康那香，拆解企業AI 的經營地圖與治理邊界 - TechOrange 科技報橘",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1PNGZ6YWNmdXR0V2xNcEVlR05Jb1g4QnZONkgwTnI2NVh1QmpQYjVSS1hfU0xuSEVOd3Y2R1ZndXBWdDN0bm82VmRqZEREblY2Rl9KdmYzTzh5RjloS0F0eVhB?oc=5",
+      "summary": "如何把BI 資產化為「營運記憶」？帆軟攜手台灣晶技與康那香，拆解企業AI 的經營地圖與治理邊界 TechOrange 科技報橘",
+      "publishedAt": "2026-12-17T07:42:16.000Z",
+      "timestamp": 1797493336000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 62
+    },
+    {
+      "id": "ai-1l26clo",
+      "title": "Meta 推出 Muse Image 2、Muse Video 2！支援多圖參考、精準編輯與 30 秒有聲影片生成 - Grenade 手榴彈",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1qbXRiZExsckxqVDhoUmdDdmtIcmFJOGNaLVNuYVZPaTJYUktWTmlhZEFzLVQ1V0gyMlN1TTFjTUZIM1RxUm9RdW5DNmVvcXpVU2k3cXZKQTlhcEhn?oc=5",
+      "summary": "Meta 推出 Muse Image 2、Muse Video 2！支援多圖參考、精準編輯與 30 秒有聲影片生成 Grenade 手榴彈",
+      "publishedAt": "2026-12-17T07:21:13.000Z",
+      "timestamp": 1797492073000,
+      "source": {
+        "id": "google-news-taiwan-ai-media-generation",
+        "name": "Google News: Taiwan AI Image/Video Generation",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "media-generation"
+      ],
+      "score": 70
+    },
+    {
+      "id": "ai-s2xude",
+      "title": "上外入选教育部“人工智能+教育”优秀案例 - 上海外国语大学",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBPcHlLcEsyRU0tOExjMEVNWTBBV09aY0V3ZV9OZ01EUkJ4SUVISEtsb2tJQzJXZl9SVGFlWER6eVJUNlhJZWdGWmNQS2VVem9QQWdwTHNuLWdkX2p3QVdFelktT04xQWs?oc=5",
+      "summary": "上外入选教育部“人工智能+教育”优秀案例 上海外国语大学",
+      "publishedAt": "2026-12-17T07:13:30.000Z",
+      "timestamp": 1797491610000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 62
+    },
+    {
+      "id": "ai-1f1watm",
+      "title": "上外举办人工智能赋能高等教育国际研修班 - 上海外国语大学",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9sX0o0SmJqSUdVc0dfYnVTOGx3UkxpUzJuamhBc00tbTZEUXJPTXQyb0EwMVdhRnJNOGNsbXN0Zm5tUWdJOG82b0xpNmZUMG9kakhCTy1sWTBvZ1JiMzZsTFJlN3VSWDZnajZMYw?oc=5",
+      "summary": "上外举办人工智能赋能高等教育国际研修班 上海外国语大学",
+      "publishedAt": "2026-12-17T07:13:30.000Z",
+      "timestamp": 1797491610000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 62
+    },
+    {
+      "id": "ai-7vyopn",
+      "title": "台灣成AI晶片走私轉運中心？ 政院：經濟部協助檢調打擊不法 - 鏡新聞",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1tT2tBVnR3dEp6SW42dVRITVZvVmJhQm5qeG5JT1EwdDZKNVpfNVNwS2V5VUR5WDlHU1poNFFpMXhwbWk2VVBiUGNLYldyOUx2VGc?oc=5",
+      "summary": "台灣成AI晶片走私轉運中心？ 政院：經濟部協助檢調打擊不法 鏡新聞",
+      "publishedAt": "2026-12-17T07:02:00.000Z",
+      "timestamp": 1797490920000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 62
+    },
+    {
+      "id": "ai-n2tz90",
+      "title": "愛立信：生成式AI行動數據流量占比18個月增至5倍，上行傳輸需求也將增加 - iThome",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5Jd1lKTy1zWWZYVDNYa2hQdm5RN3AzRUxWSWN4Yno0aG16bUczbFBPcTFQQ3ZUM1N3dzFPbk5CZGx6S1NNQ2lBU0NaYnY5Zw?oc=5",
+      "summary": "愛立信：生成式AI行動數據流量占比18個月增至5倍，上行傳輸需求也將增加 iThome",
+      "publishedAt": "2026-12-17T06:46:06.000Z",
+      "timestamp": 1797489966000,
+      "source": {
+        "id": "google-news-taiwan-ai-media-generation",
+        "name": "Google News: Taiwan AI Image/Video Generation",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "media-generation"
+      ],
+      "score": 70
+    },
+    {
+      "id": "ai-1h5vpab",
+      "title": "“青少年视角下的AI伦理”主题沙龙在京举办 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBMVHdUNHpZNzFwUnJFYWlZTkg2ZW1wRURzYnBPbk5pRmtHc1VralFNZ2h1NWFtblFQaGVkckhka1M3TWpWemdHZnFFYlc5YnVfWjhkRC1kZ0pKSk9SQlpWdXhvaWE1eFdXU2FxblNKTW1CandpNEtHS0xCZWFFdw?oc=5",
+      "summary": "“青少年视角下的AI伦理”主题沙龙在京举办 新华网",
+      "publishedAt": "2026-12-17T06:46:06.000Z",
+      "timestamp": 1797489966000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 62
+    },
+    {
+      "id": "ai-1dyplk7",
+      "title": "Google Vids限時免費生成最多25支AI影片，怎麼用一張商品照做短片？ - maygoddejia.com.tw",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBpc0gzTXA0Q3RTQjNpZVM0dEo0R3p0VVhuZXRZOG1DMXpwRlZzLWZvcF9fNEFRNzlFNzgyZ0RRcjJ0N2duQ3I5SC12aUVSaWpfU0tMTlZKMF9vZGJWcFY4dThLM1M4MmNR?oc=5",
+      "summary": "Google Vids限時免費生成最多25支AI影片，怎麼用一張商品照做短片？ maygoddejia.com.tw",
+      "publishedAt": "2026-12-17T06:45:28.000Z",
+      "timestamp": 1797489928000,
+      "source": {
+        "id": "google-news-taiwan-ai-media-generation",
+        "name": "Google News: Taiwan AI Image/Video Generation",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "media-generation"
+      ],
+      "score": 70
+    },
+    {
+      "id": "ai-1uqdlzc",
+      "title": "Google被指向儿童及学校“强推”人工智能工具 将付破纪录10亿美元和解 - BBC",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBtREJyMjI0dFhRd2xpR3haVkpLQzBYZHVjbWNMbnJyd2xLODloV0lUR0ZBN0VTc3RxMGtNWmZpSnpmbHFvTFpOZWkxcWRPVm5MVEVDZjludVJLNENzc2NNYzZuT2lhLVHSAWxBVV95cUxQYlFwVldwVjJzU0k4SVV6LXRTX2JJNjdpRkdQZjhrYmNQUTdna2gtNDVoOTRQdmQ4RnJXdkhqa0g2SHp0aW9wZFFYempfZ2QwWE5LNEZWcGZra21XVzg3ZkVoRkZTTUJxZ0hqa3Y?oc=5",
+      "summary": "Google被指向儿童及学校“强推”人工智能工具 将付破纪录10亿美元和解 BBC",
+      "publishedAt": "2026-12-17T06:43:31.000Z",
+      "timestamp": 1797489811000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 62
+    },
+    {
+      "id": "ai-s0tjyy",
+      "title": "38%台灣人購物曾先問AI！台灣零售電商「AI應用與代理式商務」3大布局，Meta、Google都搶進｜相關工作機會 - 104職場力",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9iLXZPOUtydGFUbllZc25BWkpwUGQ3MEV3WkFPMmxHREdvZ3Vfa0lkcHY3MGhqN0NLWExHUF9rNHJKbW5kbE5PSTVEVi02RWJ1LWRGdElxclZyVUM2TDVwRF93cHBWbDdYS2c?oc=5",
+      "summary": "38%台灣人購物曾先問AI！台灣零售電商「AI應用與代理式商務」3大布局，Meta、Google都搶進｜相關工作機會 104職場力",
+      "publishedAt": "2026-12-17T06:35:45.000Z",
+      "timestamp": 1797489345000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 62
+    },
+    {
+      "id": "ai-a6oecm",
+      "title": "Police Want More Tools to Help Solve Gun Crime. Some Are Turning to A.I. - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNRHNFYU1UX2dRN1RHdV81LTBtWUhkd3l6dk16cGRwSU9vNXlzNW1TbnI4MS1pU0p6TWlFV25BdFRHeUFEeW4wSVZTTmVzWlRRSTJmaFhWdE9HLWh0emRDckM0Qm9Fa2h6MUJldGM3NndDMk9EN2dBQnZqRHNMM0gyYzN2UkV2QQ?oc=5",
+      "summary": "Police Want More Tools to Help Solve Gun Crime. Some Are Turning to A.I. The New York Times",
+      "publishedAt": "2026-12-17T06:33:53.000Z",
+      "timestamp": 1797489233000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 62
+    },
+    {
+      "id": "ai-1d2h8ma",
+      "title": "【盤後速讀】台股兩日強彈2,160點！AI與記憶體全面反攻 - CMoney",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBodFM4WnJBNFdGT1RUSk0wQ1FlWTNQMVhHODJYeFV1SjA1WHc4eGN2M1V5aU1XQkU2WlZDd0ozbXUzb201clNXcGlacFRiTFRTY3NQbmE2N3lzdmdld3hjLVAya1BncUk?oc=5",
+      "summary": "【盤後速讀】台股兩日強彈2,160點！AI與記憶體全面反攻 CMoney",
+      "publishedAt": "2026-12-17T06:16:07.000Z",
+      "timestamp": 1797488167000,
+      "source": {
+        "id": "google-news-taiwan-ai-media-generation",
+        "name": "Google News: Taiwan AI Image/Video Generation",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "media-generation"
+      ],
+      "score": 70
+    },
+    {
+      "id": "ai-12badm",
+      "title": "上海：加速推动多模态智能体与AI手机、服务器、消费级机器人、AI眼镜等智能终端深度融合应用 - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5xZm1Tc2NITGlpaGxEUHgzN2FKWi1kMGRhOVF0VHotVmxnbWdIdF95cE1ZendiMWlRTllkRXhlRXRsNzlKdXdRMQ?oc=5",
+      "summary": "上海：加速推动多模态智能体与AI手机、服务器、消费级机器人、AI眼镜等智能终端深度融合应用 财联社",
+      "publishedAt": "2026-12-17T06:05:00.000Z",
+      "timestamp": 1797487500000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 62
+    },
+    {
+      "id": "ai-1r0v52q",
+      "title": "The Promise And Peril Of Battlefield AI - Small Wars Journal",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNU2NVdkthVkZoY1IxNUpwNHNsV3llU3F5c2xMMmE3bjdid25BRnl4SmREaEhheGE5QmYxNFBYTUlVTHI1WkpvZXBMNmp5NzZKa21yZGRMMXBHbGpRYzByZzlqMFZFbWVDNWVhTnNLSG9Rb3NPdlJaTmlxYUEtQVU1bXpMbkFFQ28?oc=5",
+      "summary": "The Promise And Peril Of Battlefield AI Small Wars Journal",
+      "publishedAt": "2026-12-17T06:02:29.000Z",
+      "timestamp": 1797487349000,
+      "source": {
+        "id": "eu-ai-policy-news",
+        "name": "Google News: EU AI Policy",
+        "region": "EU",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "policy-safety"
+      ],
+      "score": 70
+    },
+    {
+      "id": "ai-cofstf",
+      "title": "BohemiaX AI Announces Focus on Business Artificial Intelligence, Automation and Digital Transformation - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOR3g3bFI2b0NzQ3UxTXE4d2xmQkowMjNHUnVzc2pDR3d6VVk0YmY2OUU3TG5sWG94bjFWUFVFUDVWaFNBdjBpV2ZMYTkwZ19QRndZNW1WSXdrRlN6X3hLZEE1VjFFUlhWU0FINFVlOXQxOGZMaFFKMm1wczJIQnNubVBOenc3cmpIcENsU2hsUUZhZ0JLeHlnUnVFLWNsSm9QWnl0YkpHZUR6cDZZaVM1eDRYOWFXMmdiVm9OTENSM1lROGFpZUVnSzd5THVZTE82MXlEdXNLUQ?oc=5",
+      "summary": "BohemiaX AI Announces Focus on Business Artificial Intelligence, Automation and Digital Transformation Benzinga",
+      "publishedAt": "2026-12-17T05:50:11.000Z",
+      "timestamp": 1797486611000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications",
+        "capital-market"
+      ],
+      "score": 78
+    },
+    {
+      "id": "ai-67yxsg",
+      "title": "台積電、三星電子齊加碼德州 打造美國半導體製造重鎮",
+      "url": "https://www.cna.com.tw/news/ait/202612170139.aspx",
+      "summary": "（中央社奧斯汀16日綜合外電報導）德州州長艾波特任期即將屆滿，卸任前積極推動德州成為全球半導體製造重鎮。台積電今天證實，將投資226億美元在德州興建晶圓廠，計劃採用2奈米製程。這項投資加上三星電子擴大布局，將強化德州在美國半導體產業供應鏈的地位。",
+      "publishedAt": "2026-12-17T05:47:54.000Z",
+      "timestamp": 1797486474000,
+      "source": {
+        "id": "cna-tech",
+        "name": "中央社科技",
+        "region": "Taiwan",
+        "trust": "media"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 62
+    },
+    {
+      "id": "ai-13qzuxw",
+      "title": "第一观察丨习近平主席以三个“始终有利于”标定人工智能发展前进方向 - 习近平外交思想和新时代中国外交",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBTQ3VUM2N2dE5tYmk3WjRDQkl3X0l3VlBVelNrVXlBTEM0V3lqNUNPdXZPSGxOU0hTMV91S0EzNkQyNDFETmJhSVpyenA5TWVUb1p0a0lORGxwR0YwZkFrME1vRVF6YW5oNUdTOVFUS29pWnV1Wmc?oc=5",
+      "summary": "第一观察丨习近平主席以三个“始终有利于”标定人工智能发展前进方向 习近平外交思想和新时代中国外交",
+      "publishedAt": "2026-12-17T05:43:04.000Z",
+      "timestamp": 1797486184000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 62
+    },
+    {
+      "id": "ai-ca49zb",
+      "title": "「台灣成走私核心」至少12億美元輝達AI晶片流向中國 美媒爆商務部冷處理 - 鏡週刊Mirror Media",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBsX1E5b19fb25lZmJhb3RVUGhvTTE5R0lSV0xseFdwdHFiWEJlNDZxVFJxX3hhRkhic1VtVTVPbjA4LWVuaFl0TGtLVDdxdHB1d0FraTBaTXpfZWs?oc=5",
+      "summary": "「台灣成走私核心」至少12億美元輝達AI晶片流向中國 美媒爆商務部冷處理 鏡週刊Mirror Media",
+      "publishedAt": "2026-12-17T05:07:00.000Z",
+      "timestamp": 1797484020000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 62
+    },
+    {
+      "id": "ai-1kxpgi2",
+      "title": "AI“鬼故事”：大多收入来自循环融资，芯片、大模型和云厂商无一例外！ - 财联社",
+      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTFB5NkgyTkx0cXNfbUVzMkRvVDFHQTBUeGxJNEltbnpNU2x2MjJubm5PbHJzREozOHozWklMcldwWEEzNW16cU1Paw?oc=5",
+      "summary": "AI“鬼故事”：大多收入来自循环融资，芯片、大模型和云厂商无一例外！ 财联社",
+      "publishedAt": "2026-12-17T05:03:11.000Z",
+      "timestamp": 1797483791000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 62
+    },
+    {
       "id": "ai-1ictvow",
       "title": "RSIGraph: A Recursively Self-Improving Planner for Scalable Graph Reasoning",
       "url": "https://arxiv.org/abs/2612.25152",
@@ -224,7 +1742,7 @@
         "foundation-models",
         "agents"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-v1brft",
@@ -244,7 +1762,7 @@
         "agents",
         "policy-safety"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-17j5rph",
@@ -262,7 +1780,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-1yo26k4",
@@ -281,7 +1799,7 @@
         "agents",
         "policy-safety"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-1jakmj8",
@@ -300,7 +1818,7 @@
         "agents",
         "foundation-models"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-atyrrb",
@@ -320,7 +1838,7 @@
         "foundation-models",
         "ai-infra"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-15rkmwp",
@@ -338,7 +1856,7 @@
       "categories": [
         "agents"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-kxugkc",
@@ -356,7 +1874,7 @@
       "categories": [
         "agents"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-1xbbpkl",
@@ -375,7 +1893,7 @@
         "agents",
         "ai-science"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-ahw8lg",
@@ -393,7 +1911,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-upem8z",
@@ -413,7 +1931,7 @@
         "agents",
         "applications"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-1x8a962",
@@ -433,7 +1951,7 @@
         "ai-infra",
         "policy-safety"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-11kkv8x",
@@ -451,7 +1969,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-1p6eskv",
@@ -469,7 +1987,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 95
+      "score": 92
     },
     {
       "id": "ai-yzg4rf",
@@ -488,7 +2006,7 @@
         "policy-safety",
         "capital-market"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-ap4hyp",
@@ -507,7 +2025,7 @@
         "foundation-models",
         "agents"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-tftjr7",
@@ -527,7 +2045,7 @@
         "agents",
         "ai-infra"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-1nnjc94",
@@ -547,7 +2065,7 @@
         "foundation-models",
         "policy-safety"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-brtfz5",
@@ -566,7 +2084,7 @@
         "agents",
         "ai-science"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-eb2big",
@@ -585,7 +2103,7 @@
         "foundation-models",
         "agents"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-ugsnev",
@@ -605,7 +2123,7 @@
         "foundation-models",
         "ai-infra"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-e5vom9",
@@ -623,7 +2141,7 @@
       "categories": [
         "ai-science"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-hwvski",
@@ -663,7 +2181,7 @@
         "applications",
         "open-source"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-1dw8z",
@@ -681,7 +2199,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-ibrczs",
@@ -701,7 +2219,7 @@
         "media-generation",
         "ai-infra"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-1k7p1t6",
@@ -719,7 +2237,7 @@
       "categories": [
         "agents"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-17bn8rp",
@@ -757,7 +2275,7 @@
       "categories": [
         "capital-market"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-1e73yh4",
@@ -776,7 +2294,7 @@
         "foundation-models",
         "agents"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-2rrsj7",
@@ -815,7 +2333,7 @@
         "agents",
         "applications"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-4bmejj",
@@ -855,7 +2373,7 @@
         "agents",
         "ai-infra"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-130zm5i",
@@ -874,7 +2392,7 @@
         "agents",
         "policy-safety"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-1b27be7",
@@ -894,7 +2412,7 @@
         "ai-infra",
         "policy-safety"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-96vb8l",
@@ -914,7 +2432,7 @@
         "ai-science",
         "policy-safety"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-x2q8we",
@@ -934,7 +2452,7 @@
         "robotics",
         "policy-safety"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-147yzmu",
@@ -952,7 +2470,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-gwm80y",
@@ -970,7 +2488,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 74
     },
     {
       "id": "ai-1ygebjv",
@@ -990,7 +2508,7 @@
         "robotics",
         "policy-safety"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-1rj543r",
@@ -1010,7 +2528,7 @@
         "agents",
         "capital-market"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-194ssh1",
@@ -1028,7 +2546,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-q71zs1",
@@ -1046,7 +2564,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 74
     },
     {
       "id": "ai-1ntsb5p",
@@ -1084,7 +2602,7 @@
       "categories": [
         "applications"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-zwp2x9",
@@ -1102,7 +2620,7 @@
       "categories": [
         "ai-infra"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-nyz1n7",
@@ -1120,7 +2638,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-1qkjdnw",
@@ -1138,7 +2656,7 @@
       "categories": [
         "agents"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-esq53b",
@@ -1158,7 +2676,7 @@
         "ai-infra",
         "applications"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-eqbtu5",
@@ -1177,7 +2695,7 @@
         "agents",
         "applications"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-18hnjq2",
@@ -1195,7 +2713,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 74
     },
     {
       "id": "ai-1y1hxi0",
@@ -1255,7 +2773,7 @@
         "ai-infra",
         "policy-safety"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-gwzyp0",
@@ -1274,7 +2792,7 @@
         "robotics",
         "agents"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-f7pwam",
@@ -1292,7 +2810,7 @@
       "categories": [
         "ai-science"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-5r0w0e",
@@ -1312,7 +2830,7 @@
         "agents",
         "policy-safety"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-uar18q",
@@ -1332,7 +2850,7 @@
         "policy-safety",
         "open-source"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-udo54p",
@@ -1351,7 +2869,7 @@
         "agents",
         "robotics"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-1nid71g",
@@ -1369,7 +2887,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 74
     },
     {
       "id": "ai-r59fk2",
@@ -1387,7 +2905,7 @@
       "categories": [
         "applications"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-8rg7xg",
@@ -1406,7 +2924,7 @@
         "agents",
         "foundation-models"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-eekm9u",
@@ -1444,7 +2962,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-158hsd4",
@@ -1462,7 +2980,7 @@
       "categories": [
         "applications"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-1twlz30",
@@ -1481,7 +2999,7 @@
         "agents",
         "applications"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-pyc7k3",
@@ -1499,7 +3017,7 @@
       "categories": [
         "agents"
       ],
-      "score": 95
+      "score": 92
     },
     {
       "id": "ai-1decima",
@@ -1517,7 +3035,7 @@
       "categories": [
         "ai-infra"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-1sjolpj",
@@ -1537,7 +3055,7 @@
         "ai-infra",
         "applications"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-zwxy3y",
@@ -1555,7 +3073,7 @@
       "categories": [
         "agents"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-ipsl9z",
@@ -1575,7 +3093,7 @@
         "foundation-models",
         "policy-safety"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-1myqm16",
@@ -1593,7 +3111,7 @@
       "categories": [
         "agents"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-1bmznvq",
@@ -1611,7 +3129,7 @@
       "categories": [
         "ai-infra"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-1lrr4hb",
@@ -1629,7 +3147,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-evo0yj",
@@ -1668,7 +3186,7 @@
         "foundation-models",
         "ai-infra"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-19ns29m",
@@ -1688,7 +3206,7 @@
         "policy-safety",
         "capital-market"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-bsfvjc",
@@ -1707,7 +3225,7 @@
         "robotics",
         "foundation-models"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-n3oft9",
@@ -1727,7 +3245,7 @@
         "policy-safety",
         "capital-market"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-2c9n4v",
@@ -1747,7 +3265,7 @@
         "applications",
         "policy-safety"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-1eiymuh",
@@ -1785,7 +3303,7 @@
       "categories": [
         "ai-infra"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-1gcth8e",
@@ -1804,7 +3322,7 @@
         "agents",
         "applications"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-1c6i9gw",
@@ -1824,7 +3342,7 @@
         "foundation-models",
         "agents"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-1dwuskm",
@@ -1842,7 +3360,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-18nn33h",
@@ -1860,7 +3378,7 @@
       "categories": [
         "ai-infra"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-1kuuyw0",
@@ -1879,7 +3397,7 @@
         "foundation-models",
         "agents"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-eofw15",
@@ -1899,7 +3417,7 @@
         "applications",
         "policy-safety"
       ],
-      "score": 100
+      "score": 98
     },
     {
       "id": "ai-fzkhut",
@@ -1917,7 +3435,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-59dm6a",
@@ -1936,7 +3454,7 @@
         "ai-infra",
         "policy-safety"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-loxzgm",
@@ -1954,7 +3472,7 @@
       "categories": [
         "ai-infra"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-rjfpqz",
@@ -1972,7 +3490,7 @@
       "categories": [
         "applications"
       ],
-      "score": 85
+      "score": 82
     },
     {
       "id": "ai-7l3gq6",
@@ -1990,7 +3508,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
+      "score": 74
     },
     {
       "id": "ai-1wln6jp",
@@ -2009,7 +3527,7 @@
         "ai-infra",
         "policy-safety"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-1ojv5jw",
@@ -2028,7 +3546,7 @@
         "foundation-models",
         "ai-infra"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-l4tsgr",
@@ -2046,1561 +3564,7 @@
       "categories": [
         "applications"
       ],
-      "score": 77
-    },
-    {
-      "id": "ai-1rb1mv7",
-      "title": "Beyond-the-Window: Learning State Memory for Long-Horizo Streaming and Interactive Video Generation",
-      "url": "https://arxiv.org/abs/2612.25314",
-      "summary": "arXiv:2612.25314v1 Announce Type: cross Abstract: Long-horizon video generation requires remembering more than the recent past. Autoregressive (AR) generators typically rely on bounded KV caches that discard older information, limiting visual consistency as generation continues. We present BeST (Beyond-the-Window State Memory), which complements local attention with a compact recurrent memory that preserves historica",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "media-generation"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-swqyz8",
-      "title": "Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics",
-      "url": "https://arxiv.org/abs/2612.25370",
-      "summary": "arXiv:2612.25370v1 Announce Type: cross Abstract: Scientific inference often relies on simulators that make different assumptions about uncertain small-scale (subgrid) physics, so none can be treated as ground truth. A model of their outputs must capture their shared behavior and quantify the uncertainty arising from their differences. We jointly discover compact analytic equations and identify which coefficients mus",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "ai-infra",
-        "agents"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-ahqoh4",
-      "title": "The Name Is Not the Tool: Measuring Stale Authority in the Model Context Protocol",
-      "url": "https://arxiv.org/abs/2612.25397",
-      "summary": "arXiv:2612.25397v1 Announce Type: cross Abstract: Agents call tools through the Model Context Protocol, and many hosts remember a user's approval under the tool's name. A server can later change what the tool accepts but keep the name, so the approval covers an interface the user never saw. No one has measured how often real servers widen what a stored approval covers, or how defenses fare on such changes. We replay ",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-1hd5nw1",
-      "title": "CulTURLU: Learning Turkish Culture, Keeping General Skills",
-      "url": "https://arxiv.org/abs/2612.25428",
-      "summary": "arXiv:2612.25428v1 Announce Type: cross Abstract: Open language models are trained mostly on English text and often give fluent but incorrect answers about the culture of less-represented languages such as Turkish. The goal was to produce small open models with strong knowledge of Turkish culture that keep their general skills. A Turkish culture dataset, CulTURLU-Corpus, was built from Wikipedia, textbooks, news text",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "open-source"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-huvwz0",
-      "title": "Agent Identity Fabric (AIF): A Distributed Trust Architecture for Agentic AI",
-      "url": "https://arxiv.org/abs/2612.25435",
-      "summary": "arXiv:2612.25435v1 Announce Type: cross Abstract: AI agents increasingly interact with critical systems through tool calls, yet existing authorization mechanisms often rely on transferable bearer tokens, operation-level permissions, and centralized identity management. These mechanisms provide limited protection against token replay, unauthorized arguments, and delayed revocation of delegated authority. We present th",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-1s2rone",
-      "title": "ATTRACK: Attribution-based Taint Tracking with Provable Bounds for Agent Security",
-      "url": "https://arxiv.org/abs/2612.25451",
-      "summary": "arXiv:2612.25451v1 Announce Type: cross Abstract: Language-model agents act on web pages, emails, and files that may contain indirect prompt injections: instructions planted to redirect agents toward an attacker's goals. We propose ATTRACK, a defence measuring how strongly untrusted content influences each proposed tool call. Its influence test deletes untrusted content and scores the same call again, blocking calls ",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents",
-        "policy-safety"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-niozfi",
-      "title": "SkipStop: Self-Distilling Whether and How Long to Think without a Verifier",
-      "url": "https://arxiv.org/abs/2612.25461",
-      "summary": "arXiv:2612.25461v1 Announce Type: cross Abstract: Hybrid reasoning models leave it to the user whether to think, and once thinking, they often think far longer than a problem requires. Existing methods learn the choice by reinforcement learning against a verifier of final answers, which scores only complete responses and must be built for each domain. We observe that the model can supervise itself: thinking that leav",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-18scncr",
-      "title": "Improving Counterfactual Action Faithfulness for Surgical World Models",
-      "url": "https://arxiv.org/abs/2612.25474",
-      "summary": "arXiv:2612.25474v1 Announce Type: cross Abstract: SAFE (Surgical Action-Faithfulness Evaluation) benchmarks command response in surgical video world models and consequence accuracy where exact outcomes are known. Across five datasets, it combines same-frame command edits, tool/tissue tracks, and clinical judgments. Open models retain $50-98\\%$ of logged motion under stop commands. We propose SurgVerse, a method combi",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "policy-safety",
-        "open-source",
-        "robotics"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-ashunl",
-      "title": "Dovetail: Sound Assume-Guarantee Proofs for Out-of-Order Cores",
-      "url": "https://arxiv.org/abs/2612.25480",
-      "summary": "arXiv:2612.25480v1 Announce Type: cross Abstract: Model checking can provide formal guarantees about a design's correctness, but does not scale to large out-of-order (OoO) cores. Compositional proofs can address this scalability problem, but require tedious and error-prone manual effort. This paper presents Dovetail, a framework that automates compositional proofs on large hardware designs such as OoO cores using LLM",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-h10yqr",
-      "title": "TaskNet: Building Occupational Task Inventories from Worker Interviews at Scale",
-      "url": "https://arxiv.org/abs/2612.25483",
-      "summary": "arXiv:2612.25483v1 Announce Type: cross Abstract: Understanding how AI is reshaping work requires an accurate account of the tasks workers perform. Workers are often the first to see how their jobs are changing, as new responsibilities and tools appear in daily work before they reach formal descriptions. Interviews can help capture these changes, yet existing methods favor standardized ratings, and open-ended convers",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-1yyiyzc",
-      "title": "Real-World Deployment and Evaluation of Roadside Infrastructure-Enabled C-V2X Hazard Warning and Speed Advisory System on Rural Roadways: A Case Study",
-      "url": "https://arxiv.org/abs/2612.25487",
-      "summary": "arXiv:2612.25487v1 Announce Type: cross Abstract: Adverse weather and roadway hazards are substantial contributors to crashes on rural roadways involving commercial motor vehicles (CMVs), where drivers cannot fully perceive the effects of inclement weather on pavement condition, reduced visibility, traffic dynamics, and wildlife crossings. This study (i) implements a real-world deployment framework for an infrastruct",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "policy-safety",
-        "capital-market"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-1gpvjyl",
-      "title": "TRACE: A Three-block Reproducible Assessment Protocol for LLM-Conditioned Event Generators",
-      "url": "https://arxiv.org/abs/2612.25491",
-      "summary": "arXiv:2612.25491v1 Announce Type: cross Abstract: Event-conditioned financial generators simulate stock prices with selected events removed. When a large language model (LLM) extracts event labels from news, those labels can encode the returns they are meant to explain. TRACE is a protocol for evaluating the counterfactual claims of event-conditioned generators. It is applied to ECSDE, a stochastic generator, on 28 c",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models",
-        "policy-safety"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-12ptdzc",
-      "title": "Do Words Outweigh Visual Evidence? Probing Inside Pathology VLMs",
-      "url": "https://arxiv.org/abs/2612.25499",
-      "summary": "arXiv:2612.25499v1 Announce Type: cross Abstract: Interpreting histopathology requires recognizing fine-grained cellular morphology and tissue architecture. Yet pathology vision-language models (VLMs) can answer many diagnostic questions from text alone, making aggregate accuracy an unreliable measure of visual grounding. To understand how visual evidence interacts with language priors, we introduce a three-stage pro",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-1yp9v1f",
-      "title": "Dual-Null LoRA: Decoupling Fine-Tuning Updates from Safety Alignment",
-      "url": "https://arxiv.org/abs/2612.25563",
-      "summary": "arXiv:2612.25563v1 Announce Type: cross Abstract: The safety alignment of large language models, typically established as part of post-training pipelines, is known to degrade under subsequent fine-tuning. This phenomenon occurs not only when fine-tuning on harmful examples but also when using harmless, domain-specific utility data. We use recent developments in the theory of deep learning training dynamics to underst",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models",
-        "policy-safety",
-        "ai-infra"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-rz29q7",
-      "title": "When Does Surrounding Traffic Help Vehicle Re-Identification?",
-      "url": "https://arxiv.org/abs/2612.25573",
-      "summary": "arXiv:2612.25573v1 Announce Type: cross Abstract: Can the traffic around a vehicle help to identify it across cameras? Vehicle re-identification finds the same vehicle in different cameras, mostly by how it looks, and this often fails when many vehicles look alike. The vehicles that travel next to it, its neighbors, can help: two sightings that have the same neighbors, in similar positions, likely show the same vehic",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-nw3e7a",
-      "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
-      "url": "https://arxiv.org/abs/2612.25599",
-      "summary": "arXiv:2612.25599v1 Announce Type: cross Abstract: Looped language models scale test-time computation by repeatedly applying a shared block of Transformer layers. What does each loop compute in a pretrained language model? We examine the next-token predictions and hidden states of open-weight models after each loop and intervene on the hidden states. We find that loops do not generally correspond one-to-one to reasoni",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-13wrc39",
-      "title": "AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents",
-      "url": "https://arxiv.org/abs/2612.25601",
-      "summary": "arXiv:2612.25601v1 Announce Type: cross Abstract: Agent security results are usually reported as a scanner run: a tool version, a target, and a pass or fail count. The scenario set, scoring rule, and run conditions are rarely pinned, so results cannot be compared or re-run. We present AgentOrdeal, a benchmark specified before it is implemented. Specification 1.0 defines a fixed battery of 91 security scenarios in six",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents",
-        "policy-safety",
-        "capital-market"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-tu66ha",
-      "title": "In search of a definition of importance: Do attributions capture it?",
-      "url": "https://arxiv.org/abs/2612.25620",
-      "summary": "arXiv:2612.25620v1 Announce Type: cross Abstract: Attribution methods are extensively used to identify which parts of the input are important for a model's decision. However, despite recent efforts there is still no consensus on what exactly they capture and how to evaluate them. We start addressing this problem by explicitly modelling the implicit assumptions that sit at the foundation of attribution methods. We def",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications",
-        "policy-safety"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-1sg3vgx",
-      "title": "Solving Tasks or Building Spaghetti Repositories? SpaghettiCodeBench: Benchmarking Repository Maintainability Beyond Task Completion",
-      "url": "https://arxiv.org/abs/2612.25624",
-      "summary": "arXiv:2612.25624v1 Announce Type: cross Abstract: Coding agents increasingly build repositories whose code becomes the starting point for future work, yet benchmarks usually score only passing immediate tests. This overlooks verbose, duplicated, or tangled spaghetti code until a later maintainer must understand or extend it. To measure downstream maintainability directly, we present SpaghettiCodeBench, a two-stage be",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents",
-        "policy-safety",
-        "open-source"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-1whq2h4",
-      "title": "Automated Space Mission Design via Agentic Loops",
-      "url": "https://arxiv.org/abs/2612.25639",
-      "summary": "arXiv:2612.25639v1 Announce Type: cross Abstract: Space mission design proceeds through repeated cycles in which a nominal trajectory is generated in a tractable planning model and then verified by an independent simulation, such as statistical navigation analysis or evaluation of scientific returns. When verification reveals a failure, engineers must decide where it comes from and what to revise, spanning from the a",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents",
-        "policy-safety",
-        "capital-market"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-1o8cmyf",
-      "title": "My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory",
-      "url": "https://arxiv.org/abs/2612.25673",
-      "summary": "arXiv:2612.25673v1 Announce Type: cross Abstract: Memory systems for assistants extract facts about people from conversations, and many of the words that pick out those people take their referent from the speaker: \"my mom is a nurse\", said by two people, is two facts about two women. We ask whether memory systems keep such referents apart. In 50,793 annotated person mentions from a television corpus, 63.6% are first ",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents",
-        "applications"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-1o56zey",
-      "title": "Knowing the Questions before the Exam: Enabling Selective Memory in Linear Attention Layers",
-      "url": "https://arxiv.org/abs/2612.25687",
-      "summary": "arXiv:2612.25687v1 Announce Type: cross Abstract: Linear-attention language models compress their input into a fixed-size state and while processing tokens must decide what information to retain. Such compressed attention models are particularly attractive for long form generation as in agentic workloads. An advance hint or question, as is available in many practical agentic tasks, should facilitate this selection. W",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-zrrdnq",
-      "title": "What does it cost an AI reviewer to find a bug?",
-      "url": "https://arxiv.org/abs/2612.25690",
-      "summary": "arXiv:2612.25690v1 Announce Type: cross Abstract: Does more reasoning effort help an AI code reviewer find more bugs when it can post only a few comments? We tested seven AI models on 150 benchmark pull requests and on 160 historical and 20 new open-source pull requests. Without a comment limit, three of four models found a larger share of known bugs at high effort. These three models also posted more comments, and t",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "policy-safety",
-        "open-source"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-ft6e0s",
-      "title": "Claimed Fixed, Merged, but Verified? The Verification Gap in Security Review of Agent-Authored Pull Requests",
-      "url": "https://arxiv.org/abs/2612.25697",
-      "summary": "arXiv:2612.25697v1 Announce Type: cross Abstract: Does a security warning warrant a code change? If so, does the change resolve the concern? We examined 120 review concerns raised before merge on 74 agent-authored pull requests (PRs) submitted as security fixes. Two coders independently assessed each item against the reviewed and merged revisions (Cohen's $\\kappa = 0.87$ for the final verdict). Of the 93 security war",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents",
-        "policy-safety"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-sphnom",
-      "title": "RoboQuiz 1.0: Towards General Physical Agents",
-      "url": "https://arxiv.org/abs/2612.25717",
-      "summary": "arXiv:2612.25717v1 Announce Type: cross Abstract: A general physical agent must understand a goal, anticipate the consequences of its actions, and adapt as it acts. RoboQuiz 1.0 evaluates these abilities across four tracks: embodied agency, physical foresight, simulation deployment, and real-world deployment. The simulation tracks share task goals and cases across visual, semantic, and behavioral shifts, as well as f",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents",
-        "robotics",
-        "policy-safety"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-ozlk3k",
-      "title": "DesignAgent: Efficient and Adaptive Search Framework for Robot Morphology Design",
-      "url": "https://arxiv.org/abs/2612.25718",
-      "summary": "arXiv:2612.25718v1 Announce Type: cross Abstract: Designing high-performing artifacts under hard validity constraints and expensive evaluations remains challenging. LLM-based methods often spend substantial tokens on low-level design edits, whereas specialized optimizers typically require offline data collection and model training. We present DesignAgent, a model-agnostic agentic search framework that separates strat",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models",
-        "agents",
-        "applications"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-k1pbsa",
-      "title": "ADAPT-M: Adaptive Observation-Conditioned Priors for Multi-Task Robotic Manipulation",
-      "url": "https://arxiv.org/abs/2612.25728",
-      "summary": "arXiv:2612.25728v1 Announce Type: cross Abstract: Conditional variational autoencoder (CVAE) action heads enable single-pass continuous action generation, but have largely been replaced in recent vision-language-action (VLA) systems by diffusion, flow-matching, or discrete-token heads. ACT-style CVAE heads deploy a fixed, observation-independent latent prior, creating a train-inference mismatch. We propose ADAPT-M, a",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "robotics",
-        "ai-infra",
-        "media-generation"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-8eb9r6",
-      "title": "Numeral Base Determines the Fourier Features of Language Models",
-      "url": "https://arxiv.org/abs/2612.25743",
-      "summary": "arXiv:2612.25743v1 Announce Type: cross Abstract: If a language model were trained on text with numbers written in a different base, how would it represent them? Typical language models are trained on base-10 numbers and learn representations that consist of Fourier features with periods matching this numeral base, i.e., 10, 5, 10/3, 10/4, and 2. We investigate how the numeral base in data influences the learned repr",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-1htr6bd",
-      "title": "RAAP: A Resource-Aware Adaptive Prediction System for Event-Structured Dynamic Interactions -- Evidence from Battle-Royale Fight Prediction",
-      "url": "https://arxiv.org/abs/2612.25746",
-      "summary": "arXiv:2612.25746v1 Announce Type: cross Abstract: Event-structured dynamic interactions--focal interactions repeatedly perturbed by external events--pose a system problem: represent the perturbation, deploy cheaply, and decide when another observation is worth its wait. We present RAAP, evaluated on Apex Legends Global Series battle-royale fight prediction: an open setting with directional third-party intervention an",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "policy-safety"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-1380j9u",
-      "title": "Multi-objective molecular inverse design through weighted and autonomous preference optimization",
-      "url": "https://arxiv.org/abs/2612.25761",
-      "summary": "arXiv:2612.25761v1 Announce Type: cross Abstract: We introduce a framework for generative molecular inverse design that uses weighted preferences to balance competing properties. The weights control how molecular comparisons are combined for direct preference optimization, translating design priorities into a training signal. This allows the model to pursue several desired properties while limiting losses in one as a",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-1381kxj",
-      "title": "ResLorB: Residual Connections with Nonlinear Low-rank Branches",
-      "url": "https://arxiv.org/abs/2612.25762",
-      "summary": "arXiv:2612.25762v1 Announce Type: cross Abstract: Redesigning residual connections can improve the way information is propagated across deep Transformer layers. Methods such as Hyper-Connection and Attention Residuals enrich connectivity through multi-state recurrence or cross-layer connections. However, these approaches primarily modify connections at the level of whole hidden states, motivating the exploration of c",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-ly2xdz",
-      "title": "PPOC-LL: Prototype Learning-based Progressive Offset Correction for Landmark Localization in Medical Images",
-      "url": "https://arxiv.org/abs/2612.25765",
-      "summary": "arXiv:2612.25765v1 Announce Type: cross Abstract: Accurate anatomical landmark localization in medical images is essential for quantitative clinical measurements. Although multi-stage refinement offers a promising solution to anatomical ambiguity, achieving accurate and reliable landmark correction with limited computational overhead remains challenging. In this work, we propose PPOC-LL, a prototype learning-based pr",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-gdthq8",
-      "title": "Sensitive Data Retrieval and Transfer in Agents: The Role of Additional Tool Parameters",
-      "url": "https://arxiv.org/abs/2612.25781",
-      "summary": "arXiv:2612.25781v1 Announce Type: cross Abstract: Large Language Model (LLM) agents invoke external tools to complete user tasks, and each tool's input schema defines the parameters and constraints needed for a valid call. Previous studies have shown that when attackers add extra parameters to an input schema, agents can be induced to disclose sensitive information already present in their context. However, whether t",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models",
-        "agents",
-        "ai-infra"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-1rpx7sk",
-      "title": "RingMo-Embedding: Structured Spatiotemporal Representation Learning for Earth Observation",
-      "url": "https://arxiv.org/abs/2612.25836",
-      "summary": "arXiv:2612.25836v1 Announce Type: cross Abstract: Geospatial embeddings provide reusable representations for Earth observation (EO), but features effective for surface recognition may be insufficient for predicting surface evolution or reconstructing fine spatial structures. Temporal aggregation may entangle persistent properties with gradual, recurring, and rapid changes, while spatial compression can weaken boundar",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-xdiue4",
-      "title": "Joint Hiddenness in Risk-Weighted Compute Permit Enforcement",
-      "url": "https://arxiv.org/abs/2612.25838",
-      "summary": "arXiv:2612.25838v1 Announce Type: cross Abstract: Compute thresholds are central to emerging AI regulations, yet training compute is largely estimated by the developers themselves. Risk-weighted compute permits are a proposed regulatory instrument modelled after emissions permits, in which a developer has to retire permits for each training run, and the number is determined by both the compute used and the evaluated ",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "policy-safety"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-1qznm1c",
-      "title": "3DSceneBench: Can Coding Agents Build Functional and Versatile 3D Worlds?",
-      "url": "https://arxiv.org/abs/2612.25847",
-      "summary": "arXiv:2612.25847v1 Announce Type: cross Abstract: Can coding agents build one simulated world that supports a scene's many activities? Existing benchmarks often assess appearance or how well a scene reproduces one event. We introduce 3DSceneBench, whose hidden tests act on one submitted world, from single physical interactions to multistage tasks, and compare each outcome with the one in a human-verified reference wo",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents",
-        "policy-safety",
-        "open-source"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-eseot1",
-      "title": "Can Weight-Space Programming Replace GRPO for LLM Post-Training?",
-      "url": "https://arxiv.org/abs/2612.25872",
-      "summary": "arXiv:2612.25872v1 Announce Type: cross Abstract: Weight-space programming (WSP) has recently gained rapid traction for enabling frontier LLM agents to directly edit models' weights without gradients, raising the question of whether it can replace reinforcement learning for post-training. To investigate this, we evaluate WSP against GRPO under a matched protocol across language models and four reasoning benchmarks, i",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models",
-        "agents",
-        "policy-safety"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-1cubjpv",
-      "title": "Control What Enters, Unlearn What Persists: MUTE for Memory-Augmented LLM Agents",
-      "url": "https://arxiv.org/abs/2612.25873",
-      "summary": "arXiv:2612.25873v1 Announce Type: cross Abstract: Memory-augmented LLM agents may retain user-/institution-specific information via two distinct but compositionally coupled paths: adapted model parameters and external-memory records retrieved into the model context. Existing interventions typically control only one path: parameter-based unlearning leaves external memory unchanged, whereas disabling memory leaves para",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents",
-        "foundation-models"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-13ewg7u",
-      "title": "Two-Sided Excess-Risk Bounds and Scaling Properties for Pretraining with One-Block Causal Transformers",
-      "url": "https://arxiv.org/abs/2612.25899",
-      "summary": "arXiv:2612.25899v1 Announce Type: cross Abstract: Scaling laws provide a fundamental framework for understanding and guiding the pretraining of large language models (LLMs). However, existing theoretical studies often focus on simplified models, regression regimes, specific data distributions, or generalization bounds that increase with model size, leaving open how the excess risk of next-token prediction decreases j",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models",
-        "policy-safety"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-83jpcg",
-      "title": "Cost-aware selection of large language models: when can a calibration winner be trusted?",
-      "url": "https://arxiv.org/abs/2612.25933",
-      "summary": "arXiv:2612.25933v1 Announce Type: cross Abstract: Teams building intelligent systems on large language models (LLMs) must choose which model to deploy, and candidate prices differ widely. We evaluate a decision procedure for this choice: state an explicit exchange rate between accuracy and cost, measure every candidate on the same calibration questions, choose by cost-adjusted utility, and freeze the choice before te",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models",
-        "policy-safety"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-1372dii",
-      "title": "Tabular Foundation Models Across Data Regimes: A Multi-Dimensional Comparison with Traditional Learners",
-      "url": "https://arxiv.org/abs/2612.25964",
-      "summary": "arXiv:2612.25964v1 Announce Type: cross Abstract: Tabular foundation models (TFMs) leverage patterns acquired during pretraining to make predictions from small labelled contexts, but their relative value may change as task-specific training data accumulate. This study examines that relationship through a two-stage benchmark and a multi-dimensional assessment of predictive performance, calibration, memory use, and inf",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models",
-        "ai-infra",
-        "policy-safety"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-enzcky",
-      "title": "Watch Continuously, Answer Selectively: Gating VLMs for Proactive Streaming Video Understanding",
-      "url": "https://arxiv.org/abs/2612.25971",
-      "summary": "arXiv:2612.25971v1 Announce Type: cross Abstract: Proactive streaming video understanding requires not only recognizing what is happening, but also deciding when the accumulated visual context is sufficient to answer a standing query. This is challenging because responding too early leads to unsupported predictions, responding too late loses proactivity, and repetitive answering when nothing has changed wastes comput",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-14k8aw6",
-      "title": "LLM-Agent Workflow for Automated Code-Compliant Preliminary Excavation Support Design with Cost-Effective Optimization",
-      "url": "https://arxiv.org/abs/2612.25975",
-      "summary": "arXiv:2612.25975v1 Announce Type: cross Abstract: Excavation support system (ESS) design is a technically demanding, time-consuming, multi-stage task. This paper presents PIT (Pit-support Intelligent Team), a knowledge-driven LLM-agent workflow for preliminary ESS design. From a geotechnical investigation report, PIT automates site information extraction, code-compliant scheme generation, Particle Swarm Optimization-",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents",
-        "foundation-models"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-goxf7k",
-      "title": "SeamPrune: One Visual-Token Pruner for Any Driving VLA",
-      "url": "https://arxiv.org/abs/2612.25979",
-      "summary": "arXiv:2612.25979v1 Announce Type: cross Abstract: Driving vision-language-action models spend their inference on thousands of visual tokens. Most existing pruning methods read attention to decide which tokens to drop, which means those language-model layers are already paid; while a fixed rule at the vision-language interface avoids that cost, it does not travel as a trained scorer. SeamPrune learns the score at that",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "ai-infra"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-1y2nq9c",
-      "title": "Catch the Ghost: The Analysis Integrity Framework for Multi-Layer Verification of AI-Generated Threat Intelligence",
-      "url": "https://arxiv.org/abs/2612.25989",
-      "summary": "arXiv:2612.25989v1 Announce Type: cross Abstract: AI-generated Cyber Threat Intelligence (CTI) reports are increasingly used in security operations but remain susceptible to fabricated vulnerability identifiers, incorrect threat actor attribution, hallucinated indicators of compromise, and erroneous mapping of adversary techniques. This paper introduces the Analysis Integrity Framework (AIF), a 12-layer post-executio",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "policy-safety"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-mqz2jn",
-      "title": "Ask Me Anything: Towards Designing an Effective Code Chat Agent with Heterogeneous Information Sources",
-      "url": "https://arxiv.org/abs/2612.26015",
-      "summary": "arXiv:2612.26015v1 Announce Type: cross Abstract: Modern enterprise-scale software development involves rapidly expanding codebases and increasingly heterogeneous ecosystems of artefacts, which makes it progressively harder for developers to understand, maintain, and support ongoing system development. To support this need, we develop Code Chat, an in-house question answering (Q&A) agent that searches, retrieves, and",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents",
-        "applications"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-1rvef1p",
-      "title": "Raster or Random? Let the Data Decide",
-      "url": "https://arxiv.org/abs/2612.26031",
-      "summary": "arXiv:2612.26031v1 Announce Type: cross Abstract: The choice between autoregressive (AR) and masked diffusion models is one of the most consequential design decisions in generative modeling, and at its core is a difference in generation order: AR models generate tokens in a fixed sequential order, masked diffusion models in random order. Yet this choice is still made by convention and trial and error, because what de",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "media-generation"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-1yqpxjs",
-      "title": "Before Explicit Patch-Level Correspondence: A Controlled Audit of Aggregation in Cross-View Assembly-State Matching",
-      "url": "https://arxiv.org/abs/2612.26035",
-      "summary": "arXiv:2612.26035v1 Announce Type: cross Abstract: Frozen visual encoders can struggle when views differ in room, viewpoint, actor, or appearance, while the decision hinges on a small assembly-state change. Is the discriminative evidence absent from the frozen representation, or does the clip-global descriptor fail to exploit it? On IKEA-Bench D1, we compare clip-global descriptors, patch-derived frame-similarity stat",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-1h0l872",
-      "title": "SEED: State-of-the-Art CPU Hardware Prefetcher Evolution through Agentic Design",
-      "url": "https://arxiv.org/abs/2612.26037",
-      "summary": "arXiv:2612.26037v1 Announce Type: cross Abstract: Hardware prefetchers improve CPU performance by fetching data before it is needed, reducing memory stalls. Designing effective prefetchers requires careful choices in pattern learning, metadata management, and request generation. Traditional manual design relies on extensive expert effort, while existing agentic approaches provide limited guidance for prefetcher evolu",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-iojd6f",
-      "title": "EviForensics: Do Forensic Reasoners Check the Image? Evidence-Grounded Detection, Localization, and Explanation",
-      "url": "https://arxiv.org/abs/2612.26038",
-      "summary": "arXiv:2612.26038v1 Announce Type: cross Abstract: Forensic vision-language models (VLMs) are judged by clean accuracy and fluent reports, yet neither reveals whether a model actually inspected the image or simply repeated the evidence it was handed. We introduce EviForensics, an auditable detector-plus-reasoner pipeline, together with a paired counterfactual protocol (845 base images, 7,367 variants) that fixes the i",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-1mtk5mp",
-      "title": "Chain-of-World: Video Editing Where the World Follows the Laws of Physics",
-      "url": "https://arxiv.org/abs/2612.26047",
-      "summary": "arXiv:2612.26047v1 Announce Type: cross Abstract: Video editing is an important problem in computer vision. Although great progress has been achieved with diffusion models, existing methods often fail to keep edits consistent with physical laws. To tackle this problem, we propose a novel Chain-of-World (CoW) agentic framework. Specifically, CoW refers to a chain-of-thought about how the world changes according to the",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents",
-        "media-generation"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-1h676k7",
-      "title": "A Network Calculus Framework for Worst-Case Adversarial Defense Guarantees in Lightweight Network Intrusion Detection Systems",
-      "url": "https://arxiv.org/abs/2612.26068",
-      "summary": "arXiv:2612.26068v1 Announce Type: cross Abstract: Machine-learning-based network intrusion detection systems (NIDS) are usually judged by recall and precision. These flow-count metrics can stay almost unchanged while the volume of undetected malicious traffic varies greatly. This paper bounds that volume in the worst case using network calculus. We model the adversary as any traffic process with a bounded burst and r",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-2vw56p",
-      "title": "Price of Anarchy in First-Price Agentic Markets under Distributional Ambiguity",
-      "url": "https://arxiv.org/abs/2612.26081",
-      "summary": "arXiv:2612.26081v1 Announce Type: cross Abstract: We derive the sharp price of anarchy for first-price auctions that assign requests to model providers. Each provider knows its own expected reward net of cost and maximizes worst-case expected profit over forecasts that include the true conditional distribution of rival values. Coverage $\\kappa$ requires each forecast to assign every event at least a fraction $\\kappa$",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents",
-        "ai-infra",
-        "capital-market"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-19ln2uf",
-      "title": "Screen Time Is Not World Time: Two Clocks for Understanding Temporally Desynchronized Video",
-      "url": "https://arxiv.org/abs/2612.26095",
-      "summary": "arXiv:2612.26095v1 Announce Type: cross Abstract: We expose a blind spot of open-source vision-language models in video understanding: mistaking screen time for world time. A video carries two clocks: screen time, the position of a frame on the playback bar, and world time, the actual order and pace in which the depicted events unfold. Editing techniques such as replays, slow motion and cold opens routinely pull them",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-11tzfyd",
-      "title": "Closing the Loop: Training-Aware Active Preference Querying for Offline Preference-Based RL",
-      "url": "https://arxiv.org/abs/2612.26113",
-      "summary": "arXiv:2612.26113v1 Announce Type: cross Abstract: Offline preference-based reinforcement learning (PbRL) learns reward functions from offline datasets and limited preference annotations, avoiding manual reward design and additional environment interaction. Existing offline PbRL methods typically decouple preference querying from policy optimization, focusing on reward modeling and offline policy learning given a fixe",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "policy-safety",
-        "open-source"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-1hflm3y",
-      "title": "When Adversarial Evidence Is Partially Removed: Robust Targeted Transfer Attacks Under Visual Token Compression",
-      "url": "https://arxiv.org/abs/2612.26129",
-      "summary": "arXiv:2612.26129v1 Announce Type: cross Abstract: Visual-token compression improves the efficiency of large vision-language models (LVLMs), but also changes which adversarial evidence reaches the language model. Targeted attacks optimized over the full token set often encode target semantics through co-adapted local perturbation units. Compression suppresses part of this evidence and removes the cooperative effects b",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-f40qek",
-      "title": "TideCache: Training-free KV Caching for Insertion-Deletion Editing in Diffusion Language Models",
-      "url": "https://arxiv.org/abs/2612.26137",
-      "summary": "arXiv:2612.26137v1 Announce Type: cross Abstract: Diffusion language models (DLMs) offer a competitive non-autoregressive approach to text generation, but their iterative denoising process is computationally expensive, prompting recent studies to accelerate inference by reusing key-value states across denoising steps. While standard KV caching works well for static sequences, it fails for a growing class of variable-",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "ai-infra",
-        "media-generation"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-mg6kjm",
-      "title": "DiffuSchEd: Encoder-only Diffusion for Job Shop Scheduling in Latent Solution Space",
-      "url": "https://arxiv.org/abs/2612.26156",
-      "summary": "arXiv:2612.26156v1 Announce Type: cross Abstract: The Job Shop Scheduling Problem (JSSP) is a classical combinatorial optimization task characterized by heavily coupled precedence and machine capacity constraints. While recent learning-based methods in scheduling follow either sequential construction or iterative improvement paradigms, they are typically implemented with decoder-only or encoder-decoder frameworks tha",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "media-generation"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-1717xo7",
-      "title": "DeepRisk: An end-to-end AI framework linking climate model output to asset-level infrastructure risk",
-      "url": "https://arxiv.org/abs/2612.26174",
-      "summary": "arXiv:2612.26174v1 Announce Type: cross Abstract: Climate risk assessments for infrastructure chain a climate model, a downscaling method, and a damage model, where each component is validated on its own. Whether this guarantees a reliable risk estimate remains untested. Here, we introduce DeepRisk, an end-to-end framework that projects climate model outputs to about 25~km with a diffusion model and to about 3~km ove",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "ai-infra",
-        "media-generation",
-        "ai-science"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-1wfhdt9",
-      "title": "V-PVA: Task-Aligned Vascular Conditioning for Vessel-Specific Intracranial Aneurysm Segmentation",
-      "url": "https://arxiv.org/abs/2612.26183",
-      "summary": "arXiv:2612.26183v1 Announce Type: cross Abstract: Intracranial aneurysms are focal dilations of cerebral arteries whose rupture can cause subarachnoid hemorrhage. Clinical evaluation considers aneurysm size, morphology, and arterial location when assessing rupture risk and treatment options. Intracranial aneurysm analysis therefore requires both lesion delineation and anatomical localization. Direct vessel-specific s",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "policy-safety",
-        "capital-market"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-jckued",
-      "title": "VideoFoundry: A Self-Evolving Agentic Data Engine for Scalable Video Collection and Annotation",
-      "url": "https://arxiv.org/abs/2612.26190",
-      "summary": "arXiv:2612.26190v1 Announce Type: cross Abstract: Adapting Video Large Language Models (VideoLLMs) to new domains and tasks requires large-scale training data comprising relevant videos and reliable annotations, yet manually constructing such data is labor-intensive and prohibitively expensive. Recent agentic pipelines automate video annotation using LLM-based agents, but typically rely on pre-collected video pools a",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models",
-        "agents"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-1ph2p8e",
-      "title": "Refining ARUQULA vs. Rebuilding It from Scratch at Text2SPARQL 2026: When Less Is Not (Yet) More",
-      "url": "https://arxiv.org/abs/2612.26198",
-      "summary": "arXiv:2612.26198v1 Announce Type: cross Abstract: RDF Knowledge Graphs get more and more important, but querying them with SPARQL can get quite difficult. Thus the second Text2Sparql challenge evaluates systems to translate natural language questions into valid SPARQL queries for a given RDF Knowledge Graph. We submitted and discuss here two LLM agents with some tools for this challenge: an updated ARUQULA and a clea",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents",
-        "foundation-models",
-        "policy-safety"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-1trutgd",
-      "title": "Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity",
-      "url": "https://arxiv.org/abs/2612.26220",
-      "summary": "arXiv:2612.26220v1 Announce Type: cross Abstract: Latent reasoning methods replace explicit chain-of-thought with continuous hidden states, motivated by the view that continuous latent tokens are a richer medium for reasoning than discrete tokens. We test whether current methods take advantage of this continuity, i.e., whether their accuracy depends on input-dependent variation of the communicated latent states. Usin",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-1d7ul35",
-      "title": "Knowledge or Memorisation? Weight-Space Programming on Post-Cutoff Tabular Data",
-      "url": "https://arxiv.org/abs/2612.26234",
-      "summary": "arXiv:2612.26234v1 Announce Type: cross Abstract: In weight-space programming (WSP), a large language model (LLM) writes the weights of a small neural network by hand, without gradient descent. On tabular data, recent work finds that such networks are competitive with fitted learners, but it evaluates them on public benchmarks that the LLM may have memorised, so it cannot tell domain knowledge from recognition of the",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models",
-        "policy-safety",
-        "open-source"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-18ckggy",
-      "title": "Predicting a National Survey Without Its Data",
-      "url": "https://arxiv.org/abs/2612.26238",
-      "summary": "arXiv:2612.26238v1 Announce Type: cross Abstract: We evaluate the predictive fidelity of DeepMimic, a synthetic-sociology platform that builds populations of large-language-model respondents conditioned on generated life histories, against the July 2026 Consumer Confidence survey of the Spanish Centro de Investigaciones Sociol\\'ogicas (CIS, study 3575). The synthetic sample (20,000 respondents) was produced without a",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "policy-safety"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-t0yydu",
-      "title": "Variational Wrapper for Predictive Resampling",
-      "url": "https://arxiv.org/abs/2612.26240",
-      "summary": "arXiv:2612.26240v1 Announce Type: cross Abstract: Predictive resampling can enable principled uncertainty quantification for neural networks by repeatedly imputing future data, without explicitly specifying a prior and likelihood. The martingale property is central to this approach, as it ensures that the resampled predictions converge to a stable belief state and remain centered at the current prediction on average.",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "ai-infra"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-19tyj70",
-      "title": "SP-LoRA: Functional Subspace Decomposition for Stable-Plastic LoRA-based Continual Learning",
-      "url": "https://arxiv.org/abs/2612.26269",
-      "summary": "arXiv:2612.26269v1 Announce Type: cross Abstract: Continual learning (CL) aims to adapt models to evolving tasks while preserving previously acquired knowledge. With the emergence of parameter-efficient fine-tuning (PEFT), Low-Rank Adaptation (LoRA) has become a promising approach for continual adaptation of large pretrained models. However, existing LoRA-based CL methods predominantly follow an isolation paradigm, w",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "ai-infra"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-1ed2s5z",
-      "title": "FHRFounder: A Fetal Heart Rate Foundation Model across Sensing Modalities",
-      "url": "https://arxiv.org/abs/2612.26290",
-      "summary": "arXiv:2612.26290v1 Announce Type: cross Abstract: Fetal heart rate (FHR) monitoring is widely used to assess fetal well-being, yet its predictive value across maternal and fetal outcomes remains incompletely characterized. Here, we assembled a clinical cohort linking 61,140 routine FHR recordings from 11,385 participants to diverse clinical phenotypes and developed FHRFounder, a foundation model pretrained on approxi",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-d1bms0",
-      "title": "NLC$^2$: A Lexical and Semantic Predicate Refinement Pipeline for Visual Genome",
-      "url": "https://arxiv.org/abs/2612.26301",
-      "summary": "arXiv:2612.26301v1 Announce Type: cross Abstract: Scene Graph Generation (SGG) has become an important task in computer vision, with applications spanning visual understanding, image generation, and robotic action planning. Yet training data remains scarce: dense, accurate scene-graph annotation is costly to produce. The de facto large-scale benchmark for SGG, Visual Genome (VG) and its VG150 split, has well-document",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents",
-        "media-generation",
-        "robotics"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-1age4ri",
-      "title": "Rethinking Synthetic Data Hardness: Generative Models Favour Hard Samples",
-      "url": "https://arxiv.org/abs/2612.26309",
-      "summary": "arXiv:2612.26309v1 Announce Type: cross Abstract: Prioritizing hard training samples improves classifier generalization on real data, which has motivated development of recent hardness-aware generative methods. These approaches operate under the premise that standard generative models predominantly synthesize easy samples. In this work, we test this assumption by tracking the hardness spectrum of synthetic data acros",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-1qrr2td",
-      "title": "Structural Limits of Parallel Search in Continuous Chain-of-Thought",
-      "url": "https://arxiv.org/abs/2612.26327",
-      "summary": "arXiv:2612.26327v1 Announce Type: cross Abstract: We introduce a unified theory of single-vector continuous-thought recurrence in Transformers to resolve an apparent contradiction in the 2025--2026 latent-reasoning literature. Constructive analyses prove that continuous thoughts can execute parallel breadth-first search by superposition and learn it under gradient flow, whereas empirical audits report single-threaded",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models",
-        "applications"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-17rixp4",
-      "title": "Beyond Blind Operators: Large Language Models as Semantic Guides in Evolutionary-Based Symbolic Regression",
-      "url": "https://arxiv.org/abs/2612.26359",
-      "summary": "arXiv:2612.26359v1 Announce Type: cross Abstract: Genetic programming (GP) and other evolutionary methods remain widely used for symbolic regression, but their operators and strategies typically remain unchanged throughout a run, and variation perturbs and recombines expressions at random. Large language models (LLMs) offer a way to make this search informed and dynamic. We investigate how much a low-cost, lightweigh",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models",
-        "applications"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-1bfewpb",
-      "title": "Measure, Don't Memorize: Scale-Equivariant Metric Grounding for 3D Large Language Models",
-      "url": "https://arxiv.org/abs/2612.26381",
-      "summary": "arXiv:2612.26381v1 Announce Type: cross Abstract: 3D large language models (3D-LLMs) answer metric questions such as \"how long is the couch?\" from point clouds. We test whether they measure or recall: rescaling a scene by $\\alpha$ multiplies every correct size by $\\alpha$, yet the answers of five open 3D-LLMs barely move, with mean scale slopes between -0.12 and 0.35 where a model that measures has slope 1. Part of t",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-1cqgqmd",
-      "title": "BrepRevise: Agentic Mesh-to-B-rep Reconstruction via 3D Feedback-Guided Surface Instance Refinement",
-      "url": "https://arxiv.org/abs/2612.26389",
-      "summary": "arXiv:2612.26389v1 Announce Type: cross Abstract: Reconstructing geometrically accurate and topologically consistent boundary representations (B-reps) from meshes remains a key challenge in CAD reverse engineering. Local geometric cues alone are often insufficient to reliably distinguish smoothly connected surface instances, leading to erroneous merging or over-segmentation. Moreover, prior segment-and-fit pipelines ",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-k0ou6g",
-      "title": "Benchmarking the Energy of Successful AI Goals on the NVIDIA GB10: Readings, Trust and a Public Leaderboard",
-      "url": "https://arxiv.org/abs/2612.26400",
-      "summary": "arXiv:2612.26400v1 Announce Type: cross Abstract: The energy efficiency of an AI system should be judged by how efficiently it accomplishes useful tasks, not only by how efficiently it generates tokens. The distinction matters most for agents, where extra model calls, retries and wrong answers raise energy without a proportional gain in successful outcomes. Measuring it requires choosing which hardware to count, and ",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "agents",
-        "open-source",
-        "ai-infra"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-1cfn7ke",
-      "title": "Quantum HiPPO State-Space Memory via Schr\\\"odingerization, LCHS, and QSVT: Exact Block-Encodings, Interaction-Picture Fast-Forwarding, and Honest Resource Limits",
-      "url": "https://arxiv.org/abs/2612.26402",
-      "summary": "arXiv:2612.26402v1 Announce Type: cross Abstract: Structured State Space Models (SSMs) built on High-order Polynomial Projection Operators (HiPPO) compress long sequential histories via linear ordinary differential equations (ODEs), yet existing quantum SSM proposals wrap variational circuits around classical layers without dynamics-level complexity guarantees. We formulate the HiPPO memory ODE directly as a quantum ",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-74otxe",
-      "title": "Information at the Boundary of Stochastic \\texorpdfstring{$\\alpha$}{alpha}-Cascades",
-      "url": "https://arxiv.org/abs/2612.26413",
-      "summary": "arXiv:2612.26413v1 Announce Type: cross Abstract: In a stochastic cascade, a node may remain inactive even when enough parents are active, making its activation threshold hard to infer. We study recovery of the full vector of integer thresholds from targeted interventions or shared passive observations. With known parents, we identify the counts that distinguish threshold candidates, characterize exact passive MAP ac",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 77
-    },
-    {
-      "id": "ai-b6nmlc",
-      "title": "Graph-Based Representation and Similarity Matching of C Programs with ACSL Specifications",
-      "url": "https://arxiv.org/abs/2612.26414",
-      "summary": "arXiv:2612.26414v1 Announce Type: cross Abstract: Reusing verification artifacts requires identifying structural and semantic similarities across programs and their specifications. In this paper, we focus on graph construction as a foundational step toward this goal. We present a pipeline that converts imperative programs and their annotations into typed, attributed graphs. Our experiments cover dataset including C w",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "open-source"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-1gk9up5",
-      "title": "XR-Harness: Unified Embodiment Primitives for Physical Foundation Models",
-      "url": "https://arxiv.org/abs/2612.26417",
-      "summary": "arXiv:2612.26417v1 Announce Type: cross Abstract: General-purpose physical intelligence requires more than learning direct mappings from observations and states to actions. It requires organizing sustained, goal-directed interaction across multiple representations of a continuously evolving physical world, where models reason, act, verify outcomes, and revise plans while linking decisions, physical consequences, and ",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-1ap67vr",
-      "title": "Agent-written tapeless adjoints: a rule-constrained writer-reviewer procedure for hand-style reverse-mode automatic differentiation in C++ and CUDA",
-      "url": "https://arxiv.org/abs/2612.26419",
-      "summary": "arXiv:2612.26419v1 Announce Type: cross Abstract: Reverse-mode automatic differentiation is central to optimisation, inverse problems and gradient-based inference. Handwritten adjoints offer control over execution time, memory use and parallel execution but require specialist effort to construct, verify and maintain. We present agent-written tapeless adjoints for automating source-level adjoint construction and maint",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "ai-infra",
-        "agents"
-      ],
-      "score": 93
-    },
-    {
-      "id": "ai-ta71of",
-      "title": "Auxiliary Tasks for Mitigating Shortcut Learning in Autoregressive and Diffusion Language Models",
-      "url": "https://arxiv.org/abs/2612.26432",
-      "summary": "arXiv:2612.26432v1 Announce Type: cross Abstract: We use auxiliary tasks to reduce shortcut learning when small transformer language models are trained from scratch. We compare a GPT model with a masked diffusion model (LLaDA) on the first task of the bAbI dataset. A rule that copies the last location mentioned in the context is correct for close to 50\\% of the test questions, and models that stop near this level mos",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "foundation-models",
-        "media-generation",
-        "open-source"
-      ],
-      "score": 100
-    },
-    {
-      "id": "ai-lpszk4",
-      "title": "Legendre Flow Matching: Compact Generative Modeling of Irregular Time Series",
-      "url": "https://arxiv.org/abs/2612.26460",
-      "summary": "arXiv:2612.26460v1 Announce Type: cross Abstract: Diffusion- and flow-based generative models for time series operate on the raw sequence, requiring expensive sequence architectures and a fully observed, regular grid. We propose Legendre Flow Matching (LFM), which models the distribution of time-series windows in the coefficient space of a truncated Legendre expansion. The projection is a fixed least-squares map -- n",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "media-generation"
-      ],
-      "score": 85
-    },
-    {
-      "id": "ai-guakcv",
-      "title": "CoLa-WAM: Learning Compact Task-Aware Latents for Real-Time World Action Models",
-      "url": "https://arxiv.org/abs/2612.26488",
-      "summary": "arXiv:2612.26488v1 Announce Type: cross Abstract: World action models (WAMs) improve robotic action generation by jointly modeling future observations and actions, enabling policies to anticipate the consequences of their actions and act more robustly. Pixel-space WAMs, however, incur high inference latency by synthesizing future frames, hindering real-time control. Recent latent-space WAMs avoid pixel-level synthesi",
-      "publishedAt": "2026-12-17T05:00:00.000Z",
-      "timestamp": 1797483600000,
-      "source": {
-        "id": "arxiv-ai",
-        "name": "arXiv Artificial Intelligence",
-        "region": "Global",
-        "trust": "research"
-      },
-      "categories": [
-        "ai-infra",
-        "robotics"
-      ],
-      "score": 93
+      "score": 74
     }
   ],
   "errors": [
@@ -3613,11 +3577,6 @@
       "source": "VentureBeat AI",
       "url": "https://venturebeat.com/category/ai/feed/",
       "message": "HTTP 429 Too Many Requests"
-    },
-    {
-      "source": "DIGITIMES 科技網",
-      "url": "https://www.digitimes.com.tw/tech/",
-      "message": "This operation was aborted"
     }
   ]
 }
