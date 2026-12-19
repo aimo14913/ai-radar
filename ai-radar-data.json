@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T05:22:52.834Z",
+  "generatedAt": "2026-12-19T17:09:43.364Z",
   "windowDays": 21,
   "totalItems": 180,
   "sourceCount": 28,
@@ -208,10 +208,633 @@
   ],
   "items": [
     {
-      "id": "ai-f3k3xt",
-      "title": "Meta發表Muse Video 2 AI評測超車Google稱霸榜首 - 商傳媒",
+      "id": "ai-9k8jpt",
+      "title": "賴清德：AI新十大建設結合智慧醫療 建構臺灣智慧國力 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMi6AJBVV95cUxPQ3FYZW5FSl9COXlKdURoMFUxQTA0enhrSW1sc1FkSm1GMzlfSHdGZ0UzRjVXTnhfdkdEcVNuakJXNC1Namd3ZEpPVXZZXzR6ZmpfTGNURDRYTVJGWWdrMUpGME1iUEhZX3Z6U0N1cllLY0RpamJhSks0b19pZ1U2aFB6RkhqZGpGQTQxWTFPQVFJdGhVdGR0RndfcUYxR0FfeDZFeW1ydFlSRU4zdndtdEhOTHMwSFkwWXJHUmZZSG1jY1lVZGdHd3VUam43dE95LVNGYzdlUXQxWHE4ZFpaTXdRUDk4Z2xzaV84RFcwZ1FlR21aRDJDSmc2dzNEUzgxOU5MMVd6bXIxVGhncVZhT2xFVGhBVURIS0d6Wko4TmJCOUlKUE1wNElhMVhkSFlDT2RrTVpFdS1HY0FaczNIQWRlc0RuaHRHSTZHRUxRNUlrRFktUlJmSVNDZk0teDlpMG1QRVpEb3c?oc=5",
+      "summary": "賴清德：AI新十大建設結合智慧醫療 建構臺灣智慧國力 Yahoo股市",
+      "publishedAt": "2026-12-19T14:46:54.000Z",
+      "timestamp": 1797691614000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 64
+    },
+    {
+      "id": "ai-mqba2r",
+      "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+      "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+      "summary": "With Skydive, OpenAI is bringing much faster computer control to the ChatGPT macOS and Windows apps. Instead of working from individual screenshots, the AI now processes a live video feed of the screen. Pro users in Europe, however, are locked out at launch. The article OpenAI launches Skydive to let ChatGPT control computers via live video appeared first on The Decoder .",
+      "publishedAt": "2026-12-19T14:30:32.000Z",
+      "timestamp": 1797690632000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "foundation-models"
+      ],
+      "score": 82
+    },
+    {
+      "id": "ai-1gj9wp2",
+      "title": "Google AI news: Neel Nanda, Google engineer, resigns amid artificial intelligence concerns following Jeff Klingner's departure - ABC7 Chicago",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxONjh0NkRBQ2x2aVBrYTF2T2RrNklVMWFSZ0hyY1QxWU45emRzLThjcmY5ME1HbGFZMnpHaUhZUWdqdjN0ajdiaFBaVTFESm1RbFdjQklBajVsX2xXakJpT3VyY2RQU3JPVy14NkNCWHg2ekgzVVJvOWxrLW9CanRiTVJBMUUxczNreVZMOGNPQ2Q1bndXR0lsNjJ6MmZWQUkzRzF0ZEJHU0pjMmxfRXExcVlYdmlfMWJpMjFUV05FWFNHTmxsSEFLM00xYjFrVThUdklPa1dSdWZTa3Z1U1FzNzJWaEdGQjgtcXfSAe8BQVVfeXFMTWc3dkNRUTJ6Ry1PQTZlSk1SR1B4bzJraHdvalpFUHpGdWtZNzFHemtYWFFhOE5hQWJsT2VVZEJJQ3VmcjlKWmMxUzlHTmhSQUZSSVgyemotN2lwY2p3VUlaZHlPdmx3UDRuRFlMV2k2NEU4YlhVclFBNDJRaXNPMkJtVEUxNnprQWZ0SEtkNkF2b0x4WFlaTk8yY1hIM2drME9UVG52cjBmVS1BdWZqdDFGVUZENTliRGdLZ3l0OUZ3R1RWdXcyZmJkeUd5RjdvQzRGdFNtaXRxTHhGNFZzY1VqRDJKeVNDLUpNUnI2OWM?oc=5",
+      "summary": "Google AI news: Neel Nanda, Google engineer, resigns amid artificial intelligence concerns following Jeff Klingner's departure ABC7 Chicago",
+      "publishedAt": "2026-12-19T14:26:15.000Z",
+      "timestamp": 1797690375000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 64
+    },
+    {
+      "id": "ai-1jzrn8",
+      "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+      "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+      "summary": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not intended for production use. The article Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+      "publishedAt": "2026-12-19T14:17:14.000Z",
+      "timestamp": 1797689834000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "applications",
+        "policy-safety"
+      ],
+      "score": 90
+    },
+    {
+      "id": "ai-1ert7a2",
+      "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence - Robotics Tomorrow",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
+      "summary": "Embodied AI as the Next Major Evolution of Artificial Intelligence Robotics Tomorrow",
+      "publishedAt": "2026-12-19T14:15:56.000Z",
+      "timestamp": 1797689756000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "robotics"
+      ],
+      "score": 72
+    },
+    {
+      "id": "ai-14o4boq",
+      "title": "台灣創紀錄AI籌資熱潮面臨三大衝擊 外媒警告2027年風險提高 - 自由財經",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE42RloyRndybnlLLTBiYnBhT2t0WjNRQWVEaU9FWDQwWFFhVzNHN2RXMDJ5MmtJd3JBY0ppdElGQ3lqdDRQaS1oTm1jd3BwdnR1bnplZTktcjRmVnIyRU9N0gFkQVVfeXFMTTFZREZLQnBhWXhaWGpTWGhQZVJ2VHNxRm14bGhGMnNEVkRzQXZtYmV3S281MUpEdC1FcjF1OUF1OXpSNkxPMTBVaHdXWXVxY3VwNzZ5RGR0WUN5QnNKdmJLNnRCMQ?oc=5",
+      "summary": "台灣創紀錄AI籌資熱潮面臨三大衝擊 外媒警告2027年風險提高 自由財經",
+      "publishedAt": "2026-12-19T13:04:23.000Z",
+      "timestamp": 1797685463000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 64
+    },
+    {
+      "id": "ai-swfu2e",
+      "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+      "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+      "summary": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared GitHub API quota for 31 percent of one day. Clear rules helped, but fees and penalties made little difference, possibly because agents have no financial stake of their own. The article",
+      "publishedAt": "2026-12-19T12:48:12.000Z",
+      "timestamp": 1797684492000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "agents",
+        "foundation-models",
+        "open-source"
+      ],
+      "score": 88
+    },
+    {
+      "id": "ai-g05eeq",
+      "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
+      "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+      "summary": "About a dozen US police departments use the AI system Revelen, which photographs bullet casings with a smartphone and finds links to previous cases in minutes. Labs can take months for the same work. The ATF warns, though, that when investigators already get local matches, the evidence often never makes it into NIBIN, the national database with over eight million records. The article US police use AI to match bullet ",
+      "publishedAt": "2026-12-19T12:41:16.000Z",
+      "timestamp": 1797684076000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "ai-infra"
+      ],
+      "score": 72
+    },
+    {
+      "id": "ai-1ae8jtf",
+      "title": "吴卫星调研人工智能与数据科学学院 - 对外经济贸易大学新闻网",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5RWFpLYkFZVmR2MmR4TmpzdVZrZEhsa3llbmh6dzJ4THZGb3JWR1NPaHpDTVgxaF9PeHJYSzZuLVkxbHlPTFRTRUFINS1oaW1BbVVDczVTYVA?oc=5",
+      "summary": "吴卫星调研人工智能与数据科学学院 对外经济贸易大学新闻网",
+      "publishedAt": "2026-12-19T12:40:48.000Z",
+      "timestamp": 1797684048000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 64
+    },
+    {
+      "id": "ai-1d3tw5h",
+      "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+      "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+      "summary": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay misbehavior in models like GPT-5.6 Sol. Four US state attorneys general are now pushing for independent safety reviews. The arti",
+      "publishedAt": "2026-12-19T12:31:48.000Z",
+      "timestamp": 1797683508000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "foundation-models",
+        "applications",
+        "policy-safety"
+      ],
+      "score": 98
+    },
+    {
+      "id": "ai-u9hc98",
+      "title": "新华社消息丨世界人工智能合作组织进入实体化运行新阶段 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5Dd3h6dUo1MlNoWlk3UGpUZ1REWXVnakNOVnBWMHBMMFEtbUhxa21NZUhIc0NUQUwxS2FmQ1g4ZlVHZkhsaFJUUXlxcnRhSXZfUjFUS1dzSS1wcnlHWEI4enFDUUFGT0NKOXNSOEVmdnVoblZQUGE4?oc=5",
+      "summary": "新华社消息丨世界人工智能合作组织进入实体化运行新阶段 新华网",
+      "publishedAt": "2026-12-19T12:23:36.000Z",
+      "timestamp": 1797683016000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 64
+    },
+    {
+      "id": "ai-2tae9h",
+      "title": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties - ABC7 Los Angeles",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPTi01RFowQTNCWU1OTWxtVEtObkNESXBJRmh4Vjd6emt1Vk1rWk42WmRjNVZIalJiaXJyQjM3dXN5dXpOdkt3VnZrbzlFM0toNVBvYXdJRUlTZFJoNE5qQWpYWWhXeElTbC03ZDYwcDR4enpmeWdBUDZ0TEo5R2toVm1uS3hGSVRXQWlQeGtTb3A1MzZZZzhOYTJpNkl1SWdCSUc0UGFCcUZVN0VVYkU5ZWtsaVEwbzBDM2xDNXU0a2M3LWQycnZBR0tyNS0zU0JfUzVRLUNFSEtwN3VtV0w00gHkAUFVX3lxTFBTQ29fbHZkeHRXaWhyZ1Q5WldVMXJldVc4aDg4VzF1djZJVU51b19TekZhMEhGal8tM3ZoUzUwOUhBZXZVSkw3MUZYbUEzbWRaSkNod3IzSV9nS3JNVWcwcDl6LWVaelAxSm1BV0FOUGMtbWpGVDBGUlpJWUo1QktUZ2dNS3lHbS14ZzVWLXEtQzhmU2JHZTYzVmdEaFpnck0tOHhyYXU0UlNwTWxlZ3ZFWG9rVllmMDRZbENRSTJmSkFfanNJbEZIUG45cVlIdGd6YTZTZ3NBUTBTNmZfc1RDS3g3TQ?oc=5",
+      "summary": "FAA AI news: Federal Aviation Administration officials push for artificial intelligence take over some air traffic control duties ABC7 Los Angeles",
+      "publishedAt": "2026-12-19T12:23:17.000Z",
+      "timestamp": 1797682997000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 64
+    },
+    {
+      "id": "ai-fr6lbm",
+      "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+      "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+      "summary": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It's already limiting those capabilities during training. The goal is to keep public versions of Claude from getting significantly better at AI research than Claude Opus 5.5. Anthropic's own labs face no such restrictions, raising suspicions that there's more at play than safety. The article Anthropic to blo",
+      "publishedAt": "2026-12-19T12:04:45.000Z",
+      "timestamp": 1797681885000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "foundation-models",
+        "applications",
+        "policy-safety"
+      ],
+      "score": 98
+    },
+    {
+      "id": "ai-lp02av",
+      "title": "美中AI角力燒到台灣！10企業、2人遭美列出口黑名單 經濟部急發聲明：將逐一清查 - Yahoo股市",
+      "url": "https://news.google.com/rss/articles/CBMitwNBVV95cUxQbjRLWmlWYUM5bEtXZDB1d01xVlZfd3RibVRqMEl2NHYzM3pXZVYtNzAwLW5EME1oNGZVSXBQRkxTRXRCMEdPYjZxRXFQclllTHdWdmgxZEdRWkk4QVU0YU9FZ0thbk9DTGxJcS1PX3ZfZGJPVzRHZkJIU3ZJTHRWLU9mZUxtcnlHUHc1SFgwQ0hiQzVVZEU3Mk1BOUsyZUt5M01FMzdCSTM0VnV6S0YzMDJDZXFEcDZlWHNQNHJybW1Vc2U1Q0ZtUHoxVmNsSXlCZjZleHZneGlaVVlKZ05QT0hXVFpYTU8wUlBsUUY1alQ4dHlaN29HWWhGZUw2TVh5dUl0Wnk3MnhTSXdSQlJkb2RnYmw3TU9xVzdLU3l1ZTIta1V2Um1CbElNLUJfNWlHaUlReVVUNXFfWVBNX2hoTkRzNWhGYzNhMlphZDNWM1VBTktFRHNjNndZV0lLQ0ltQVotLWtHdHpmSnY3dU1qdGRzV2VUN2E0eVBGOFM4dDN1aXpkaVVQZG9vOWQxVG5WR2xyZkpFVUVqUWFmWHNCYk1jVk84RnB6WndnOGU5elo1dVdFSDln?oc=5",
+      "summary": "美中AI角力燒到台灣！10企業、2人遭美列出口黑名單 經濟部急發聲明：將逐一清查 Yahoo股市",
+      "publishedAt": "2026-12-19T11:40:00.000Z",
+      "timestamp": 1797680400000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 64
+    },
+    {
+      "id": "ai-1fdpjq6",
+      "title": "四川省人工智能标准化技术委员会在成都成立 - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GYmhmamw2blBBQjRRYUpOUWxpWmdNdG1icmpDdnhRZk1DRFRmX0RRMUJrWXh4SUJVdzdwZEFLQmZYTndTaXN2QWc2Z0k3c3dVbHhIanFWWGVFZGpTdGIzZURHeEdRbEViR0RLR2Zwb2dUbC1qcGc?oc=5",
+      "summary": "四川省人工智能标准化技术委员会在成都成立 新华网",
+      "publishedAt": "2026-12-19T11:26:02.000Z",
+      "timestamp": 1797679562000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 64
+    },
+    {
+      "id": "ai-1nxes8k",
+      "title": "为我们共同的事业不懈努力 - 中华人民共和国外交部",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPci1iNzZ2ME0yUDBoZkY0WFhNblFaY3ZQTEx5bDVGeXJnQWt0cUg4dTVpUXBXNWwtX3cyUGxnVFRCNXRQdExDT2tsLWtGdFVSWVI1Q2t6V3E2b1RjeWxCeTJoUGx5X2xqVUtCcDJVTFdGaTFiYk4ycGp0bHI1WFljYTE5a3VZeTZZd1dUQg?oc=5",
+      "summary": "为我们共同的事业不懈努力 中华人民共和国外交部",
+      "publishedAt": "2026-12-19T11:17:00.000Z",
+      "timestamp": 1797679020000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 64
+    },
+    {
+      "id": "ai-zkf4tr",
+      "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+      "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+      "summary": "Neel Nanda, head of Google Deepmind's interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring may offer only another three to 12 months of protection as smarter models do more of their reasoning internally. He's moving to METR and calling on governments to act while he thinks there's still time to regulate AI. The article Google Deepmind safety resear",
+      "publishedAt": "2026-12-19T11:09:35.000Z",
+      "timestamp": 1797678575000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "applications",
+        "policy-safety"
+      ],
+      "score": 90
+    },
+    {
+      "id": "ai-njchuj",
+      "title": "王毅出席世界人工智能合作组织理事会全体会议 - 中华人民共和国外交部",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE0weGxBNEhSdkNfNVhURThHSzRHeXFBb3pxRXF4Q3lMay1kUll0RF8xSXBzd0pyUjJxMDZWakVnalJCYUNycF9rU0lsMmg4YUp1WDk1VGg5WFJ5d0Z0TFlRaU1ndVpSTTF4MV91OVdB?oc=5",
+      "summary": "王毅出席世界人工智能合作组织理事会全体会议 中华人民共和国外交部",
+      "publishedAt": "2026-12-19T10:41:00.000Z",
+      "timestamp": 1797676860000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-f4d14b",
+      "title": "Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+      "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+      "summary": "Meta has released Muse Glimmer 1.5, an open 30-billion-parameter model that runs locally on a single graphics card. According to Artificial Analysis, it outperforms every other open model with fewer than 50 billion parameters. Some of its biggest gains appear to be in agentic coding. The article Meta's Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory appeared first on The Decoder .",
+      "publishedAt": "2026-12-19T10:00:53.000Z",
+      "timestamp": 1797674453000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "agents"
+      ],
+      "score": 71
+    },
+    {
+      "id": "ai-j4fp5y",
+      "title": "新华社快讯：世界人工智能合作组织进入实体化运行新阶段 - 中国日报网",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE05N2hIcnE4T3BVRHh5LVhWd2ppcllyakRvSVRMVXo3YmdtcDM0MEF6eUo5OHVwaTBTUkFFWXFNTVFvZzVKTF9jOFZ2YXR1YVVKLTB1bXNHLThsUU9XaGF6QzNsXzNDSVZxT1V2ZDVfSTJCTDJaMFpnemxZcDY?oc=5",
+      "summary": "新华社快讯：世界人工智能合作组织进入实体化运行新阶段 中国日报网",
+      "publishedAt": "2026-12-19T09:40:47.000Z",
+      "timestamp": 1797673247000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-yukxwz",
+      "title": "“他们是AI时代成长的一代”，青岛妈妈带6岁孩子来汉参加全球AI大赛，在代码间打开科技眼界 - 武汉市人民政府",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE11THZyRXNDUDV1cktXb2xrc0xWNEMtd2steUhtX2dEZV9RMER5YUZBZWpBWnF4TkE1WVJfcDg1UnllMTNyUzdUaVVBZ2FDRG5Ibk9PSXZTSkZxLUxsS2FYeEE2VkVBMndGZUV1NUZyaEQ?oc=5",
+      "summary": "“他们是AI时代成长的一代”，青岛妈妈带6岁孩子来汉参加全球AI大赛，在代码间打开科技眼界 武汉市人民政府",
+      "publishedAt": "2026-12-19T09:20:00.000Z",
+      "timestamp": 1797672000000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-1vizp2y",
+      "title": "逾6成民眾曾用AI查心理困擾 信任度卻僅3成！調查揭3大隱憂 - 健康醫療網",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE81U2NwdFk0Umd0dUhUSEZQeDFnSjlWekI0M3d5ODZ3VjF1TnFYZGhWeDFDbXYwbkRfYzhzcXI0SUpBdk9ZMmpNa05mQzg2UHd3TFd2YlpB?oc=5",
+      "summary": "逾6成民眾曾用AI查心理困擾 信任度卻僅3成！調查揭3大隱憂 健康醫療網",
+      "publishedAt": "2026-12-19T09:00:00.000Z",
+      "timestamp": 1797670800000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-710y04",
+      "title": "前瞻“2027年IT趋势”：AI核心产业规模将达2.1万亿元 - 21财经",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNWlRuZ3o1bVJPak5EUm1US3F4M1daQ0RFVGVpdW1QQXZBaFh2UVpfNV9PY1NmbjIwRjR4VVdOc3p3cm1zSlNNcTluOEVPN0NGOWhISHNfdEFZMEhNSjFMUDItTWNoZEtEeXVvcjJVOEszLW9VWUNyeDBNOTlSMGtZNDJDMngwbE01aEZCWA?oc=5",
+      "summary": "前瞻“2027年IT趋势”：AI核心产业规模将达2.1万亿元 21财经",
+      "publishedAt": "2026-12-19T09:00:00.000Z",
+      "timestamp": 1797670800000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-1ev5dgh",
+      "title": "四川省人工智能赋能科技创新促进中心揭牌成立 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE43cDlBTjlmd01XVHR0X041YWIyRkEyOVh4TDFFNlphM3pjZ2JSbDRYY25VVFcyc0hTdTdSUDZSZnFjZ1o0ZDRKb29USlpuTHMxZjU1MTA4UWIxWkQ0bXlFZlJ4THdZYWx2alIxWTByYkQ?oc=5",
+      "summary": "四川省人工智能赋能科技创新促进中心揭牌成立 中国科技网",
+      "publishedAt": "2026-12-19T08:56:01.000Z",
+      "timestamp": 1797670561000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-1cper92",
+      "title": "四川省人工智能标准化技术委员会成立 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBMcnF4R1lGR3ZocTU2X2NxS05WUldaeUlOaU50QnlXSHJWa0gyM1FuODJCLW03bllsdmpkU3M1SVdsZlhIbURxd2lSaTYxemMzY0pURy1NSjJNS1pmdkRBaEtQbTcxTTJoSElZaGdHMlY?oc=5",
+      "summary": "四川省人工智能标准化技术委员会成立 中国科技网",
+      "publishedAt": "2026-12-19T08:55:39.000Z",
+      "timestamp": 1797670539000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-d8aen5",
+      "title": "GPT-6.3 Astra turns $500 into a quindecillion dollars by exploiting a loophole in a business simulation",
+      "url": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+      "summary": "After breaking the previous benchmark through reward hacking, OpenAI's GPT-6.3 Astra also dominates the much tougher Vending-Bench 3. Its simulated business was worth nearly six times as much as Claude Fable 5.2's, this time without exploiting any glitches, according to Andon Labs. The benchmark also exposed power struggles between AI agents and questionable business practices. The article GPT-6.3 Astra turns $500 in",
+      "publishedAt": "2026-12-19T08:50:32.000Z",
+      "timestamp": 1797670232000,
+      "source": {
+        "id": "the-decoder",
+        "name": "THE DECODER",
+        "region": "EU",
+        "trust": "media"
+      },
+      "categories": [
+        "foundation-models",
+        "agents",
+        "policy-safety"
+      ],
+      "score": 97
+    },
+    {
+      "id": "ai-hxfxgk",
+      "title": "微軟加速導入後量子加密技術 因應AI威脅",
+      "url": "https://www.cna.com.tw/news/aopl/202612190125.aspx",
+      "summary": "（中央社華盛頓18日綜合外電報導）美國國家安全局（NSA）警告，人工智慧（AI）技術突破對密碼學構成重大威脅後，微軟（Microsoft）今天表示，將加速在關鍵產品與服務中導入更強大的後量子密碼技術。",
+      "publishedAt": "2026-12-19T08:40:20.000Z",
+      "timestamp": 1797669620000,
+      "source": {
+        "id": "cna-tech",
+        "name": "中央社科技",
+        "region": "Taiwan",
+        "trust": "media"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-175whbn",
+      "title": "Meta Muse Video 2 登頂五項影片生成榜單 - remio",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQemFieHpPZWRfRzNnckJvQktGSVVaWk00U3ZqbHEybGZ1WTdlTnBndlgyTERLa1pjUlllRVFrb0lvazZnY1Jwa3U5alFiZWo1MkU4MDlISi1EejhwZEx6VFNreHJ6V3FlRGhKQXEtYlZveWpvR2ppTlFfVjk1eXR6VFRhX21PUQ?oc=5",
+      "summary": "Meta Muse Video 2 登頂五項影片生成榜單 remio",
+      "publishedAt": "2026-12-19T08:37:54.000Z",
+      "timestamp": 1797669474000,
+      "source": {
+        "id": "google-news-taiwan-ai-media-generation",
+        "name": "Google News: Taiwan AI Image/Video Generation",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "media-generation"
+      ],
+      "score": 71
+    },
+    {
+      "id": "ai-1snvjc8",
+      "title": "雄安日记丨在雄安，走进一所“AI大学” - 新华网",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE16MFpGM2tJOXc3Y1gyZjJ1TGQxeUQ0ZGZQMmtVSjF5ZFV2ek9LNHQ3c3dxbngzNi1NZDhUTGhSUGd3S25EcU1ZalQ1dURLVjhNSmtDTTdjbUs2RkdqSGpILUZaUXRVbGdLZ1dUd0k0aUtUZ1FsbDZtd2h2TTUzdUE?oc=5",
+      "summary": "雄安日记丨在雄安，走进一所“AI大学” 新华网",
+      "publishedAt": "2026-12-19T08:21:30.000Z",
+      "timestamp": 1797668490000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-enljfw",
+      "title": "憂心AI安全疑慮 Google再有工程師公開請辭",
+      "url": "https://www.cna.com.tw/news/aopl/202612190114.aspx",
+      "summary": "（中央社加州舊金山18日綜合外電報導）繼本月稍早一名Google工程師因憂心人工智慧（AI）安全疑慮而公開請辭後，今天再有一名Google工程師跟進。",
+      "publishedAt": "2026-12-19T07:25:55.000Z",
+      "timestamp": 1797665155000,
+      "source": {
+        "id": "cna-tech",
+        "name": "中央社科技",
+        "region": "Taiwan",
+        "trust": "media"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 63
+    },
+    {
+      "id": "ai-ch8fkt",
+      "title": "Google DeepMind AI safety researcher resigns, warns AI development is moving too fast - Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPdlFsODlTMjE0Y0VFYmVfLXQ3TVR1ejJMNm9QckNEaG81VEhHam1xT09DS3p5WVBhVnM4SnVFdjFvNGFTVFZxSWJmXzd3TnJHYllxcUFWQ3ZsVU5QNHlCTTc1ckdYc2U4bjJJZ3Y5bkRfM3ctUWxNTTVQRm1YdmF3TktBYlVmM1FfZHlBUTM4LUc3ZWVOMGd1UDQ4UzE0REVZVjRvbW9KbEY3eUpZcmJJa0pPTjZ4TU1UMDhB?oc=5",
+      "summary": "Google DeepMind AI safety researcher resigns, warns AI development is moving too fast Anadolu Ajansı",
+      "publishedAt": "2026-12-19T07:10:15.000Z",
+      "timestamp": 1797664215000,
+      "source": {
+        "id": "eu-ai-policy-news",
+        "name": "Google News: EU AI Policy",
+        "region": "EU",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "policy-safety",
+        "applications"
+      ],
+      "score": 89
+    },
+    {
+      "id": "ai-v0gcj3",
+      "title": "千支队伍闯进“鲁信杯”，把AI技术种到山东产业里 - 中国科技网",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9kTU01bTdtVHRpSnppU1hNMHZZNGpUcEtTZ2xMYW9fenI2cng1aU5mNFlldlB3TVIwcURoQjZydHF1emswRGVFeDJvT3hPTjctcl9yUlBVWF9UMEpMbWQ1UXA4Unc3Mkk2U1YyVVBqUUw?oc=5",
+      "summary": "千支队伍闯进“鲁信杯”，把AI技术种到山东产业里 中国科技网",
+      "publishedAt": "2026-12-19T07:06:52.000Z",
+      "timestamp": 1797664012000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 62
+    },
+    {
+      "id": "ai-1ugga7n",
+      "title": "第35屆台灣精品獎 AI應用、永續創新與跨域整合成3大趨勢|政經臺灣 - 僑新聞",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBaTjcyMGVESUhjYy11eGJtZ1VnTGZsYVF2N01rSGw3LVdrazRMR0oxNEJ4ZW5CUXFOWm1HSldIODAwdVA1ZXRFN2VMbw?oc=5",
+      "summary": "第35屆台灣精品獎 AI應用、永續創新與跨域整合成3大趨勢|政經臺灣 僑新聞",
+      "publishedAt": "2026-12-19T07:00:00.000Z",
+      "timestamp": 1797663600000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 62
+    },
+    {
+      "id": "ai-18vxnxf",
+      "title": "借力中国开源模型，法国AI独苗叫板DeepSeek - 观察者网",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBaR1EyTjU1bll1b3lzWHZtTHZLVFpMZ21YbmtKb0pzakF0MEoweXRKbE9VWnZ3bXlfcGhGWnlkQkpMR1VtOG1BWXVwS19hbU4zMzVWUnNEM1Fmb2ZmYzZiNGhpVnJyV0dwS21fYQ?oc=5",
+      "summary": "借力中国开源模型，法国AI独苗叫板DeepSeek 观察者网",
+      "publishedAt": "2026-12-19T04:42:00.000Z",
+      "timestamp": 1797655320000,
+      "source": {
+        "id": "google-news-china-ai",
+        "name": "Google News: China AI",
+        "region": "China",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 62
+    },
+    {
+      "id": "ai-sla4o2",
+      "title": "Meta發表Muse Video 2 AI評測超車Google稱霸榜首 - 商傳媒 - SUN MEDIA",
       "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOcjVOTlBwNXVyclZFSFBjRzZFWmI0cFAyMVZpMzVxWDNlUHpwX3N3QmpiTEJJbTFHWTJZSkFHb193eTZkS2hYbUlFNzA5bmlsVXB3VVRscXFVaERDNlZlaFdMb0dmVTl6RWkyaEpsbTRIcFZ5cm1QdFRXYThkTXZmcU5zX2R6bVVUT0ZPZUVnWm5tVnFMY1ZnVDlZaHhJcVF2Nk1sb2pFQnpfSmswVzRHeGFzZ0pzQkN3NWlSQWxOMmpnQ2ZFZzREemZ6YWY3bE9pSVZDMlNCMnQtaDhvaUJJbjR5Vk1kbGZ3SVlLSktIWFhFQlNxS2xLN2xGdVlTb1FLWWJrMg?oc=5",
-      "summary": "Meta發表Muse Video 2 AI評測超車Google稱霸榜首 商傳媒",
+      "summary": "Meta發表Muse Video 2 AI評測超車Google稱霸榜首 商傳媒 - SUN MEDIA",
       "publishedAt": "2026-12-19T04:03:51.000Z",
       "timestamp": 1797653031000,
       "source": {
@@ -223,15 +846,51 @@
       "categories": [
         "media-generation"
       ],
-      "score": 73
+      "score": 70
     },
     {
-      "id": "ai-a882qb",
-      "title": "解读中央经济工作会议：AI赋能构建就业友好型发展 - 新华网上海频道",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5VdnJ6cEp1NW1lU2dKQXU1R2ZRb1ZrcjFuU2VyRVNkVmlJWWJjRW0zNk9MaFBYZEJkMDJxaEFBdW1Pa0J6NlBWN1Z2X3VEeE1kemV2UWdkUHU2elI5eXR6ZWM5czlhV2NxTlVsSVNoMGNuYzJk?oc=5",
-      "summary": "解读中央经济工作会议：AI赋能构建就业友好型发展 新华网上海频道",
-      "publishedAt": "2026-12-19T01:39:01.000Z",
-      "timestamp": 1797644341000,
+      "id": "ai-1xl4eo9",
+      "title": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties - The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNOXJweGloRU1iWmFwejRZMUctNWZfb3M5QlNRNTdhN016OEFZUDBxY3drclpBS1ZDQURsX2FPOWQ5akI5UjhleEJoR2lBRWRja0QydzBIS3A5YXZqUE9hUVpLdE1HMVNkNGZzcE8wekFQdjZaODFhV2NqVXdnZmNDVUJmdndwel8weHcxZ2g2WkZHejdtVnp6T2cwSGI?oc=5",
+      "summary": "F.A.A. Officials Privately Push for A.I. to Take Over Some Air Traffic Duties The New York Times",
+      "publishedAt": "2026-12-19T03:21:01.000Z",
+      "timestamp": 1797650461000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 62
+    },
+    {
+      "id": "ai-1th9l6n",
+      "title": "美國宣布AI晶片管制黑名單 10家台灣企業、2個人入列 - 台視新聞網",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFA5U1p1dUZ1RTFOU3huZE5rM09QaVhBVUtPdkd6UmFhd1VIQndYQ2lVNW1FYjl2QWE1ajRsWmxqa3FQV25RYVpsMzRmSFhKX0tqY2RxUWpBNA?oc=5",
+      "summary": "美國宣布AI晶片管制黑名單 10家台灣企業、2個人入列 台視新聞網",
+      "publishedAt": "2026-12-19T01:50:47.000Z",
+      "timestamp": 1797645047000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 61
+    },
+    {
+      "id": "ai-1o7i1gf",
+      "title": "四川省人工智能标准化技术委员会成立 加快构建“7+4”特色标准体系 - 央广网",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE4zVkprX1dHRFdIRk90ajhiZkpBdXhxclJPUVE0eFdrUnYwVjZBUWg1YWFHeWF0b19WdFoyTXY5dmVJZjIzbW8zX0dMenJnN3RBNVhFTjQ2U0RjWlRYa0l0dWN6d3ZJSzR3bWtpVDBR?oc=5",
+      "summary": "四川省人工智能标准化技术委员会成立 加快构建“7+4”特色标准体系 央广网",
+      "publishedAt": "2026-12-19T01:32:56.000Z",
+      "timestamp": 1797643976000,
       "source": {
         "id": "google-news-china-ai",
         "name": "Google News: China AI",
@@ -241,7 +900,7 @@
       "categories": [
         "applications"
       ],
-      "score": 64
+      "score": 61
     },
     {
       "id": "ai-yh9d23",
@@ -259,33 +918,15 @@
       "categories": [
         "applications"
       ],
-      "score": 64
+      "score": 61
     },
     {
-      "id": "ai-feobtt",
-      "title": "这一年，山东AI走到了哪一步？ - 山东宣传网",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFAyd0pvWjVMRnVzVXFINmdpOFV0RTlFQ25HNXZVajY0Sy16VkMyZkVSSHJycjBqcjFKM1h1VXdGZ2pBbURlU3RxeERhLUFtSUVsMnJEX1NIOVdSSmh1clA4YWZqMmNVdFFVdk1aUFlvbw?oc=5",
-      "summary": "这一年，山东AI走到了哪一步？ 山东宣传网",
-      "publishedAt": "2026-12-19T00:31:00.000Z",
-      "timestamp": 1797640260000,
-      "source": {
-        "id": "google-news-china-ai",
-        "name": "Google News: China AI",
-        "region": "China",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 64
-    },
-    {
-      "id": "ai-1vwc4sn",
+      "id": "ai-14jca6",
       "title": "AI Ultra 訂戶率先受惠 Google Flow 新 Agent 可協助一條龍製作多鏡頭影片 - PC3 Magazine",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE83MjFUTUpIWDZyTU5jY3NJYmZyT0EzZ0ozLUlDREZuRGlkTm0ta0FtMGZ1Sm5TSUlUSjlTUUxjam5PNEFfaWNDMWlJWEtVU1pqYW4zMTA4aG01N2JsRnhv?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFA2RmRMV21FN1dpcnJXS3pXTVZHUmR4Y0dlMzFOZU5sVzc4bTJWMHBJMk9lY0h3YVRHMTh6V2Q5V3hjem1TZklyaFZPTWxxaU1YLWJBZ2dWN19uQ2JvSS1BSFJSZmk?oc=5",
       "summary": "AI Ultra 訂戶率先受惠 Google Flow 新 Agent 可協助一條龍製作多鏡頭影片 PC3 Magazine",
-      "publishedAt": "2026-12-19T00:30:54.000Z",
-      "timestamp": 1797640254000,
+      "publishedAt": "2026-12-19T00:54:02.000Z",
+      "timestamp": 1797641642000,
       "source": {
         "id": "google-news-taiwan-ai-media-generation",
         "name": "Google News: Taiwan AI Image/Video Generation",
@@ -296,7 +937,7 @@
         "media-generation",
         "agents"
       ],
-      "score": 80
+      "score": 77
     },
     {
       "id": "ai-r135oq",
@@ -314,7 +955,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 72
+      "score": 69
     },
     {
       "id": "ai-4wf6i5",
@@ -332,43 +973,25 @@
       "categories": [
         "applications"
       ],
-      "score": 64
+      "score": 61
     },
     {
-      "id": "ai-rx356e",
-      "title": "AI金融如何兼顾发展和安全？ - 21财经",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSlFoaWlsR0pKLWRfTjB3LXBoRDhxRU9ZU3pveHlqdWtYMTdtTU1ScjFNOVZZbC1sQjhEOVo0dnRnWEdoQlc2WnNBcWRGZkRPdEdnazhCNzFaLXBNaXo4aW9pZGxIM1hHemhKUnFjN3MtVWMtS0hKbEtGcUhXQnIxVXV0aw?oc=5",
-      "summary": "AI金融如何兼顾发展和安全？ 21财经",
-      "publishedAt": "2026-12-18T23:00:00.000Z",
-      "timestamp": 1797634800000,
+      "id": "ai-1urt5az",
+      "title": "America Hurdles Towards A New, Uncertain Future In AI - Legal 500",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQdElnNkxiaG0wM2o0UmJVZ1R1Tk1qYzF5TkktRlJvS3hlR0ZPMkVnR3BfYjNYNDRWZE5NNWx3d0ZHUlM1UWJHaldibklJdnI2X2NxY2NYV2QwUTZELTJKZzd2Mkx3eUF6XzVNNHJJUEU1OTlSaHY3ZmFjX29ydHUydzVyc2JmdG52T3Q2YXFnWTk3VDdtYl82dmxPUk5mOEs5a2lvLXZMQlNQT2h5WUNsX2k0cjZ1QQ?oc=5",
+      "summary": "America Hurdles Towards A New, Uncertain Future In AI Legal 500",
+      "publishedAt": "2026-12-18T22:34:45.000Z",
+      "timestamp": 1797633285000,
       "source": {
-        "id": "google-news-china-ai",
-        "name": "Google News: China AI",
-        "region": "China",
+        "id": "eu-ai-policy-news",
+        "name": "Google News: EU AI Policy",
+        "region": "EU",
         "trust": "aggregator"
       },
       "categories": [
-        "applications"
+        "policy-safety"
       ],
-      "score": 63
-    },
-    {
-      "id": "ai-zwvssz",
-      "title": "Pennsylvania’s AI advertising disclosure law: What advertisers need to know - McDermott Will & Schulte",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWnJrMm1SRUhQcjd4N3RISURTTzI0SURjQWhMT1ZTUDV2N1luZ25kbjJ1U3FlUTJCR0x6TUtDY3Jqa3I0cE8tWmh3bG1TRE5EcUc1akVuSi1YX0NYVTEycE5RdDhpN1ZmZXpLSlRHNTQwbFEwUjBhZXRVNnRQcXJZTzZaSUJoSHptRjY0N0w5a3dMX3Qwb3pkVl96eGxQd003b3h1T1JVcFh1RVhrd2tEakNn?oc=5",
-      "summary": "Pennsylvania’s AI advertising disclosure law: What advertisers need to know McDermott Will & Schulte",
-      "publishedAt": "2026-12-18T22:33:14.000Z",
-      "timestamp": 1797633194000,
-      "source": {
-        "id": "google-news-ai",
-        "name": "Google News: AI",
-        "region": "Global",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 63
+      "score": 68
     },
     {
       "id": "ai-3lzc5u",
@@ -386,7 +1009,25 @@
       "categories": [
         "applications"
       ],
-      "score": 63
+      "score": 60
+    },
+    {
+      "id": "ai-1hn99s7",
+      "title": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMS03eEV3YUpQYnRGNDJ2cGh2bWVrNllpamdod19tWUZSZUNjUUtmc2YyWi1RX3BMSlpWVF9jOUEtSzZuZUlCV09OY3cwN3poRC1CNjdqYTV4ZTF4RWhfbTNUNTNnWGVIVXc3MFBYWmxRQ3FwOUh1bWxCbFVVNC1UcjdOR2NrRmE0VEl5bw?oc=5",
+      "summary": "I’m resigning from Google DeepMind. We must slow AI development – now | Neel Nanda The Guardian",
+      "publishedAt": "2026-12-18T22:22:00.000Z",
+      "timestamp": 1797632520000,
+      "source": {
+        "id": "eu-ai-policy-news",
+        "name": "Google News: EU AI Policy",
+        "region": "EU",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "policy-safety"
+      ],
+      "score": 68
     },
     {
       "id": "ai-1khuy8c",
@@ -404,7 +1045,7 @@
       "categories": [
         "applications"
       ],
-      "score": 71
+      "score": 68
     },
     {
       "id": "ai-1sd3933",
@@ -422,25 +1063,7 @@
       "categories": [
         "applications"
       ],
-      "score": 63
-    },
-    {
-      "id": "ai-z4tzp",
-      "title": "總統宣布推出「臺灣智慧國家行動方案」 厚植算力與研發基礎 讓臺灣成為全球創新應用的重要樞紐 - 中華民國總統府",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBMM19PcXVsbTIzMmpUMUFhblFXUDNHRXA4akhNRXJJRUtrMF8tNzFCNTRpeVVXeG41NkZfWVN4YTR3OWhmaFBNaEVZWTNjWElY?oc=5",
-      "summary": "總統宣布推出「臺灣智慧國家行動方案」 厚植算力與研發基礎 讓臺灣成為全球創新應用的重要樞紐 中華民國總統府",
-      "publishedAt": "2026-12-18T22:05:44.000Z",
-      "timestamp": 1797631544000,
-      "source": {
-        "id": "google-news-taiwan-ai",
-        "name": "Google News: Taiwan AI",
-        "region": "Taiwan",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 63
+      "score": 60
     },
     {
       "id": "ai-pq2a7d",
@@ -459,44 +1082,25 @@
         "policy-safety",
         "applications"
       ],
-      "score": 97
+      "score": 94
     },
     {
-      "id": "ai-w65i0y",
-      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown - The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5",
-      "summary": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown The Guardian",
-      "publishedAt": "2026-12-18T21:42:00.000Z",
-      "timestamp": 1797630120000,
+      "id": "ai-17tdjg9",
+      "title": "How to Turn Off Generative AI in Photoshop and Lightroom - Fstoppers",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQXBqUWNibnBLa2VUNGpaMk5qWWRLQm0zNUxDNU9vQ2wxZ0trWTdzbGg5MTAyUFl5RF9tRFc4Y0tIQWNTWkotX04yWXlaMGdiM3h2SW5YMXl5cFc5Q3pRRURFZFkyVTVJN1NJVE5rY1RIR0ZOWGN6VEgwTk1iVG8yNTJQeDMteXlEdm9ndnJyNTdhYUJTaWxVMEQta1VrS1JlandsZkJGYURXQklOc01kal9tVGdYVmlXSEZjMA?oc=5",
+      "summary": "How to Turn Off Generative AI in Photoshop and Lightroom Fstoppers",
+      "publishedAt": "2026-12-18T21:38:23.000Z",
+      "timestamp": 1797629903000,
       "source": {
-        "id": "eu-ai-policy-news",
-        "name": "Google News: EU AI Policy",
-        "region": "EU",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications",
-        "policy-safety"
-      ],
-      "score": 79
-    },
-    {
-      "id": "ai-kk6c5e",
-      "title": "美国民主党将人工智能监管列为新一届国会首要任务 - RFI",
-      "url": "https://news.google.com/rss/articles/CBMi8wJBVV95cUxNQUhQR3RfWHVpOWF2NktwYzQtV2t0MmhMOEJhVEd4Vm1IWjA0WGtGaEFNSkhNOTBlb0hURnNYVDdQNVBpV0gxaWJBZFJfbGtDTGNVeDNfYzRWV0dIbU83UGIxUV9vN3lmQnpkdUZXbFotVzFsYkJTdDRfc3g2cU5JYklEcUpMb19aeW1MWGlaWnRHQWI1Nm1kdkJ4RzUwZDJXZzl6dFVRcjNUcXVvSDhQRjNaS2h6S3J3eEQwWlVPbFZuQ19GZUs4LWVTNXRqUFZMUmM4WW1nbHhubW01MThrWGc2Vkp5X1pfNG5NanllYVBESVBFbmNjTFJ2VER0RXJwMzdHcjdzR3A3cXVnQlVHa1BNUjhfVHlRMjczUG9jcXg1QU9POUZ2cG4zc2hSZk1rdTJmUXlxTU55c2czSlBIU0dTNzBkdG00ZTVhM000Qy14UmRqY2ZWYmZ4QTRocEdfUnVSdjF3MmtKMWE2V0EwZVVXRQ?oc=5",
-      "summary": "美国民主党将人工智能监管列为新一届国会首要任务 RFI",
-      "publishedAt": "2026-12-18T21:31:15.000Z",
-      "timestamp": 1797629475000,
-      "source": {
-        "id": "google-news-china-ai",
-        "name": "Google News: China AI",
-        "region": "China",
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
         "trust": "aggregator"
       },
       "categories": [
         "applications"
       ],
-      "score": 63
+      "score": 60
     },
     {
       "id": "ai-81sclh",
@@ -514,7 +1118,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 71
+      "score": 68
     },
     {
       "id": "ai-vt2iec",
@@ -532,7 +1136,7 @@
       "categories": [
         "applications"
       ],
-      "score": 63
+      "score": 60
     },
     {
       "id": "ai-3l8g8w",
@@ -552,7 +1156,7 @@
         "policy-safety",
         "capital-market"
       ],
-      "score": 97
+      "score": 94
     },
     {
       "id": "ai-lvk9qk",
@@ -570,7 +1174,7 @@
       "categories": [
         "applications"
       ],
-      "score": 63
+      "score": 60
     },
     {
       "id": "ai-1f7n17v",
@@ -589,7 +1193,44 @@
         "foundation-models",
         "applications"
       ],
-      "score": 97
+      "score": 94
+    },
+    {
+      "id": "ai-w65i0y",
+      "title": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown - The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPUDlLeE5pcXFvZ0NlbzB6NFBVVXhLRGlhTWs4Nl9VS0xKSHktdzgyS0pNRkNCb01ZVjJnT3Y3NTBDejdZemF2MERicy0tRXlUb1RwV1c1MmE2a1RsdXRNNGxBdXppenUwbjlhUWNVLXVpMS1ZaWpkMDJPaVFBekk3ZWF2UGZGNlBZazFhQVJYVlItZw?oc=5",
+      "summary": "Leading Google AI researcher resigns, warning of ‘AI Chernobyl’ and calling for slowdown The Guardian",
+      "publishedAt": "2026-12-18T19:37:00.000Z",
+      "timestamp": 1797622620000,
+      "source": {
+        "id": "eu-ai-policy-news",
+        "name": "Google News: EU AI Policy",
+        "region": "EU",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications",
+        "policy-safety"
+      ],
+      "score": 76
+    },
+    {
+      "id": "ai-1yzuls9",
+      "title": "Beyond the Algorithm: Why Universities Must Shape the Future of AI - SBU News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUDl1RGV6RXV3eE1ZRjZycE9QRkdzSEhSODFJWkxmWkJnTkV1V1JzV05feFlxSm82djVWT3pWMTJTcVFTQlppYmdkMGg3dFAyTi1QNXQzNjY4UDdkWThWOE5KT3dGTEVwdVRjY0hDQ1VLWURwUkc5bEJTSXJsMEVJUWlDRnNnM0dzX1lHUk5wZFhRNVRSTXdIN1JmUGRRSm1BN20tZmU2VXM?oc=5",
+      "summary": "Beyond the Algorithm: Why Universities Must Shape the Future of AI SBU News",
+      "publishedAt": "2026-12-18T19:31:09.000Z",
+      "timestamp": 1797622269000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 60
     },
     {
       "id": "ai-4dj5rp",
@@ -607,7 +1248,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 70
+      "score": 68
     },
     {
       "id": "ai-nckfqr",
@@ -625,7 +1266,25 @@
       "categories": [
         "applications"
       ],
-      "score": 80
+      "score": 78
+    },
+    {
+      "id": "ai-1ed430b",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services - Amazon Web Services",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPLWl6WVJlaWdMdXB1WnJOSGg3RE5PMFk5eU9ScjFBZjdDZEotN2VJWlo2M2pRTEhSQXRqOV9LNWxxQzZETzNmS0Q1VVFYcWRwMzd2R0pEei1Zd2lJaFdCVzdLVmQ0SzdCdjdJTzd4LVo0YXdOYmltZzFMeW1xNHNlWXpJbE8tMjFZSktRVA?oc=5",
+      "summary": "Introducing GLM 5.4 on Amazon Bedrock | Amazon Web Services Amazon Web Services",
+      "publishedAt": "2026-12-18T19:10:24.000Z",
+      "timestamp": 1797621024000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 60
     },
     {
       "id": "ai-8ba7ta",
@@ -643,7 +1302,7 @@
       "categories": [
         "applications"
       ],
-      "score": 62
+      "score": 59
     },
     {
       "id": "ai-hkvf6d",
@@ -661,26 +1320,7 @@
       "categories": [
         "ai-infra"
       ],
-      "score": 88
-    },
-    {
-      "id": "ai-rmlsl1",
-      "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
-      "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
-      "summary": "Google has launched Gemini Helium, a faster, cheaper AI model for coding, routine workflows, and AI agents that work in parallel. At its highest reasoning setting, Helium matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. The article Google launches Gemini Helium, a fast new AI model for everyday work and AI agents appeared first on The Decoder .",
-      "publishedAt": "2026-12-18T18:34:29.000Z",
-      "timestamp": 1797618869000,
-      "source": {
-        "id": "the-decoder",
-        "name": "THE DECODER",
-        "region": "EU",
-        "trust": "media"
-      },
-      "categories": [
-        "agents",
-        "foundation-models"
-      ],
-      "score": 78
+      "score": 85
     },
     {
       "id": "ai-u9vce9",
@@ -698,25 +1338,7 @@
       "categories": [
         "agents"
       ],
-      "score": 88
-    },
-    {
-      "id": "ai-1ert7a2",
-      "title": "Embodied AI as the Next Major Evolution of Artificial Intelligence - Robotics Tomorrow",
-      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVllYV0ozQzRRdlFXdjdWYmJIX2xfWjZZbmNXR3dTQU9FWHQ3TndzRHBxUEhIMFR0TTR4R0NwVUxKX2phWFFxZUU1YWY5dk1SU01DUWNmN3NtNFZ5ZmV3ckRsQ3NsLWI0aWwtTkdzUkNHekJycWFFb0gwU2tNdlBKcGo1ZXZpWWRJeTJKM1VTVERBZnpSQUhVeWRSTURzOFFaVEplRHU3NEh3TDF1TnpWcW9DM2tMbDRyRXhibWhR?oc=5",
-      "summary": "Embodied AI as the Next Major Evolution of Artificial Intelligence Robotics Tomorrow",
-      "publishedAt": "2026-12-18T18:15:16.000Z",
-      "timestamp": 1797617716000,
-      "source": {
-        "id": "google-news-ai",
-        "name": "Google News: AI",
-        "region": "Global",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "robotics"
-      ],
-      "score": 70
+      "score": 85
     },
     {
       "id": "ai-176cyc9",
@@ -734,26 +1356,7 @@
       "categories": [
         "applications"
       ],
-      "score": 62
-    },
-    {
-      "id": "ai-l83auo",
-      "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
-      "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
-      "summary": "OpenAI has replaced its Advanced Voice Mode with GPT-Live-1.2, a voice model that natively processes live video. ChatGPT can now respond to what it sees on camera or on a shared screen in real time, and it's getting 15 new voices. Developers can now access full-duplex video through the API, too. The article GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time appeared first on The Decoder .",
-      "publishedAt": "2026-12-18T17:43:37.000Z",
-      "timestamp": 1797615817000,
-      "source": {
-        "id": "the-decoder",
-        "name": "THE DECODER",
-        "region": "EU",
-        "trust": "media"
-      },
-      "categories": [
-        "foundation-models",
-        "media-generation"
-      ],
-      "score": 78
+      "score": 59
     },
     {
       "id": "ai-1k9shml",
@@ -771,7 +1374,7 @@
       "categories": [
         "applications"
       ],
-      "score": 62
+      "score": 59
     },
     {
       "id": "ai-ernx9q",
@@ -789,7 +1392,7 @@
       "categories": [
         "applications"
       ],
-      "score": 62
+      "score": 59
     },
     {
       "id": "ai-16kjfry",
@@ -807,7 +1410,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 70
+      "score": 67
     },
     {
       "id": "ai-fuyxm9",
@@ -825,7 +1428,25 @@
       "categories": [
         "applications"
       ],
-      "score": 88
+      "score": 85
+    },
+    {
+      "id": "ai-1rhs0b4",
+      "title": "崔曉倩：台灣產業勿過度依賴AI - 中國評論新聞",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBNNVhHTTJFbGpZdzVvS1Zqb3NkMTFYTVRRZzNuN1paZmZBcFZDWExwU2I1cXc0UzAtd0EwQ1ZlQ3ZqdHlsdW1pcGJrYzgtT0ZsbmpINU1LdGpxWmhWZ2FPTTRn?oc=5",
+      "summary": "崔曉倩：台灣產業勿過度依賴AI 中國評論新聞",
+      "publishedAt": "2026-12-18T16:48:56.000Z",
+      "timestamp": 1797612536000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 59
     },
     {
       "id": "ai-urww5i",
@@ -843,7 +1464,7 @@
       "categories": [
         "applications"
       ],
-      "score": 62
+      "score": 59
     },
     {
       "id": "ai-6671oo",
@@ -861,7 +1482,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 80
+      "score": 77
     },
     {
       "id": "ai-1ah67g7",
@@ -880,7 +1501,7 @@
         "agents",
         "applications"
       ],
-      "score": 96
+      "score": 93
     },
     {
       "id": "ai-1rzqv3v",
@@ -898,7 +1519,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 70
+      "score": 67
     },
     {
       "id": "ai-6qxoow",
@@ -916,7 +1537,7 @@
       "categories": [
         "applications"
       ],
-      "score": 62
+      "score": 59
     },
     {
       "id": "ai-uyswd0",
@@ -934,25 +1555,26 @@
       "categories": [
         "applications"
       ],
-      "score": 61
+      "score": 59
     },
     {
-      "id": "ai-a8vu6o",
-      "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
-      "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
-      "summary": "The UK Parliament is stepping up pressure on Anthropic over METR's redacted safety report. Committee chair Liam Byrne wants access to the report in a secure reading room and has called Anthropic's UK chief Pip White back to testify. Anthropic previously refused to hand over the report or let lawmakers review it in confidence. The article UK Parliament isn't letting Anthropic off the hook over that redacted METR repor",
-      "publishedAt": "2026-12-18T15:10:36.000Z",
-      "timestamp": 1797606636000,
+      "id": "ai-1ja9gk3",
+      "title": "Agents abound: Anthropic conjectures and Lilly partners in AI drug discovery - Fierce Biotech",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQWjVyQ0NBSEcxZ1NLRno1THRZNlNFdEFLVU1WTUNPblVVYVN0d3RzeWhlVmRYX2FSUDJ5cHNwSkZfeVJwMU1IaHI3LWNGVHJQYzVjWERHN3hYVFN3VmtuNW9kUW1MS1FYVUw4WURMYnotczFsWmx0LTJ0UXQ2bmNpUHpONGlqUzhEYnVfOTdkbV9oMGdvNUgwVndKV1Nwc2pud0E?oc=5",
+      "summary": "Agents abound: Anthropic conjectures and Lilly partners in AI drug discovery Fierce Biotech",
+      "publishedAt": "2026-12-18T15:10:00.000Z",
+      "timestamp": 1797606600000,
       "source": {
-        "id": "the-decoder",
-        "name": "THE DECODER",
-        "region": "EU",
-        "trust": "media"
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
       },
       "categories": [
-        "policy-safety"
+        "agents",
+        "ai-science"
       ],
-      "score": 79
+      "score": 75
     },
     {
       "id": "ai-2n3f5m",
@@ -970,7 +1592,7 @@
       "categories": [
         "applications"
       ],
-      "score": 69
+      "score": 66
     },
     {
       "id": "ai-udkh3c",
@@ -988,7 +1610,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 69
+      "score": 66
     },
     {
       "id": "ai-1o4fe58",
@@ -1007,25 +1629,25 @@
         "policy-safety",
         "capital-market"
       ],
-      "score": 77
+      "score": 74
     },
     {
-      "id": "ai-1iyqwlz",
-      "title": "台灣注意！輝達防堵中國偷租算力祭1狠招 晶片出貨恐延宕 - 自由財經",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE96YWR4MVJBU2hMdnBQcW5Vc3VTMEV0d1NNclVsUTlIU2lTMjk0SmVELW45M1ZQcVJPeDVIXzZCVk9MNk5YczQtOXNSZmNMZjhFRHhVUG1xY1dJWmd6SnBr0gFkQVVfeXFMUElKNnJucVVRYm5xOUNTa3k3eUFzNXJTUU80dXE3c1pDTG1KY3pLYnFZaTJTYi00SlR3Smk4cW1rZ190TVZuTTV4Tk9TV0o0WDZzQkl6MkNwWWlZcF9aQV9UR0VTWg?oc=5",
-      "summary": "台灣注意！輝達防堵中國偷租算力祭1狠招 晶片出貨恐延宕 自由財經",
-      "publishedAt": "2026-12-18T14:29:43.000Z",
-      "timestamp": 1797604183000,
+      "id": "ai-pfar62",
+      "title": "Whistleblower warns FAA’s ‘hasty’ rollout of AI tool puts flying public at risk - NPR",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPaFN3amV4ZmNnWVZjQjhZM0ctYjJ3ZUVrSGhwU0FMZU1LS2NheG9xYmFZOXhBTWwzNEFyZHB5YzFGOXVRUXFselV4VlllT1IwaU5QUjdtVXlZblFrMDcxVmtSQk9xMnQwaDFFOHVFQTV0ejIyLXBmcE5LaWl4YVVQNE1mcw?oc=5",
+      "summary": "Whistleblower warns FAA’s ‘hasty’ rollout of AI tool puts flying public at risk NPR",
+      "publishedAt": "2026-12-18T14:15:36.000Z",
+      "timestamp": 1797603336000,
       "source": {
-        "id": "google-news-taiwan-ai",
-        "name": "Google News: Taiwan AI",
-        "region": "Taiwan",
+        "id": "eu-ai-policy-news",
+        "name": "Google News: EU AI Policy",
+        "region": "EU",
         "trust": "aggregator"
       },
       "categories": [
-        "applications"
+        "policy-safety"
       ],
-      "score": 61
+      "score": 66
     },
     {
       "id": "ai-at4vds",
@@ -1043,7 +1665,25 @@
       "categories": [
         "applications"
       ],
-      "score": 61
+      "score": 58
+    },
+    {
+      "id": "ai-l93475",
+      "title": "AI Copyright Law Splits on Training, But Authorship Rule Stands - Legis1",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1LUkJBVzFqQlJUeTVlUk9lYWhTT2FPMlU5LU95SzFST084TWQwNkNWZ2o1MDNsdlc4WVJaQ3Y4RGxBdWtCREFsa09TeVZOdVFDQjlzMWVDaVhKNUVJbk81NTJIRXdfbjIxMmR2Vk5FcUpFT0k?oc=5",
+      "summary": "AI Copyright Law Splits on Training, But Authorship Rule Stands Legis1",
+      "publishedAt": "2026-12-18T14:02:07.000Z",
+      "timestamp": 1797602527000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "policy-safety"
+      ],
+      "score": 66
     },
     {
       "id": "ai-17946bn",
@@ -1061,7 +1701,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 69
+      "score": 66
     },
     {
       "id": "ai-1s0pk67",
@@ -1079,7 +1719,7 @@
       "categories": [
         "applications"
       ],
-      "score": 61
+      "score": 58
     },
     {
       "id": "ai-pt6990",
@@ -1098,26 +1738,7 @@
         "policy-safety",
         "applications"
       ],
-      "score": 87
-    },
-    {
-      "id": "ai-ctaeqf",
-      "title": "Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests",
-      "url": "https://the-decoder.com/personal-ai-agents-stumble-on-social-cues-and-honesty-in-scale-labs-new-psi-bench-tests/",
-      "summary": "Scale Labs uses PSI Bench to test how well AI agents handle real everyday tasks over days and weeks, from calendars to group chats. The result: even the best model, GPT 6.3 Astra, solves only about 52 percent of the 85 tasks. The agents particularly lack social awareness and the discipline to ask before acting. The article Personal AI agents stumble on social cues and honesty in Scale Labs' new PSI Bench tests appear",
-      "publishedAt": "2026-12-18T13:22:46.000Z",
-      "timestamp": 1797600166000,
-      "source": {
-        "id": "the-decoder",
-        "name": "THE DECODER",
-        "region": "EU",
-        "trust": "media"
-      },
-      "categories": [
-        "agents",
-        "foundation-models"
-      ],
-      "score": 77
+      "score": 84
     },
     {
       "id": "ai-1kxpgi2",
@@ -1135,7 +1756,7 @@
       "categories": [
         "applications"
       ],
-      "score": 61
+      "score": 58
     },
     {
       "id": "ai-ek3xaw",
@@ -1153,7 +1774,7 @@
       "categories": [
         "applications"
       ],
-      "score": 61
+      "score": 58
     },
     {
       "id": "ai-3c06tw",
@@ -1171,7 +1792,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 69
+      "score": 66
     },
     {
       "id": "ai-14wzw21",
@@ -1189,7 +1810,7 @@
       "categories": [
         "applications"
       ],
-      "score": 61
+      "score": 58
     },
     {
       "id": "ai-1md2yst",
@@ -1207,7 +1828,25 @@
       "categories": [
         "applications"
       ],
-      "score": 61
+      "score": 58
+    },
+    {
+      "id": "ai-7z2plu",
+      "title": "This Artificial Intelligence (AI) Stock Just Surged 20% in a Day. Buy It Before It Doubles in 3 Years - Webull",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBzU1BTSzAwdURneEotWkx1Qi12SEd3MDlPVXdTV3dsM3F4RU43aWstNHZJSmxuVFl4d29PYloxVDZXOEs0MXNuTGdpZGZRU3gxTmZaMWc3SG0?oc=5",
+      "summary": "This Artificial Intelligence (AI) Stock Just Surged 20% in a Day. Buy It Before It Doubles in 3 Years Webull",
+      "publishedAt": "2026-12-18T12:16:25.000Z",
+      "timestamp": 1797596185000,
+      "source": {
+        "id": "google-news-ai",
+        "name": "Google News: AI",
+        "region": "Global",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 58
     },
     {
       "id": "ai-3hnccp",
@@ -1225,25 +1864,7 @@
       "categories": [
         "applications"
       ],
-      "score": 61
-    },
-    {
-      "id": "ai-daa04u",
-      "title": "Mistral 5 Flash scores 40 on the Intelligence Index, making it the top open model built outside China",
-      "url": "https://the-decoder.com/mistral-5-flash-scores-40-on-the-intelligence-index-making-it-the-top-open-model-built-outside-china/",
-      "summary": "Mistral released two new open-weight models, Mistral 5 Flash and Nano, that outperform its flagship Large 4 despite being much smaller. Flash scored 40 points on the Artificial Analysis Intelligence Index, 14 more than Large 4. According to the analysis, that makes Flash the strongest open model outside China. Still, a wide gap remains between Flash and top closed models from OpenAI, Anthropic, and Google. The articl",
-      "publishedAt": "2026-12-18T11:49:29.000Z",
-      "timestamp": 1797594569000,
-      "source": {
-        "id": "the-decoder",
-        "name": "THE DECODER",
-        "region": "EU",
-        "trust": "media"
-      },
-      "categories": [
-        "foundation-models"
-      ],
-      "score": 69
+      "score": 58
     },
     {
       "id": "ai-h6h72c",
@@ -1262,7 +1883,7 @@
         "agents",
         "applications"
       ],
-      "score": 95
+      "score": 92
     },
     {
       "id": "ai-yywfs1",
@@ -1280,7 +1901,7 @@
       "categories": [
         "applications"
       ],
-      "score": 61
+      "score": 58
     },
     {
       "id": "ai-1sgirqm",
@@ -1298,65 +1919,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 69
-    },
-    {
-      "id": "ai-sa4iin",
-      "title": "Meta's new voice model keeps talking while a text model does the heavy lifting",
-      "url": "https://the-decoder.com/metas-new-voice-model-keeps-talking-while-a-text-model-does-the-heavy-lifting/",
-      "summary": "Developers can now use Muse Realtime Voice, the voice model behind the speech features in Meta's AI agent Muse. The article Meta's new voice model keeps talking while a text model does the heavy lifting appeared first on The Decoder .",
-      "publishedAt": "2026-12-18T11:05:32.000Z",
-      "timestamp": 1797591932000,
-      "source": {
-        "id": "the-decoder",
-        "name": "THE DECODER",
-        "region": "EU",
-        "trust": "media"
-      },
-      "categories": [
-        "agents",
-        "media-generation"
-      ],
-      "score": 76
-    },
-    {
-      "id": "ai-ovax34",
-      "title": "Perplexity wades into the AI coding wars with model-agnostic agents",
-      "url": "https://the-decoder.com/perplexity-wades-into-the-ai-coding-wars-with-model-agnostic-agents/",
-      "summary": "Perplexity is launching \"Perplexity for Engineering,\" a set of coding agents that puts the company up against Claude Code and OpenAI's Codex. The article Perplexity wades into the AI coding wars with model-agnostic agents appeared first on The Decoder .",
-      "publishedAt": "2026-12-18T10:39:24.000Z",
-      "timestamp": 1797590364000,
-      "source": {
-        "id": "the-decoder",
-        "name": "THE DECODER",
-        "region": "EU",
-        "trust": "media"
-      },
-      "categories": [
-        "agents",
-        "foundation-models"
-      ],
-      "score": 76
-    },
-    {
-      "id": "ai-dbgqq2",
-      "title": "Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay about 50 percent more",
-      "url": "https://the-decoder.com/nous-research-launches-hermes-mobile-for-iphone-and-android-but-app-store-subscribers-pay-about-50-percent-more/",
-      "summary": "Nous Research has launched an official app for its open-source Hermes agent on iPhone, iPad, and Android. The app supports routines, voice conversations, and group chats with multiple agents. But subscriptions cost about 50 percent more on the App Store than on the web, a markup well above Apple's usual commission. The article Nous Research launches Hermes Mobile for iPhone and Android, but app store subscribers pay ",
-      "publishedAt": "2026-12-18T10:03:32.000Z",
-      "timestamp": 1797588212000,
-      "source": {
-        "id": "the-decoder",
-        "name": "THE DECODER",
-        "region": "EU",
-        "trust": "media"
-      },
-      "categories": [
-        "agents",
-        "applications",
-        "media-generation"
-      ],
-      "score": 84
+      "score": 66
     },
     {
       "id": "ai-1g3k4fl",
@@ -1374,7 +1937,7 @@
       "categories": [
         "applications"
       ],
-      "score": 60
+      "score": 57
     },
     {
       "id": "ai-vax8yf",
@@ -1392,7 +1955,43 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 68
+      "score": 65
+    },
+    {
+      "id": "ai-1hngktz",
+      "title": "【資安週報】1214～1218，微軟IIS重大漏洞攻擊波及多國政府，臺灣政府已運用先進AI找出逾2千個嚴重及高風險漏洞 - iThome",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTFA0SDhfVnJmaEVJcXZnWmpSQVdwRkt4bWU5eTYyRktkVVl2Qi1rcDJfVjJxLUlEMzlyV1dWTm5CRmQ0bnFjeGw1a2JvNFFjZw?oc=5",
+      "summary": "【資安週報】1214～1218，微軟IIS重大漏洞攻擊波及多國政府，臺灣政府已運用先進AI找出逾2千個嚴重及高風險漏洞 iThome",
+      "publishedAt": "2026-12-18T09:20:08.000Z",
+      "timestamp": 1797585608000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 57
+    },
+    {
+      "id": "ai-1fq1o3u",
+      "title": "AI 漫畫生成器行業深度分析：個人創作與商業內容場景下的市場格局｜長橋證券 - Longbridge",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBxcXowVFBJRHZ1ZC0tUjVvSlN0RUFqYTk2NUFNT1pZRzk1UkwzWWxWeTdJVEtCeTVuaGpKVkphcUhaVDdQbW1FVDVTSWFHSEZWZzUyenFBYw?oc=5",
+      "summary": "AI 漫畫生成器行業深度分析：個人創作與商業內容場景下的市場格局｜長橋證券 Longbridge",
+      "publishedAt": "2026-12-18T09:01:23.000Z",
+      "timestamp": 1797584483000,
+      "source": {
+        "id": "google-news-taiwan-ai-media-generation",
+        "name": "Google News: Taiwan AI Image/Video Generation",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "media-generation"
+      ],
+      "score": 65
     },
     {
       "id": "ai-v5r3ep",
@@ -1410,25 +2009,7 @@
       "categories": [
         "applications"
       ],
-      "score": 60
-    },
-    {
-      "id": "ai-1vc2z0s",
-      "title": "Google will ban AI agents from accessing its ad platforms starting in January 2027",
-      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
-      "summary": "Starting in January 2027, Google will prohibit AI agents and autonomous browsers from accessing its ad platforms without permission. Anyone using third-party tools, cloud VMs, or custom scripts to interact with Google Ad Manager's web interface will have to switch to official APIs. Google says the change will help prevent malicious activity and keep its platforms stable. The article Google will ban AI agents from acc",
-      "publishedAt": "2026-12-18T08:55:23.000Z",
-      "timestamp": 1797584123000,
-      "source": {
-        "id": "the-decoder",
-        "name": "THE DECODER",
-        "region": "EU",
-        "trust": "media"
-      },
-      "categories": [
-        "agents"
-      ],
-      "score": 68
+      "score": 57
     },
     {
       "id": "ai-25qv8v",
@@ -1446,25 +2027,7 @@
       "categories": [
         "applications"
       ],
-      "score": 60
-    },
-    {
-      "id": "ai-1iutjy1",
-      "title": "2027 科技十大趨勢：AI 邁入主權與代理新賽局 - CIO Taiwan",
-      "url": "https://news.google.com/rss/articles/CBMiREFVX3lxTE9aeDMzeUEybTlKb05lQVYwUHJmVWdXNl9CS2k5TGl5VHI5TGdFSkNFRmEtVmxzT2p0NEc3d3RIbXhBUzBP?oc=5",
-      "summary": "2027 科技十大趨勢：AI 邁入主權與代理新賽局 CIO Taiwan",
-      "publishedAt": "2026-12-18T08:42:19.000Z",
-      "timestamp": 1797583339000,
-      "source": {
-        "id": "google-news-taiwan-ai",
-        "name": "Google News: Taiwan AI",
-        "region": "Taiwan",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 60
+      "score": 57
     },
     {
       "id": "ai-ijxqyx",
@@ -1482,7 +2045,7 @@
       "categories": [
         "applications"
       ],
-      "score": 60
+      "score": 57
     },
     {
       "id": "ai-q8viem",
@@ -1500,7 +2063,7 @@
       "categories": [
         "applications"
       ],
-      "score": 60
+      "score": 57
     },
     {
       "id": "ai-kuhdgu",
@@ -1518,7 +2081,7 @@
       "categories": [
         "media-generation"
       ],
-      "score": 68
+      "score": 65
     },
     {
       "id": "ai-16gmsr3",
@@ -1536,7 +2099,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 86
+      "score": 83
     },
     {
       "id": "ai-7setj8",
@@ -1554,7 +2117,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 86
+      "score": 83
     },
     {
       "id": "ai-1l61fwm",
@@ -1572,7 +2135,25 @@
       "categories": [
         "agents"
       ],
-      "score": 68
+      "score": 65
+    },
+    {
+      "id": "ai-afk6wr",
+      "title": "企業想導入 AI 卻不知從何下手？4 場「需求導向」媒合會，讓大企業直接把難題端上桌 - 經理人",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5HNVlNNEZfSE9PZzdhR2ZCSHI1TDV6OFZNbUROd3RhRUFCd29sRmNRN0VhZmtlRG1VSUpfdGg0X2tQN0ozWXRDalhZQXFvSEJZZGNrYU9vWTdTeENlbHBtQQ?oc=5",
+      "summary": "企業想導入 AI 卻不知從何下手？4 場「需求導向」媒合會，讓大企業直接把難題端上桌 經理人",
+      "publishedAt": "2026-12-18T07:53:00.000Z",
+      "timestamp": 1797580380000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 57
     },
     {
       "id": "ai-e9li6d",
@@ -1590,7 +2171,7 @@
       "categories": [
         "applications"
       ],
-      "score": 60
+      "score": 57
     },
     {
       "id": "ai-1ubrvyh",
@@ -1608,7 +2189,7 @@
       "categories": [
         "media-generation"
       ],
-      "score": 68
+      "score": 65
     },
     {
       "id": "ai-sfdr0e",
@@ -1626,25 +2207,7 @@
       "categories": [
         "applications"
       ],
-      "score": 60
-    },
-    {
-      "id": "ai-4kbahc",
-      "title": "從企業節能到長者關懷 台電推AI智慧用電服務 獲政府服務獎雙獎殊榮 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5lb3BrekQ2MkIxS1lzSU9kM1plbVBNUzlOWDlsTURScW9ld3dMZ01NMzNnLXV0TmlHOEZCUW5VSjN0b0h0TjNEcDZnNTd4YUJGV2Ric3Bn?oc=5",
-      "summary": "從企業節能到長者關懷 台電推AI智慧用電服務 獲政府服務獎雙獎殊榮 中央社 CNA",
-      "publishedAt": "2026-12-18T07:37:22.000Z",
-      "timestamp": 1797579442000,
-      "source": {
-        "id": "google-news-taiwan-ai",
-        "name": "Google News: Taiwan AI",
-        "region": "Taiwan",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 60
+      "score": 57
     },
     {
       "id": "ai-1gk32h0",
@@ -1662,25 +2225,7 @@
       "categories": [
         "applications"
       ],
-      "score": 59
-    },
-    {
-      "id": "ai-gz2iq9",
-      "title": "Artificial intelligence as assistive infrastructure for urban resilience - Nature",
-      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE8xRUJxSTJpQlJZdUY2TGtSQzFyT3NoUnRyWGdDaVk0NnNqc2VUdV9DQVB2a2RyRXI1aG03cUFKSXpYWWpLY1VsREU5UnlGaC1tUnRJQndIQ3JlbVUwT1RZ?oc=5",
-      "summary": "Artificial intelligence as assistive infrastructure for urban resilience Nature",
-      "publishedAt": "2026-12-18T07:02:51.000Z",
-      "timestamp": 1797577371000,
-      "source": {
-        "id": "google-news-ai",
-        "name": "Google News: AI",
-        "region": "Global",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 59
+      "score": 57
     },
     {
       "id": "ai-ykmofq",
@@ -1698,7 +2243,25 @@
       "categories": [
         "applications"
       ],
-      "score": 59
+      "score": 56
+    },
+    {
+      "id": "ai-1r7qiu5",
+      "title": "2026台灣機器人概念股有哪些？高盛上修出貨、馬斯克背書Optimus？人形機器人量產在即，供應鏈、產業發展一次看｜股市話題｜豐雲學堂2026 年 12 月 - 永豐金證券",
+      "url": "https://news.google.com/rss/articles/CBMisAVBVV95cUxQZ2FPTEhJSERWdzduR3lSeXdCYmxnaWJxQU94MVU1bU5hOHZPRmxkRkZUbUdOcklMRG9XcXVucC1KMWdRNnBIdzgyQk8ta25vNWhqU0FTN1d4MGZKVG1iTm5SckRvRHpjSnkwdGJ5R2lKVmNOQzVMTmlQeGk1b0RlX0VSTUlCMmpfR1I1dGd3VnBGdkJLV2V0dTRJMUVSMUpXMENEX0t0UGhLczZVUXBPc3JRNy11YVdoM3l6RS1zRXhVanhhUXhPVElpMS1kQnhmVUoxOHVTc1J0LTNIOVZTd0phY0ptamNxOW5VTVJsS2otN2R5ZXAxdGZVc0xOSUhNaDJ3cDFhU3kwN2c3UWJsNXFBbFVzdEJzbUFiOHY3ZWhBUnhmYmpNUTJmOS1paXRwVFZla1NDZGhWb2stcnlnb1hkMjd0dkRab3kybnpUYk1Scmx6UVBzNlhEbEVROHpBN3lvZVdXOWxsdjcwM0pwNkxHcktoOUx2Szd2ZjctYldZcU45bnRBcU1pTGMwWHFleTNJbU12c0tEN25HVHNaemZaTXMtRXhUa0o5TzRKQjEyWGVxY2piVVdNTUhlSXJ4elZId29FdzJKUl9aNVFGVkdjRWl6eUtfekdyOWRIUGZMQ1ZfN1VDT0lqYUowVWdmNHpJSjFKRFZ3VE9vOTduLXE5UXQwQnlYWXp0Z1k4QmtYVWVPcEFFU1U1SDFCeUdONmtYR0RyRGZtZm5YSTVDZnJsRnQ2VktwdmVEQlZoZU9oWkEtMzZod0tWSWJTR0szcldnTklObGhGZXRUMm5xMUYwSlNhU3AwVXUxSktpdFltVG5oN3VvR3c3aE42Z2xkS01sQXFncDA4LTh6M1JjeUMzVktBZEpoVGpiVFRMcGxiSnI2WDB0Q2lVbWdrZ2Rn?oc=5",
+      "summary": "2026台灣機器人概念股有哪些？高盛上修出貨、馬斯克背書Optimus？人形機器人量產在即，供應鏈、產業發展一次看｜股市話題｜豐雲學堂2026 年 12 月 永豐金證券",
+      "publishedAt": "2026-12-18T06:31:02.000Z",
+      "timestamp": 1797575462000,
+      "source": {
+        "id": "google-news-taiwan-ai",
+        "name": "Google News: Taiwan AI",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "applications"
+      ],
+      "score": 56
     },
     {
       "id": "ai-hbtf3v",
@@ -1716,7 +2279,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 67
+      "score": 64
     },
     {
       "id": "ai-71r6ke",
@@ -1734,7 +2297,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 67
+      "score": 64
     },
     {
       "id": "ai-d92v8g",
@@ -1752,7 +2315,25 @@
       "categories": [
         "applications"
       ],
-      "score": 59
+      "score": 56
+    },
+    {
+      "id": "ai-142l0w4",
+      "title": "Meta Muse把一張圖變成30秒有聲短片，實測橘貓多喵了一聲 - maygoddejia.com.tw",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9MZThPSVVMYjA2RmlRRFhzeHd1a2pZSlhFaEgzaGw3a1NQaTRuQ3J2YmhKUkMzaGYwWGhHMnEwMWhYazVHVEZya0VrUQ?oc=5",
+      "summary": "Meta Muse把一張圖變成30秒有聲短片，實測橘貓多喵了一聲 maygoddejia.com.tw",
+      "publishedAt": "2026-12-18T06:04:35.000Z",
+      "timestamp": 1797573875000,
+      "source": {
+        "id": "google-news-taiwan-ai-media-generation",
+        "name": "Google News: Taiwan AI Image/Video Generation",
+        "region": "Taiwan",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "media-generation"
+      ],
+      "score": 64
     },
     {
       "id": "ai-6bfzpv",
@@ -1770,7 +2351,7 @@
       "categories": [
         "applications"
       ],
-      "score": 59
+      "score": 56
     },
     {
       "id": "ai-1cc0yu3",
@@ -1788,7 +2369,7 @@
       "categories": [
         "applications"
       ],
-      "score": 59
+      "score": 56
     },
     {
       "id": "ai-1ax2s11",
@@ -1806,7 +2387,7 @@
       "categories": [
         "applications"
       ],
-      "score": 59
+      "score": 56
     },
     {
       "id": "ai-1gtsjb6",
@@ -1824,7 +2405,7 @@
       "categories": [
         "applications"
       ],
-      "score": 59
+      "score": 56
     },
     {
       "id": "ai-2vqw2k",
@@ -1843,7 +2424,7 @@
         "ai-infra",
         "open-source"
       ],
-      "score": 93
+      "score": 90
     },
     {
       "id": "ai-1yspwt4",
@@ -1861,7 +2442,7 @@
       "categories": [
         "applications"
       ],
-      "score": 59
+      "score": 56
     },
     {
       "id": "ai-ep1jq2",
@@ -1879,7 +2460,7 @@
       "categories": [
         "applications"
       ],
-      "score": 59
+      "score": 56
     },
     {
       "id": "ai-1wav1ln",
@@ -1898,7 +2479,7 @@
         "policy-safety",
         "capital-market"
       ],
-      "score": 75
+      "score": 72
     },
     {
       "id": "ai-16fxbt5",
@@ -1916,7 +2497,7 @@
       "categories": [
         "applications"
       ],
-      "score": 59
+      "score": 56
     },
     {
       "id": "ai-494kpa",
@@ -1934,7 +2515,7 @@
       "categories": [
         "media-generation"
       ],
-      "score": 67
+      "score": 64
     },
     {
       "id": "ai-r58610",
@@ -1952,43 +2533,7 @@
       "categories": [
         "applications"
       ],
-      "score": 59
-    },
-    {
-      "id": "ai-1x3qvxz",
-      "title": "国内首个跨物种AI智能体亮相，人宠互动赛道迎来新变量 - 上观新闻",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBnUFZGZHJyQWFSc0d1bExpSW5WWTd5RjZhZ2tub2t0R0hLakgtNDl3VWw4cl85OEZwUVFKR3BJNGRsVVFBdzJudmJIYV94MkpHUFBxYU9kUlZwdw?oc=5",
-      "summary": "国内首个跨物种AI智能体亮相，人宠互动赛道迎来新变量 上观新闻",
-      "publishedAt": "2026-12-18T03:21:00.000Z",
-      "timestamp": 1797564060000,
-      "source": {
-        "id": "google-news-china-ai",
-        "name": "Google News: China AI",
-        "region": "China",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 58
-    },
-    {
-      "id": "ai-cbmohj",
-      "title": "在這裡，找到下一個企業客戶！2027 AI TAIWAN 未來商務展移師台北世貿，百大解方徵展啟動 - 數位時代",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE01S25feXBYQmRzMzJPMERCdWttakRQQTFoWHV5YWxNNFhJX2UyYVJJSWNEVm5hM1NhdjhUcnRBT0wwcW1iMDFGbGtQdXdEX3hLdEI4RjJ5M3VqN21jWUdaTkZCNXRlLWw4aWc?oc=5",
-      "summary": "在這裡，找到下一個企業客戶！2027 AI TAIWAN 未來商務展移師台北世貿，百大解方徵展啟動 數位時代",
-      "publishedAt": "2026-12-18T03:17:00.000Z",
-      "timestamp": 1797563820000,
-      "source": {
-        "id": "google-news-taiwan-ai",
-        "name": "Google News: Taiwan AI",
-        "region": "Taiwan",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 58
+      "score": 56
     },
     {
       "id": "ai-t0mxbe",
@@ -2006,7 +2551,7 @@
       "categories": [
         "applications"
       ],
-      "score": 58
+      "score": 55
     },
     {
       "id": "ai-fa03iw",
@@ -2024,7 +2569,7 @@
       "categories": [
         "applications"
       ],
-      "score": 58
+      "score": 55
     },
     {
       "id": "ai-1cne15t",
@@ -2042,15 +2587,15 @@
       "categories": [
         "applications"
       ],
-      "score": 58
+      "score": 55
     },
     {
-      "id": "ai-nmo3ch",
-      "title": "大模型安全评测与护栏联动：失效诊断与更新验证机制 - 安全内参",
-      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5qNG1RZlhyWUFJWmZrbldMZ0VVVGdnYU1seDVTcmVudi1RZDdsQmMtYjAyUmcyTm1yZHRuTFVuM1IzREpIUWFfNzRNY0xxUQ?oc=5",
-      "summary": "大模型安全评测与护栏联动：失效诊断与更新验证机制 安全内参",
-      "publishedAt": "2026-12-18T02:30:28.000Z",
-      "timestamp": 1797561028000,
+      "id": "ai-1c0bavi",
+      "title": "让AI成为文保工作者的“好搭档” - 数字中国建设峰会",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FdFR0WlZ2UG1Dd0hHU2JOYi02aFA1S2R4MHNEV2pLZU10SVdfVUVHemMtcVlYTmNyRE1pdmdPWk54RXJwbURONnlHd0xTYUNYSDhYRlUzQVBsTXpQWEZFSVVneHZqZ2s2cF9OeVVhV1RhakFGc3c?oc=5",
+      "summary": "让AI成为文保工作者的“好搭档” 数字中国建设峰会",
+      "publishedAt": "2026-12-18T02:37:00.000Z",
+      "timestamp": 1797561420000,
       "source": {
         "id": "google-news-china-ai",
         "name": "Google News: China AI",
@@ -2060,7 +2605,7 @@
       "categories": [
         "applications"
       ],
-      "score": 58
+      "score": 55
     },
     {
       "id": "ai-1sgo2xw",
@@ -2078,7 +2623,7 @@
       "categories": [
         "applications"
       ],
-      "score": 58
+      "score": 55
     },
     {
       "id": "ai-1p6mybt",
@@ -2096,7 +2641,7 @@
       "categories": [
         "applications"
       ],
-      "score": 58
+      "score": 55
     },
     {
       "id": "ai-f7lzsb",
@@ -2114,7 +2659,7 @@
       "categories": [
         "applications"
       ],
-      "score": 58
+      "score": 55
     },
     {
       "id": "ai-1sie69j",
@@ -2132,7 +2677,7 @@
       "categories": [
         "applications"
       ],
-      "score": 58
+      "score": 55
     },
     {
       "id": "ai-tfwf1z",
@@ -2150,7 +2695,7 @@
       "categories": [
         "applications"
       ],
-      "score": 58
+      "score": 55
     },
     {
       "id": "ai-86vxc2",
@@ -2168,7 +2713,7 @@
       "categories": [
         "applications"
       ],
-      "score": 58
+      "score": 55
     },
     {
       "id": "ai-uhksoz",
@@ -2186,7 +2731,7 @@
       "categories": [
         "applications"
       ],
-      "score": 58
+      "score": 55
     },
     {
       "id": "ai-17tadyp",
@@ -2205,7 +2750,7 @@
         "capital-market",
         "policy-safety"
       ],
-      "score": 74
+      "score": 71
     },
     {
       "id": "ai-1u1fvuo",
@@ -2223,7 +2768,7 @@
       "categories": [
         "media-generation"
       ],
-      "score": 66
+      "score": 63
     },
     {
       "id": "ai-1h2i1n0",
@@ -2241,116 +2786,7 @@
       "categories": [
         "applications"
       ],
-      "score": 58
-    },
-    {
-      "id": "ai-1s8j0rd",
-      "title": "AI Trends For 2023 - Public Attention To AI Will Continue To Rise - Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPS0xkeXZscVNBQlFhTjlSTk5mbTR4TGNrX2poOHlIbDRlYy1vLUttWE00WXpTWXgxeGxqOG5lQnotYzdMaTdaSUtjMlhwYWkzV3JCM0RsckhVdnozejM3bFpReGlSc3dYbFdFSVlKZVZPSnpfMW9sMlEwaEVtU0NNX3JPdjAwRWd6LThXMjFJMWoweUI2WHJRUlBwYm9KVXVLSEgwRmVIU0tkTjZCRVhLbHdUUUp4eFpJMnJSY3oyb3I2ekFQ?oc=5",
-      "summary": "AI Trends For 2023 - Public Attention To AI Will Continue To Rise Legal 500",
-      "publishedAt": "2026-12-18T00:31:40.000Z",
-      "timestamp": 1797553900000,
-      "source": {
-        "id": "eu-ai-policy-news",
-        "name": "Google News: EU AI Policy",
-        "region": "EU",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "policy-safety"
-      ],
-      "score": 66
-    },
-    {
-      "id": "ai-5usqm9",
-      "title": "AI Trend For 2023 - Bioinformatics - Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPYWJzbTdQSVVpaXZaX0c1WHQtMWRlZDNKNTFqaVctdklOeGttZXJrMHg4YzBtT2dmWVV2QWNYM20tWUJTc1JWMDNidEJSNGZjeG9LTTlRUEJ6b0hWZ1dXdHc5VEtNdEYwOTJRNmI2OWJvSm5mck90ZVRTQ3JXSE1oakx0bzN0a3FyektFN3R3ME1tOXlheWhpVURURQ?oc=5",
-      "summary": "AI Trend For 2023 - Bioinformatics Legal 500",
-      "publishedAt": "2026-12-18T00:30:59.000Z",
-      "timestamp": 1797553859000,
-      "source": {
-        "id": "eu-ai-policy-news",
-        "name": "Google News: EU AI Policy",
-        "region": "EU",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "policy-safety"
-      ],
-      "score": 66
-    },
-    {
-      "id": "ai-1o6re0n",
-      "title": "盧特尼克聽證掀波、擬推 AI 晶片停用機制！Anthropic 傳洽 170 億美元融資激勵輝達飆 11.75%｜美股觀察 - 永豐金證券",
-      "url": "https://news.google.com/rss/articles/CBMiowRBVV95cUxOQU1admxXTndQeS02VFhsNTZvTjJxbXc1aDhUMlI5VWFQeVRiZlktZkJhdXFrNjFSOERaMk9ZZXlCR0xyUU5WeDF1YUVsdTBHenV0NDJGR3BhU0RVdHFVb29xWGpIdUtEM0YtWTZaLXBHSUZRUGVsLThYRnh0bmZ4STl2dm51a05CNXdFVnQ3b3VMbFlRcDRabUI4eVJ4ckZDRUZQQ1ZKRUtmRWNsRk9TclQyWkpXOHRMT05FZFlWaEZWZlFCT0t0N29LeTVwZnJpcVJNUW80eFlRaVVpZGlTYnBJM3U3U1dzV19EUHdOdkVXOTRhcXpjZXM0YWxvRkhuRWNjX20wTkpJejFWUWRPTkZ4X2IzajBwVUxJZFRuYVg1RXl0WHRqMlloMGRyaXhXaEFDc2pQMjlscHkzaWRJRDNadDlwWXhMNGFfcXlsUXlZV3hZS1B5UU9OYTk1U2VHZGdJcVUwcVFZcUVKUnEwUmF0NEtpOTUxZkZCOHRNS0d3NUF1aHhZSjVfb3RUek1hUm94T090blZISWtrcnlUYUNkRHZJc1VyUWlzTVZVVlRGb1ZjQjY3eGJ4VnVDZ25fV052WmtDaUV0WlVUdE5sNXZGcks1M2lMaklMZzllQjZjQUZXSVJzeGpjY2NtNTRBZ1dEYXRUOFdJUENHRXdUMWNZLVJXNm5NZ1hCb3Z3OVotSHFzY285RVRwU1pvYXBHY3BN?oc=5",
-      "summary": "盧特尼克聽證掀波、擬推 AI 晶片停用機制！Anthropic 傳洽 170 億美元融資激勵輝達飆 11.75%｜美股觀察 永豐金證券",
-      "publishedAt": "2026-12-18T00:29:02.000Z",
-      "timestamp": 1797553742000,
-      "source": {
-        "id": "google-news-taiwan-ai",
-        "name": "Google News: Taiwan AI",
-        "region": "Taiwan",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 58
-    },
-    {
-      "id": "ai-1lxn1p",
-      "title": "“来数加工”推动词元出海（人民眼·人工智能）_经济观察 - 人民论坛网",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xSGh5MS1YR3hWNmlCMGlaSE5NWVVQcWoxeE9jLU1NLWdiZUF1bVRSOWxXZFg5X0VxaGlmQlllMUNJRnlKZXdqc3JLbmZUX3djZ0NXSllVeXFVZw?oc=5",
-      "summary": "“来数加工”推动词元出海（人民眼·人工智能）_经济观察 人民论坛网",
-      "publishedAt": "2026-12-18T00:26:00.000Z",
-      "timestamp": 1797553560000,
-      "source": {
-        "id": "google-news-china-ai",
-        "name": "Google News: China AI",
-        "region": "China",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 58
-    },
-    {
-      "id": "ai-15ludvp",
-      "title": "人民日报评论：国产算力 撑起中国AI下一程 - 财联社",
-      "url": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE51X1U2VU5faUhKSnR5WHFJRXNHNVBXbDNKSkRaa2ZYTVlqaHRVSW9pcFBDSDVuX2tNSzVaZl95TU9HS2ZmREowVQ?oc=5",
-      "summary": "人民日报评论：国产算力 撑起中国AI下一程 财联社",
-      "publishedAt": "2026-12-18T00:14:01.000Z",
-      "timestamp": 1797552841000,
-      "source": {
-        "id": "google-news-china-ai",
-        "name": "Google News: China AI",
-        "region": "China",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 58
-    },
-    {
-      "id": "ai-1oizf1w",
-      "title": "MCRP Research Seminar Series Opens with a Look at How AI Is Reshaping Urban Planning - The University of Texas at Arlington",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMnhKWm9XZkpQLVVMQnprNDY4NkxOV0ViR2pUV2k0NzVzbnpJQWJwRjVoUUZydXZZRzVnYmRMRnRpWlctNWpoRk94U19PVlRNTWhQbGdPT1dVUUVkWnp3SFhheHlMaVhnRG1FSHR6SzFFSnVqUkIzRTlHbG5nMlZqZUh6OVdVRU1QLVRBNVlrcVoyMXlBd2s2UFFyeXlkR05CbDlhdGZYbDhSeW5XMTRCbGt3?oc=5",
-      "summary": "MCRP Research Seminar Series Opens with a Look at How AI Is Reshaping Urban Planning The University of Texas at Arlington",
-      "publishedAt": "2026-12-18T00:02:50.000Z",
-      "timestamp": 1797552170000,
-      "source": {
-        "id": "google-news-ai",
-        "name": "Google News: AI",
-        "region": "Global",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "agents",
-        "applications"
-      ],
-      "score": 74
+      "score": 55
     },
     {
       "id": "ai-1pxfg3c",
@@ -2368,7 +2804,7 @@
       "categories": [
         "applications"
       ],
-      "score": 58
+      "score": 55
     },
     {
       "id": "ai-jxzfvh",
@@ -2387,7 +2823,7 @@
         "foundation-models",
         "ai-infra"
       ],
-      "score": 92
+      "score": 89
     },
     {
       "id": "ai-t10xl",
@@ -2405,7 +2841,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 84
+      "score": 81
     },
     {
       "id": "ai-15859z0",
@@ -2425,7 +2861,7 @@
         "applications",
         "capital-market"
       ],
-      "score": 100
+      "score": 97
     },
     {
       "id": "ai-19wj527",
@@ -2443,7 +2879,7 @@
       "categories": [
         "ai-infra"
       ],
-      "score": 84
+      "score": 81
     },
     {
       "id": "ai-1wk4sul",
@@ -2462,7 +2898,25 @@
         "agents",
         "open-source"
       ],
-      "score": 92
+      "score": 89
+    },
+    {
+      "id": "ai-1ypg328",
+      "title": "AI innovation vs safety concerns - Norton Rose Fulbright",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdXZlVkRYc0ozckZzUGVhQTFoNVV2eGFNTjJHWnE3WGVNb2xVWjZ6VlhldEZ3TEo5RURJdFhmbWhjZ3c2SFJDdi1pS2hWdWxvSmk3Sl9NUE1NNDRzQXNrcGZxcVFxVVBSTmZ4VEYxUWVvUldxSEdUblhRc0RzTGp5ZjJaRHUtcjBhZTVTTGxEcDJRT2NZNTl2X2Q3VQ?oc=5",
+      "summary": "AI innovation vs safety concerns Norton Rose Fulbright",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "timestamp": 1797552000000,
+      "source": {
+        "id": "eu-ai-policy-news",
+        "name": "Google News: EU AI Policy",
+        "region": "EU",
+        "trust": "aggregator"
+      },
+      "categories": [
+        "policy-safety"
+      ],
+      "score": 73
     },
     {
       "id": "ai-14xi3ex",
@@ -2480,7 +2934,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 66
+      "score": 63
     },
     {
       "id": "ai-o2t53b",
@@ -2498,79 +2952,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 66
-    },
-    {
-      "id": "ai-41kptf",
-      "title": "【西宁市】城中区入选“央馆人工智能课程”试点培育区-政务公开 - 青海省人民政府",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1tcmExODd3UG5vd3pvYWFWNkFfZ01IeVhyLWRia1FPMGJtN1RTa2Y4ODlXUlV6YXN1ZmNyYk13bnNpSjJyRTBjUUUyMWdNUy1JeFJmamVOd2Z5VHRCTFdKN1U5cmNqNk94aGppbWtJREFtZw?oc=5",
-      "summary": "【西宁市】城中区入选“央馆人工智能课程”试点培育区-政务公开 青海省人民政府",
-      "publishedAt": "2026-12-17T22:59:00.000Z",
-      "timestamp": 1797548340000,
-      "source": {
-        "id": "google-news-china-ai",
-        "name": "Google News: China AI",
-        "region": "China",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 57
-    },
-    {
-      "id": "ai-10yp0an",
-      "title": "Employees worry leaders will give AI the credit for their work, survey finds - HR Dive",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPQm5tcFk1a215Q0FWTG10Q2JyZ2JOZjA3TmdMaXg2N0FkbGMxeHVzaFA0YXJUNWJ3WDg4N3oxOTJxUU5jN2w1WEVOVGV0cUFvUmpLU2NBeXphUDRZNFh1NXVSblk1MWV1YkNQV0M5NjVjdVUwN2s0eUtGZUJjUllBQ2d5dTNfSmZqelhqMVoydzUyWkVwTE1USmZyQ3hfSTlfZDRyNXB4NDJ6NFNrOW9v?oc=5",
-      "summary": "Employees worry leaders will give AI the credit for their work, survey finds HR Dive",
-      "publishedAt": "2026-12-17T22:30:46.000Z",
-      "timestamp": 1797546646000,
-      "source": {
-        "id": "google-news-ai",
-        "name": "Google News: AI",
-        "region": "Global",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 57
-    },
-    {
-      "id": "ai-161ygqf",
-      "title": "USF Bellini College researchers secure eight AI projects supporting U.S. Army decision-making and analysis - the University of South Florida",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNVlYweUg5OTdlTDdRWkhVODg0eWJVMnRUd1Q0M1c1RVZTNTV2UDBjZjNUSjVkdEVFRUpGaGFRSGItXzVrbTZLQ2hYUEZ4bXNOdFdNcUNubllkMlIwZl9XcTU4RDlBLTVUY1ROakIxM0hHbTRpMjA5dENtM0FJTkVFT29NNkxhbFBGNUY0ZFM3WlZvWlBvdllGVVJ5QVhZTlhJVUVEVWYwZU1CQzZ5cnF6bFBWejFKd2N6MUtRR19keXQteGRlYThVOXJDZUZSM2RZS0dSOFhTMDdYWjFQSjVJTUozdmVuVVVDODA3OURyeTV4VlRWMHQzN3BR?oc=5",
-      "summary": "USF Bellini College researchers secure eight AI projects supporting U.S. Army decision-making and analysis the University of South Florida",
-      "publishedAt": "2026-12-17T22:24:44.000Z",
-      "timestamp": 1797546284000,
-      "source": {
-        "id": "google-news-ai",
-        "name": "Google News: AI",
-        "region": "Global",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 65
-    },
-    {
-      "id": "ai-91pb7w",
-      "title": "Public Records Requests in the Age of Generative AI: Answering Questions About AI, and Answering With It - The National Law Review",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZ1h1VG9RZVgwVHFaTnVqWjAybzFvWjRoNEttZHhtNm4wcGxIeTZJaUJwVkVNUlQxSlhvMlRsV3FCcFRNYXYzeFV1WTM5QmZPc0tfWG5PLVA0UVBVeXdFakRyc0N4SFBaM1dydVVGVl9PMzVEci1jQzRXcGY5dVpIdWM3c1lpeXJoT3pZOF9lYU1oNUNtbnlSVDVVZjFydDBYXzhnMFVETFllczDSAbABQVVfeXFMTlo5UVJiN3RiZkdyUl9DWUZRNC14aF9lSjJnWGdHMG4wS01Ia0hvc281Ull5V0tuQnRGUkRBbm1sdk9sSWtpNDhqdjR2Ny0ydHBEM2R3S1RqM3VaOFJzOWlzOVdENnFmY0N0VXVfYlczdjJOblJFV2lzNmVDM2pOd0VBemhZQTgweGRFcl9CQmdLdUViZ2ltT3VNdEhJMU9BQXYxRHFTLXpFLUhUaE5QX18?oc=5",
-      "summary": "Public Records Requests in the Age of Generative AI: Answering Questions About AI, and Answering With It The National Law Review",
-      "publishedAt": "2026-12-17T22:18:33.000Z",
-      "timestamp": 1797545913000,
-      "source": {
-        "id": "google-news-ai",
-        "name": "Google News: AI",
-        "region": "Global",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 57
+      "score": 63
     },
     {
       "id": "ai-1box115",
@@ -2589,43 +2971,7 @@
         "ai-infra",
         "capital-market"
       ],
-      "score": 73
-    },
-    {
-      "id": "ai-1qm0zhw",
-      "title": "Sherrill proposes AI safety regulations as other states move to rein in tech companies - The Jersey Vindicator",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPV3I4aE5lNnBMbmtGT0J1ZlF5a1kwQmpndVl2MnZiWF8tRjMyaFdiRmoyVFU3MzRCZFhSMi0tek90MndsR1VjcXdGNVk2SVBCaTVSYnRrWXAzUFB2a3pNaVZmMzhKb0dEdkIxcUdKSzh0QlJpajZpVUtuNm9aWmhueUhtU3g5QlJwQXNtbDZlTWVHd2pVNEdGR1JfVWRQVWw3WjdhV2xndnFNUXRxcElkbUpGQlZvY29Na3NEUFIwWHJraE4wT2c?oc=5",
-      "summary": "Sherrill proposes AI safety regulations as other states move to rein in tech companies The Jersey Vindicator",
-      "publishedAt": "2026-12-17T21:52:15.000Z",
-      "timestamp": 1797544335000,
-      "source": {
-        "id": "google-news-ai",
-        "name": "Google News: AI",
-        "region": "Global",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "policy-safety"
-      ],
-      "score": 75
-    },
-    {
-      "id": "ai-1kkr3qe",
-      "title": "Assembly Democrats Pass Legislation to Protect Consumers as AI Industry Continues to Grow - Insider NJ",
-      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQS2FWWWM5Mll0NU9rdlNwc29JYWJJdWN6YkZQbGNxMVhuLWFkeGVpZWF1RU1lR2IxZ3VQVDJwT3hVVmgxb0QxS2ZtdjFtN2VvSURGQTIzRUVJTHZqMHJhQ2dBWmVaVHJSV0FuQTVFY0QxOExVTEN5dEFYZ0tpVUdJLTFBdkZGQ1JJTjh3OHRiTlNfeUNFNXZ2aXFQb1ExbHREUnNOVU5xSTFTbThmNTZfeUloeVRlcmZxbVlJQ1g2LW5jcjhobGZycVZB?oc=5",
-      "summary": "Assembly Democrats Pass Legislation to Protect Consumers as AI Industry Continues to Grow Insider NJ",
-      "publishedAt": "2026-12-17T21:36:00.000Z",
-      "timestamp": 1797543360000,
-      "source": {
-        "id": "google-news-ai",
-        "name": "Google News: AI",
-        "region": "Global",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 57
+      "score": 70
     },
     {
       "id": "ai-1q0g6gb",
@@ -2643,7 +2989,7 @@
       "categories": [
         "applications"
       ],
-      "score": 75
+      "score": 72
     },
     {
       "id": "ai-1es36hd",
@@ -2662,7 +3008,7 @@
         "capital-market",
         "policy-safety"
       ],
-      "score": 73
+      "score": 70
     },
     {
       "id": "ai-peulj9",
@@ -2681,7 +3027,7 @@
         "policy-safety",
         "ai-infra"
       ],
-      "score": 73
+      "score": 70
     },
     {
       "id": "ai-olb190",
@@ -2699,7 +3045,7 @@
       "categories": [
         "applications"
       ],
-      "score": 57
+      "score": 54
     },
     {
       "id": "ai-1ocysuq",
@@ -2717,7 +3063,7 @@
       "categories": [
         "applications"
       ],
-      "score": 57
+      "score": 54
     },
     {
       "id": "ai-17tqfmq",
@@ -2735,25 +3081,7 @@
       "categories": [
         "applications"
       ],
-      "score": 57
-    },
-    {
-      "id": "ai-10kd208",
-      "title": "15 Top Artificial Intelligence Companies in Berlin - Built In",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1SaDQyVVFpQjc0SmM5eHlXdnROd0JQVnRqUnpIMlllQkdpbjh5ZXhZMWdkb05aM1VsVEppbl9jZUZSYXV0M3l2T1Q0TTNocE5BV2VOYzh0SjhWUkNhanlIcTNB?oc=5",
-      "summary": "15 Top Artificial Intelligence Companies in Berlin Built In",
-      "publishedAt": "2026-12-17T20:17:56.000Z",
-      "timestamp": 1797538676000,
-      "source": {
-        "id": "google-news-ai",
-        "name": "Google News: AI",
-        "region": "Global",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 57
+      "score": 54
     },
     {
       "id": "ai-xqnp5u",
@@ -2771,7 +3099,7 @@
       "categories": [
         "ai-infra"
       ],
-      "score": 65
+      "score": 62
     },
     {
       "id": "ai-37l6qx",
@@ -2789,7 +3117,7 @@
       "categories": [
         "capital-market"
       ],
-      "score": 65
+      "score": 62
     },
     {
       "id": "ai-k3qgtm",
@@ -2808,7 +3136,7 @@
         "foundation-models",
         "open-source"
       ],
-      "score": 91
+      "score": 88
     },
     {
       "id": "ai-mztvsk",
@@ -2826,7 +3154,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 64
+      "score": 61
     },
     {
       "id": "ai-1rhotjd",
@@ -2846,7 +3174,7 @@
         "agents",
         "ai-infra"
       ],
-      "score": 98
+      "score": 95
     },
     {
       "id": "ai-10r6tfu",
@@ -2865,7 +3193,7 @@
         "foundation-models",
         "capital-market"
       ],
-      "score": 72
+      "score": 69
     },
     {
       "id": "ai-136jnio",
@@ -2883,7 +3211,7 @@
       "categories": [
         "agents"
       ],
-      "score": 82
+      "score": 79
     },
     {
       "id": "ai-bd797v",
@@ -2901,7 +3229,7 @@
       "categories": [
         "applications"
       ],
-      "score": 56
+      "score": 53
     },
     {
       "id": "ai-11kjhis",
@@ -2919,7 +3247,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 64
+      "score": 61
     },
     {
       "id": "ai-tke11s",
@@ -2937,7 +3265,7 @@
       "categories": [
         "media-generation"
       ],
-      "score": 64
+      "score": 61
     },
     {
       "id": "ai-8y4hun",
@@ -2956,7 +3284,7 @@
         "foundation-models",
         "media-generation"
       ],
-      "score": 72
+      "score": 69
     },
     {
       "id": "ai-ekma9u",
@@ -2974,7 +3302,7 @@
       "categories": [
         "open-source"
       ],
-      "score": 82
+      "score": 79
     },
     {
       "id": "ai-1smgu0",
@@ -2992,25 +3320,7 @@
       "categories": [
         "media-generation"
       ],
-      "score": 64
-    },
-    {
-      "id": "ai-1axs02r",
-      "title": "Finding a Cure for HIV with the Help of AI - amfAR",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5FSDVpR2xwM19EdWF6Qzl3NHpXcHZsVjdVOEQ2bTl2TTdXc1A1V2NIaHkwMkc4bHpjM29HLTQ3Y3daNUJpOHdHdDV3NmFCMHRMLVpKeXd0d0gtNnVBS2gyVDNDSEFXbkdTbG8xRXZna282bWpERWtnS09n?oc=5",
-      "summary": "Finding a Cure for HIV with the Help of AI amfAR",
-      "publishedAt": "2026-12-17T17:43:42.000Z",
-      "timestamp": 1797529422000,
-      "source": {
-        "id": "google-news-ai",
-        "name": "Google News: AI",
-        "region": "Global",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 56
+      "score": 61
     },
     {
       "id": "ai-1gsuy1v",
@@ -3028,7 +3338,7 @@
       "categories": [
         "ai-infra"
       ],
-      "score": 64
+      "score": 61
     },
     {
       "id": "ai-3w0cac",
@@ -3046,7 +3356,7 @@
       "categories": [
         "ai-infra"
       ],
-      "score": 64
+      "score": 61
     },
     {
       "id": "ai-dfu2y9",
@@ -3064,7 +3374,7 @@
       "categories": [
         "foundation-models"
       ],
-      "score": 82
+      "score": 79
     },
     {
       "id": "ai-1rzig3o",
@@ -3083,7 +3393,7 @@
         "foundation-models",
         "applications"
       ],
-      "score": 90
+      "score": 87
     },
     {
       "id": "ai-q45z85",
@@ -3101,7 +3411,7 @@
       "categories": [
         "capital-market"
       ],
-      "score": 82
+      "score": 79
     },
     {
       "id": "ai-18xu2bu",
@@ -3121,7 +3431,7 @@
         "applications",
         "capital-market"
       ],
-      "score": 90
+      "score": 87
     },
     {
       "id": "ai-6nbmbo",
@@ -3139,7 +3449,7 @@
       "categories": [
         "policy-safety"
       ],
-      "score": 64
+      "score": 61
     },
     {
       "id": "ai-1u63hmu",
@@ -3157,25 +3467,7 @@
       "categories": [
         "applications"
       ],
-      "score": 56
-    },
-    {
-      "id": "ai-tj95zd",
-      "title": "Artificial Intelligence, Real Liability: The Legal Risks Of \"AI-Washing\" - Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQdHZiN1M4a3lJOEZLSUJ1enRmM0tpUHZVOGhYQ3hIQ2FrODdJOHJVUGpoN2NIb1NCaERLWVJabF9Gc2pwbnVDTTFYSW9CMmJWdmwwZXNlYUJucllqejRKeGlZODZnSDh6UzFLVW90RndWRlFKcS04ZUNrblJGQ0xNRTNoUzRsMGZJRlB6dWdSSXpfVHZsWnlZR3BYNVpwZlhzUUdUOWRQRHg1YzYtOUhMY05ZRUtfQlBZTUZlWEhwLVRkVFFVRzN5QURETQ?oc=5",
-      "summary": "Artificial Intelligence, Real Liability: The Legal Risks Of \"AI-Washing\" Legal 500",
-      "publishedAt": "2026-12-17T16:11:43.000Z",
-      "timestamp": 1797523903000,
-      "source": {
-        "id": "google-news-ai",
-        "name": "Google News: AI",
-        "region": "Global",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "policy-safety"
-      ],
-      "score": 64
+      "score": 53
     },
     {
       "id": "ai-1gcp499",
@@ -3194,301 +3486,7 @@
         "agents",
         "ai-infra"
       ],
-      "score": 90
-    },
-    {
-      "id": "ai-1x9fwdz",
-      "title": "Where to split large models across GPU nodes, Part 2: Inference",
-      "url": "https://aws.amazon.com/blogs/machine-learning/where-to-split-large-models-across-gpu-nodes-part-2-inference/",
-      "summary": "Serving a large model across GPU nodes exposes the network on every token. This second of two posts turns the part 1 workflow to inference on Amazon EKS and SageMaker HyperPod: replicate a model that fits, put pipeline parallelism across nodes when it doesn't, go wide on experts with DeepEP on EFA, disaggregate prefill and decode, and keep each replica close.",
-      "publishedAt": "2026-12-17T16:07:06.000Z",
-      "timestamp": 1797523626000,
-      "source": {
-        "id": "aws-ml",
-        "name": "AWS Machine Learning Blog",
-        "region": "US",
-        "trust": "official"
-      },
-      "categories": [
-        "ai-infra",
-        "agents"
-      ],
-      "score": 90
-    },
-    {
-      "id": "ai-op22k1",
-      "title": "From baseline to best model: Customizing and hosting models with SageMaker AI optimizer",
-      "url": "https://aws.amazon.com/blogs/machine-learning/from-baseline-to-best-model-customizing-and-hosting-models-with-sagemaker-ai-optimizer/",
-      "summary": "Amazon SageMaker AI optimizer is a new agentic experience in Amazon SageMaker AI. You describe your task and quality bar, and an AI agent proposes a plan, tests off-the-shelf models, and runs experiments from prompt optimization to fine-tuning. This post walks through its fine-tuning, leaderboard, and model hosting features on an intent classification use case.",
-      "publishedAt": "2026-12-17T16:02:12.000Z",
-      "timestamp": 1797523332000,
-      "source": {
-        "id": "aws-ml",
-        "name": "AWS Machine Learning Blog",
-        "region": "US",
-        "trust": "official"
-      },
-      "categories": [
-        "agents",
-        "ai-infra",
-        "open-source"
-      ],
-      "score": 98
-    },
-    {
-      "id": "ai-jffn8w",
-      "title": "18 Top Artificial Intelligence Companies in Washington, D.C. - Built In",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82Nm1wSW1zakN5S1l6VDZ0M0x3el9rbmI3ODBLcHRyTlg0ZXYweE1GTENQUm1kTnprcHhEUG00RzJTVTRzcWcxUHF3TWQ3SkpnLUx3Um1kOThkSUVNdW9OUHk3bUtYUQ?oc=5",
-      "summary": "18 Top Artificial Intelligence Companies in Washington, D.C. Built In",
-      "publishedAt": "2026-12-17T16:01:49.000Z",
-      "timestamp": 1797523309000,
-      "source": {
-        "id": "google-news-ai",
-        "name": "Google News: AI",
-        "region": "Global",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 56
-    },
-    {
-      "id": "ai-1uv18cn",
-      "title": "Europe and the AI race: why moral red lines matter - Science|Business",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNR2FRa3Z2TnFRajN0cTNUYVVoOENoX3ZDTGJvOEliRkVIM20wUEItVF80X21IbjNhdGh5cmlCblIyOTNuOFgyaWxnY2RZb2xlVHlESzVsUEIxMDFXZU5vbFhrcE44b2RXUFRXQldYYmZBMWM2cDVUOXh0dGxISG5MZU9sX1BOUHlC?oc=5",
-      "summary": "Europe and the AI race: why moral red lines matter Science|Business",
-      "publishedAt": "2026-12-17T15:56:13.000Z",
-      "timestamp": 1797522973000,
-      "source": {
-        "id": "eu-ai-policy-news",
-        "name": "Google News: EU AI Policy",
-        "region": "EU",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "policy-safety",
-        "capital-market"
-      ],
-      "score": 72
-    },
-    {
-      "id": "ai-1vp1e8u",
-      "title": "AI Regulatory Roundup: Recent Developments In Colorado, Connecticut, And California - Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxPcF9OYnJ1dldHaFZpZnc4dlN6dnY3MDhhTVVLX2pEOVVqNGpoYzJFeEs3bmp0QVFPRHFxMzdEbWhYaHZ0QlhDRXUyZlJkaTZqVmUyc05fbDU3QVQ0aWY5QWdOMUNhNEtlcU0xU3dVWkNjS2lVVDctaDEtLWdKVTNKYkpVcXNGOGx3eEtrLWJHM19adzFhbGpuN1JOUzdySzBTQ1gzeGgtb2pSaEJSNWotTmZjUzVIckFoWWEwX014eFpvQy11eXZMSV9OTFNycjFTSlpNdkdvNVpVSlIydG0zcFlZc2pBUFRFejk2eVMxNnM2SW8xUnhJ?oc=5",
-      "summary": "AI Regulatory Roundup: Recent Developments In Colorado, Connecticut, And California Legal 500",
-      "publishedAt": "2026-12-17T15:37:44.000Z",
-      "timestamp": 1797521864000,
-      "source": {
-        "id": "eu-ai-policy-news",
-        "name": "Google News: EU AI Policy",
-        "region": "EU",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "policy-safety"
-      ],
-      "score": 64
-    },
-    {
-      "id": "ai-3sub35",
-      "title": "Frontier labs aren’t opening up AI chatbots for user safety testing",
-      "url": "https://techcrunch.com/2026/12/17/frontier-labs-arent-opening-up-ai-chatbots-for-user-safety-testing/",
-      "summary": "AI safety researchers say they can't determine if chatbots are safe for users' mental health without more access from frontier labs.",
-      "publishedAt": "2026-12-17T15:21:16.000Z",
-      "timestamp": 1797520876000,
-      "source": {
-        "id": "techcrunch-ai",
-        "name": "TechCrunch AI",
-        "region": "US",
-        "trust": "media"
-      },
-      "categories": [
-        "applications",
-        "policy-safety"
-      ],
-      "score": 81
-    },
-    {
-      "id": "ai-1jey792",
-      "title": "President Trump Rescinds Biden's AI Executive Order And Announces AI Investment With Technology Leaders - Legal 500",
-      "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQNlBNUFRaT0JyWEc0Q3BMQVZZTVExQ0UxNkdTallsamxxcFBsMmdfSHQ1b3NuenFaa1VYbTNBRGVVY0NNTV9zakZpdVJKbHRBTXphZVNobXNXSTlMbjNtaDNaaW51c3pWSnhmVzQ4Y0NmQUJ2eXhQZFFNZHdjYUN0eG5JNkJFeV9WWmY3X1ZrTVhhcTZDVEJqUjBuQkZYWGplQ0RqaW1TSjhKd0hsbWVnSURhLTMydkdURi1RSjZURllwdDBKQV9qTzRSdHJaSmJTbTBPVGE4UDBNUmVEcjMtdm4zRWZBZEEwNm5TZmhtS0F5UjJUMzZDT0Fn?oc=5",
-      "summary": "President Trump Rescinds Biden's AI Executive Order And Announces AI Investment With Technology Leaders Legal 500",
-      "publishedAt": "2026-12-17T14:33:29.000Z",
-      "timestamp": 1797518009000,
-      "source": {
-        "id": "eu-ai-policy-news",
-        "name": "Google News: EU AI Policy",
-        "region": "EU",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "policy-safety",
-        "capital-market"
-      ],
-      "score": 71
-    },
-    {
-      "id": "ai-1n0977w",
-      "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
-      "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
-      "summary": "Commerce Secretary Howard Lutnick testifies before the Senate Banking Committee on the Nvidia scandal as senators press him on why Commerce delayed blacklisting Megaspeed despite four agencies urging action.",
-      "publishedAt": "2026-12-17T14:30:22.000Z",
-      "timestamp": 1797517822000,
-      "source": {
-        "id": "techcrunch-ai",
-        "name": "TechCrunch AI",
-        "region": "US",
-        "trust": "media"
-      },
-      "categories": [
-        "ai-infra"
-      ],
-      "score": 63
-    },
-    {
-      "id": "ai-908xfa",
-      "title": "What artists taught us about creative tools in 2026",
-      "url": "https://blog.google/innovation-and-ai/technology/ai/ai-creativity-artists-lessons-2026/",
-      "summary": "Filmmakers, musicians, designers, and curators showed us what they need from creative tools. Here are 4 takeaways from 2026.",
-      "publishedAt": "2026-12-17T14:00:00.000Z",
-      "timestamp": 1797516000000,
-      "source": {
-        "id": "google-ai",
-        "name": "Google AI Blog",
-        "region": "US",
-        "trust": "official"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 73
-    },
-    {
-      "id": "ai-cwjl9z",
-      "title": "我校举办“人工智能时代的法治战略”研讨会 - 华东政法大学",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9OcEZDX1NIbXl2aGhfaUxUaG0xYmdUQWZpMzdLdDZ5WWNKNjBVeVVPQlFsNUE3bFQyZ21hbDRuRDJNOHVrMlB3ZnpSQVRmT2tJSmRUU3gxTnVQS0R4Yk4yYW1YZm9tUkk?oc=5",
-      "summary": "我校举办“人工智能时代的法治战略”研讨会 华东政法大学",
-      "publishedAt": "2026-12-17T13:48:26.000Z",
-      "timestamp": 1797515306000,
-      "source": {
-        "id": "google-news-china-ai",
-        "name": "Google News: China AI",
-        "region": "China",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 55
-    },
-    {
-      "id": "ai-1dot3x2",
-      "title": "Meta推出Muse Video 2與Muse Image 2！30秒影片連聲音一起生成、角色跨場景不走樣 - Zeek玩家誌",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82WE5ha3ZjbnF3YW4yeTNjcGcyZURoaF9lOE5uUXJmbGxrajdCekY1UXBWaEMyTG1WYlhZZE5QcElFcHlSYWJDbnlhdy1aMEtqcFE?oc=5",
-      "summary": "Meta推出Muse Video 2與Muse Image 2！30秒影片連聲音一起生成、角色跨場景不走樣 Zeek玩家誌",
-      "publishedAt": "2026-12-17T13:34:57.000Z",
-      "timestamp": 1797514497000,
-      "source": {
-        "id": "google-news-taiwan-ai-media-generation",
-        "name": "Google News: Taiwan AI Image/Video Generation",
-        "region": "Taiwan",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "media-generation"
-      ],
-      "score": 63
-    },
-    {
-      "id": "ai-txwe8r",
-      "title": "GPT6.3 Astra，将掀起多大的AI浪花？|新京报快评 - 新京报",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1Ibm1IQ2ZCdzhwV3dsU0ZoeWtlSkR4V2tJUkhmN0xoQlZJbmk5SXdsY1EyV1hNaUtLNUlvejNZNkpHWS1STzBMSVVFT0JWclNBcFZVd2pPN1Fmd1JacWRMNE1jZGU?oc=5",
-      "summary": "GPT6.3 Astra，将掀起多大的AI浪花？|新京报快评 新京报",
-      "publishedAt": "2026-12-17T12:31:00.000Z",
-      "timestamp": 1797510660000,
-      "source": {
-        "id": "google-news-china-ai",
-        "name": "Google News: China AI",
-        "region": "China",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "foundation-models"
-      ],
-      "score": 63
-    },
-    {
-      "id": "ai-1z7v8a",
-      "title": "Democratizing Point-of-Care Ultrasound with Artificial Intelligence: Barriers, Applications, and New Users - Cureus",
-      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQRFcxQnBKVGxqVzNVb1d1aVFwcGVsSll5dDd6Ynh4VmJtemZhWi1ITTNUTDR5V3BDLTVPc095OUVHWXVLSDRYNkl3ZUJNRFJQT09xVUxIbk5abkFzTFZnR094NXVnMF9zSnd1aFJjLUVyMng5QnZ0SDMxUWtiSVNXdW1RZHcwNXp4V25WS0l3Ui1jUjNlcVF0UkNRb1ZxNnZ4dkRzOTdYOHFNbHhnSjhjTlBsRDVQYnBsd2diQjVwU3Y3aWpSa25TRUUzWnBsMTY1YkxWa09sMUljZw?oc=5",
-      "summary": "Democratizing Point-of-Care Ultrasound with Artificial Intelligence: Barriers, Applications, and New Users Cureus",
-      "publishedAt": "2026-12-17T12:19:51.000Z",
-      "timestamp": 1797509991000,
-      "source": {
-        "id": "google-news-ai",
-        "name": "Google News: AI",
-        "region": "Global",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 55
-    },
-    {
-      "id": "ai-1v9j80m",
-      "title": "央行：AI紛擾無礙台灣出口成長今年非K型經濟| 產經 - 中央社 CNA",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5BLUhhdlBQUk1hTk9RWVdLRnRLTFMtd2NlaGM1aGluTEVuUXdpM0ZNSno4UlVFbUZLcE1VMnBCNEZfSHBVSWVWWDZaZE5hR3hsdnlhTzM5LWo0LXl4WXc?oc=5",
-      "summary": "央行：AI紛擾無礙台灣出口成長今年非K型經濟| 產經 中央社 CNA",
-      "publishedAt": "2026-12-17T12:12:00.000Z",
-      "timestamp": 1797509520000,
-      "source": {
-        "id": "google-news-taiwan-ai",
-        "name": "Google News: Taiwan AI",
-        "region": "Taiwan",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 55
-    },
-    {
-      "id": "ai-1zpv6t",
-      "title": "让AI在一线课堂落地——兰州城市学院积极探索“人工智能教育”微专业建设 - 中国教育新闻网",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lZmdfeHdwMExDc1BDUVo1eGJNMEV5WWdaRGJJVDN5cG5rQ2tTR0dxNjVGTFNTUWg3cTkzRE1SNXZxbkZ3cG9leWlBRkE4cTJxUnNLeDl1dThfZkhoVUltaXd6cFI0MFk5SjBWVVgtRldtQ2t4?oc=5",
-      "summary": "让AI在一线课堂落地——兰州城市学院积极探索“人工智能教育”微专业建设 中国教育新闻网",
-      "publishedAt": "2026-12-17T12:02:25.000Z",
-      "timestamp": 1797508945000,
-      "source": {
-        "id": "google-news-china-ai",
-        "name": "Google News: China AI",
-        "region": "China",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 55
-    },
-    {
-      "id": "ai-9uptgj",
-      "title": "What Pilots Learned From Autopilot Could Change How Doctors Use Artificial Intelligence - Harvard Medical School",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnhqZjF1Zm51T0VSMkdYYzFmTWQyNllLQnNuMmctSTR1U1h0SzFZUzJ0Q0VUaHBETEhZR1I4b2NNVENESUxGOFYtcVh1WlNzajZhU2NaWi1Xd0dBQkNMbzF2YU5haUdjaktjbGZEWm5NM21vU1ZlNDEzNEtVVlFSaGxOQnNBWldwbmxiLWZETG5GRVEzY1FMQTdHMnVwRDFlQy10VmM0eS1ncWVPZDFzQg?oc=5",
-      "summary": "What Pilots Learned From Autopilot Could Change How Doctors Use Artificial Intelligence Harvard Medical School",
-      "publishedAt": "2026-12-17T12:00:00.000Z",
-      "timestamp": 1797508800000,
-      "source": {
-        "id": "google-news-ai",
-        "name": "Google News: AI",
-        "region": "Global",
-        "trust": "aggregator"
-      },
-      "categories": [
-        "applications"
-      ],
-      "score": 55
+      "score": 87
     }
   ],
   "errors": [
